@@ -5,6 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇭 CH 01 - homeip
+  type: ss
+  server: leviko-ch5965.shopingggg.ir
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 02 - homeip
   type: vmess
   server: 186.190.215.4
   port: 1270
@@ -15,16 +22,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇭 CH 02 - homeip
-  type: ss
-  server: leviko-ch0322.shopingggg.ir
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇨🇭 CH 03 - homeip
   type: ss
-  server: 186.190.215.251
+  server: 79.127.184.104
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -38,12 +38,26 @@ proxies:
   udp: true
 - name: 🇨🇭 CH 05 - homeip
   type: ss
-  server: 23.166.88.189
+  server: 186.190.215.251
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 06 - homeip
+  type: ss
+  server: 23.166.88.189
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 07 - homeip
+  type: ss
+  server: leviko-ch0322.shopingggg.ir
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 08 - homeip
   type: ss
   server: leviko-ch7340.shopingggg.ir
   port: 19999
@@ -61,6 +75,8 @@ proxy-groups:
   - 🇨🇭 CH 04 - homeip
   - 🇨🇭 CH 05 - homeip
   - 🇨🇭 CH 06 - homeip
+  - 🇨🇭 CH 07 - homeip
+  - 🇨🇭 CH 08 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -72,5 +88,7 @@ proxy-groups:
   - 🇨🇭 CH 04 - homeip
   - 🇨🇭 CH 05 - homeip
   - 🇨🇭 CH 06 - homeip
+  - 🇨🇭 CH 07 - homeip
+  - 🇨🇭 CH 08 - homeip
 rules:
 - MATCH,PROXIES
