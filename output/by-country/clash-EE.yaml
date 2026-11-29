@@ -27,7 +27,7 @@ proxies:
   reality-opts:
     public-key: meI7RA9FgxL1yjJsbJBehEKoB2Z1ra4hyYJso9qtmFA
   servername: max.ru
-  client-fingerprint: qq
+  client-fingerprint: chrome
 - name: 🇪🇪 EE 03 - homeip
   type: vless
   server: 82.202.182.12
@@ -39,7 +39,7 @@ proxies:
   reality-opts:
     public-key: dvue8xDyKMWNJELyMBrEYLy5SezehG_FOtDrDl-bVGQ
   servername: max.ru
-  client-fingerprint: qq
+  client-fingerprint: chrome
 - name: 🇪🇪 EE 04 - homeip
   type: vless
   server: 82.202.182.32
@@ -51,20 +51,8 @@ proxies:
   reality-opts:
     public-key: meI7RA9FgxL1yjJsbJBehEKoB2Z1ra4hyYJso9qtmFA
   servername: max.ru
-  client-fingerprint: chrome
+  client-fingerprint: qq
 - name: 🇪🇪 EE 05 - homeip
-  type: vless
-  server: 82.202.182.32
-  port: 5269
-  uuid: 0d4807a7-260b-4d66-a71e-5e793c46c66e
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: meI7RA9FgxL1yjJsbJBehEKoB2Z1ra4hyYJso9qtmFA
-  servername: max.ru
-  client-fingerprint: chrome
-- name: 🇪🇪 EE 06 - homeip
   type: vless
   server: 82.202.182.32
   port: 5269
@@ -86,7 +74,6 @@ proxy-groups:
   - 🇪🇪 EE 03 - homeip
   - 🇪🇪 EE 04 - homeip
   - 🇪🇪 EE 05 - homeip
-  - 🇪🇪 EE 06 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -97,6 +84,5 @@ proxy-groups:
   - 🇪🇪 EE 03 - homeip
   - 🇪🇪 EE 04 - homeip
   - 🇪🇪 EE 05 - homeip
-  - 🇪🇪 EE 06 - homeip
 rules:
 - MATCH,PROXIES

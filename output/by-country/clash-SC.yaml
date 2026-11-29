@@ -5,25 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇨 SC 01 - homeip
-  type: ss
-  server: 45.207.207.25
-  port: 443
-  cipher: aes-256-gcm
-  password: gj1+XKulKV0nmw6IThckOkkJh5DSM7+C
-  udp: true
-- name: 🇸🇨 SC 02 - homeip
   type: vless
-  server: 196.196.148.85
+  server: 136.234.179.41
   port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: af74ebba-45ac-42de-93ad-795239baa870
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: firefox
-- name: 🇸🇨 SC 03 - homeip
+  servername: v9.timama.globalinetforallalwaysandneverbanyoubelieveme.com
+  network: ws
+  ws-opts:
+    path: /v9-timama-globalinetforallalwaysandneverbanyoubelieveme-com-ws
+    headers:
+      Host: 136.234.179.41
+- name: 🇸🇨 SC 02 - homeip
   type: vless
   server: 196.196.148.85
   port: 443
@@ -42,7 +37,6 @@ proxy-groups:
   - AUTO
   - 🇸🇨 SC 01 - homeip
   - 🇸🇨 SC 02 - homeip
-  - 🇸🇨 SC 03 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -50,6 +44,5 @@ proxy-groups:
   proxies:
   - 🇸🇨 SC 01 - homeip
   - 🇸🇨 SC 02 - homeip
-  - 🇸🇨 SC 03 - homeip
 rules:
 - MATCH,PROXIES
