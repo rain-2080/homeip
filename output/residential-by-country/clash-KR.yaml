@@ -4,27 +4,24 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇷 IR 01 - homeip
-  type: vmess
-  server: Ir.wbzo.ir
-  port: 2030
-  uuid: b7e3e8af-d1ca-45da-a95f-8b9ad77398b1
-  alterId: 0
-  cipher: auto
+- name: 🇰🇷 韩国 (South Korea) 01 (家宽) - homeip
+  type: ss
+  server: 115.161.136.145
+  port: 10099
+  cipher: chacha20-ietf-poly1305
+  password: '12242'
   udp: true
-  tls: false
-  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇮🇷 IR 01 - homeip
+  - 🇰🇷 韩国 (South Korea) 01 (家宽) - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇷 IR 01 - homeip
+  - 🇰🇷 韩国 (South Korea) 01 (家宽) - homeip
 rules:
 - MATCH,PROXIES

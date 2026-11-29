@@ -4,29 +4,29 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇱🇻 LV 01 - homeip
+- name: 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - homeip
   type: vless
-  server: 45.38.143.210
-  port: 30584
-  uuid: cebc5f19-18d9-48e6-9029-fb4b04caf393
+  server: 210.0.244.192
+  port: 443
+  uuid: bce79198-02ad-498a-82a1-cbf913a70bf3
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: 2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y
-  servername: m.vk.com
+    public-key: GJKLu2oIjaK0pWBB5Xlfu3lKUj8uZktESogwQlLVJTw
+  servername: cloudflare.com
   client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇱🇻 LV 01 - homeip
+  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇱🇻 LV 01 - homeip
+  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - homeip
 rules:
 - MATCH,PROXIES
