@@ -5,13 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇸 西班牙 (Spain) 01 - homeip
-  type: ss
-  server: 108.181.121.170
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: qItG8SueYQcP
-  udp: true
-- name: 🇪🇸 西班牙 (Spain) 02 - homeip
   type: vless
   server: 196.196.149.80
   port: 443
@@ -23,14 +16,7 @@ proxies:
     public-key: 7efBhLzPwoTtEC1GlukCdiTllobUfa2_XuAKNSLJx30
   servername: b3cd32g.es1.h1clayd.click
   client-fingerprint: chrome
-- name: 🇪🇸 西班牙 (Spain) 03 - homeip
-  type: ss
-  server: 108.181.121.170
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: qItG8SueYQcP
-  udp: true
-- name: 🇪🇸 西班牙 (Spain) 04 - homeip
+- name: 🇪🇸 西班牙 (Spain) 02 - homeip
   type: vless
   server: 196.196.149.80
   port: 443
@@ -42,12 +28,26 @@ proxies:
     public-key: 7efBhLzPwoTtEC1GlukCdiTllobUfa2_XuAKNSLJx30
   servername: b3cd32g.es1.h1clayd.click
   client-fingerprint: firefox
-- name: 🇪🇸 西班牙 (Spain) 05 - homeip
+- name: 🇪🇸 西班牙 (Spain) 03 - homeip
   type: ss
   server: 108.181.121.178
   port: 443
   cipher: chacha20-ietf-poly1305
   password: WSyL4XTwNsdv
+  udp: true
+- name: 🇪🇸 西班牙 (Spain) 04 - homeip
+  type: ss
+  server: 108.181.121.170
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: qItG8SueYQcP
+  udp: true
+- name: 🇪🇸 西班牙 (Spain) 05 - homeip
+  type: ss
+  server: 108.181.121.170
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: qItG8SueYQcP
   udp: true
 proxy-groups:
 - name: PROXIES
