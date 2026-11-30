@@ -4,24 +4,24 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇪 IE 01 - homeip
+- name: 🇷🇴 RO 01 - homeip
   type: ss
-  server: 20.238.51.38
-  port: 443
+  server: 82.152.132.211
+  port: 8044
   cipher: chacha20-ietf-poly1305
-  password: TGWCOjtTPR2qJFrF
+  password: iRQmIkswFo5Mf1IcqDHeL3gyB0ZYL49f
   udp: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇮🇪 IE 01 - homeip
+  - 🇷🇴 RO 01 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇪 IE 01 - homeip
+  - 🇷🇴 RO 01 - homeip
 rules:
 - MATCH,PROXIES

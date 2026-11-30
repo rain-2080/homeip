@@ -6,17 +6,18 @@ log-level: info
 proxies:
 - name: 🇰🇷 韩国 (South Korea) 01 - homeip
   type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  server: krd.80782636.xyz
+  port: 443
+  uuid: db906786-8c49-4b17-9182-cea680ef954d
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: krd.80782636.xyz
   network: ws
   ws-opts:
-    path: /
+    path: /kw7x2mq9
     headers:
-      Host: 152.69.226.63
+      Host: krd.80782636.xyz
 - name: 🇰🇷 韩国 (South Korea) 02 - homeip
   type: vless
   server: 152.69.226.63
@@ -32,61 +33,6 @@ proxies:
       Host: 152.69.226.63
 - name: 🇰🇷 韩国 (South Korea) 03 - homeip
   type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 152.69.226.63
-- name: 🇰🇷 韩国 (South Korea) 04 - homeip
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 152.69.226.63
-- name: 🇰🇷 韩国 (South Korea) 05 - homeip
-  type: vless
-  server: krd.80782636.xyz
-  port: 443
-  uuid: db906786-8c49-4b17-9182-cea680ef954d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: krd.80782636.xyz
-  network: ws
-  ws-opts:
-    path: /kw7x2mq9
-    headers:
-      Host: krd.80782636.xyz
-- name: 🇰🇷 韩国 (South Korea) 06 - homeip
-  type: vmess
-  server: 132.145.80.230
-  port: 80
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /cctv13.m3u8
-    headers:
-      Host: 132.145.80.230
-- name: 🇰🇷 韩国 (South Korea) 07 - homeip
-  type: vless
   server: 43.164.191.170
   port: 443
   uuid: db906786-8c49-4b17-9182-cea680ef954d
@@ -99,23 +45,69 @@ proxies:
     path: /kw7x2mq9
     headers:
       Host: krd.80782636.xyz
-- name: 🇰🇷 韩国 (South Korea) 08 - homeip
+- name: 🇰🇷 韩国 (South Korea) 04 - homeip
   type: vmess
-  server: 129.154.61.196
-  port: 800
-  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
+  server: 140.238.2.250
+  port: 443
+  uuid: 41a7089a-040b-4538-8b8d-010902405bde
   alterId: 0
   cipher: auto
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 09 - homeip
+- name: 🇰🇷 韩国 (South Korea) 05 - homeip
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
+- name: 🇰🇷 韩国 (South Korea) 06 - homeip
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
+- name: 🇰🇷 韩国 (South Korea) 07 - homeip
   type: ss
   server: 211.233.33.228
   port: 8388
   cipher: aes-256-gcm
   password: qpowi_vip_tunnel_2026_secure
   udp: true
+- name: 🇰🇷 韩国 (South Korea) 08 - homeip
+  type: ss
+  server: 211.233.33.228
+  port: 8388
+  cipher: aes-256-gcm
+  password: qpowi_vip_tunnel_2026_secure
+  udp: true
+- name: 🇰🇷 韩国 (South Korea) 09 - homeip
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
 - name: 🇰🇷 韩国 (South Korea) 10 - homeip
   type: vless
   server: 152.69.226.63
@@ -143,15 +135,18 @@ proxies:
     headers:
       Host: 152.69.226.63
 - name: 🇰🇷 韩国 (South Korea) 12 - homeip
-  type: vmess
-  server: 146.56.112.110
-  port: 8888
-  uuid: e7c302f3-90d6-42dd-9d7d-94a3683a3707
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   udp: true
   tls: false
   skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
 - name: 🇰🇷 韩国 (South Korea) 13 - homeip
   type: vless
   server: 152.69.226.63
@@ -166,18 +161,15 @@ proxies:
     headers:
       Host: 152.69.226.63
 - name: 🇰🇷 韩国 (South Korea) 14 - homeip
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  type: vmess
+  server: 146.56.112.110
+  port: 8888
+  uuid: e7c302f3-90d6-42dd-9d7d-94a3683a3707
+  alterId: 0
+  cipher: auto
   udp: true
   tls: false
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 152.69.226.63
 - name: 🇰🇷 韩国 (South Korea) 15 - homeip
   type: vmess
   server: 140.238.2.250
@@ -188,6 +180,35 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 16 - homeip
+  type: vless
+  server: 140.245.78.119
+  port: 8443
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: senflarelink-node-4ov84o.pages.dev
+  network: ws
+  ws-opts:
+    path: /flow=
+    headers:
+      Host: senflarelink-node-4ov84o.pages.dev
+- name: 🇰🇷 韩国 (South Korea) 17 - homeip
+  type: vmess
+  server: 132.145.80.230
+  port: 80
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+    headers:
+      Host: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -208,6 +229,8 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 13 - homeip
   - 🇰🇷 韩国 (South Korea) 14 - homeip
   - 🇰🇷 韩国 (South Korea) 15 - homeip
+  - 🇰🇷 韩国 (South Korea) 16 - homeip
+  - 🇰🇷 韩国 (South Korea) 17 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -228,5 +251,7 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 13 - homeip
   - 🇰🇷 韩国 (South Korea) 14 - homeip
   - 🇰🇷 韩国 (South Korea) 15 - homeip
+  - 🇰🇷 韩国 (South Korea) 16 - homeip
+  - 🇰🇷 韩国 (South Korea) 17 - homeip
 rules:
 - MATCH,PROXIES
