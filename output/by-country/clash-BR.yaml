@@ -5,8 +5,21 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇷 BR 01 - homeip
+  type: vless
+  server: platform109.golnamakcert.top
+  port: 80
+  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /platform109
+    headers:
+      Host: platform109.halalkhor.info
+- name: 🇧🇷 BR 02 - homeip
   type: vmess
-  server: 103.14.27.207
+  server: 103.88.232.55
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -15,17 +28,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇷 BR 02 - homeip
-  type: vmess
-  server: 103.14.27.207
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: 🇧🇷 BR 03 - homeip
   type: vmess
   server: 103.88.232.55
@@ -36,8 +38,30 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇧🇷 BR 04 - homeip
+  type: vmess
+  server: 103.14.27.207
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇷 BR 05 - homeip
+  type: vmess
+  server: 103.14.27.207
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇧🇷 BR 06 - homeip
   type: vmess
   server: 103.88.232.55
   port: 1270
@@ -47,7 +71,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -57,6 +81,8 @@ proxy-groups:
   - 🇧🇷 BR 02 - homeip
   - 🇧🇷 BR 03 - homeip
   - 🇧🇷 BR 04 - homeip
+  - 🇧🇷 BR 05 - homeip
+  - 🇧🇷 BR 06 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -66,5 +92,7 @@ proxy-groups:
   - 🇧🇷 BR 02 - homeip
   - 🇧🇷 BR 03 - homeip
   - 🇧🇷 BR 04 - homeip
+  - 🇧🇷 BR 05 - homeip
+  - 🇧🇷 BR 06 - homeip
 rules:
 - MATCH,PROXIES

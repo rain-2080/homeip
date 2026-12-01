@@ -1,0 +1,77 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇵🇱 PL 01 - homeip
+  type: vless
+  server: cdn-waw.edgeptr.org
+  port: 2052
+  uuid: c365a38d-be89-4962-81c4-facfaadfa034
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: cdn-waw.edgeptr.org
+- name: 🇵🇱 PL 02 - homeip
+  type: vless
+  server: cdn-waw.edgeptr.org
+  port: 2052
+  uuid: c8e2d425-0c38-4271-bf41-1d77566ebaa9
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: cdn-waw.edgeptr.org
+- name: 🇵🇱 PL 03 - homeip
+  type: vless
+  server: cdn-waw.edgeptr.org
+  port: 2052
+  uuid: 8419bd29-8bd4-4a38-a739-d5d7adeb5c3c
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: cdn-waw.edgeptr.org
+- name: 🇵🇱 PL 04 - homeip
+  type: vless
+  server: 191.217.253.12
+  port: 443
+  uuid: 6dd17e9f-5b7c-466d-a53a-7c30f5dc8338
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+  servername: 191.217.253.12
+  client-fingerprint: chrome
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇵🇱 PL 01 - homeip
+  - 🇵🇱 PL 02 - homeip
+  - 🇵🇱 PL 03 - homeip
+  - 🇵🇱 PL 04 - homeip
+- name: AUTO
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  proxies:
+  - 🇵🇱 PL 01 - homeip
+  - 🇵🇱 PL 02 - homeip
+  - 🇵🇱 PL 03 - homeip
+  - 🇵🇱 PL 04 - homeip
+rules:
+- MATCH,PROXIES
