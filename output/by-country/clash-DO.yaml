@@ -4,33 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇱 IL 01 - homeip
-  type: vmess
-  server: cf.877774.xyz
+- name: 🇩🇴 DO 01 - homeip
+  type: vless
+  server: 181.36.229.212
   port: 443
-  uuid: 60518fc8-889b-4ef0-8b09-63004f8b2964
-  alterId: 0
-  cipher: auto
+  uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: sap-il.086571.xyz
+  servername: 1.proxy2.us.ci.
   network: ws
   ws-opts:
-    path: /vmess-argo
+    path: /?ed=2560
     headers:
-      Host: sap-il.086571.xyz
+      Host: 1.proxy2.us.ci.
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇮🇱 IL 01 - homeip
+  - 🇩🇴 DO 01 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇱 IL 01 - homeip
+  - 🇩🇴 DO 01 - homeip
 rules:
 - MATCH,PROXIES

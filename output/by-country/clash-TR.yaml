@@ -9,21 +9,22 @@ proxies:
   server: tr.subscriptionservice.ir
   port: 2089
   cipher: chacha20-ietf-poly1305
-  password: lZZzfo1mqH7PqnloAogdi2XBhlgiofMy
+  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
   udp: true
 - name: 🇹🇷 土耳其 (Turkey) 02 - homeip
-  type: vless
-  server: 188.132.174.62
-  port: 42238
-  uuid: d63b4d0c-dbec-403a-8597-8b4ab557337d
+  type: ss
+  server: t.shadowcrow.ir
+  port: 1080
+  cipher: chacha20-ietf-poly1305
+  password: CYj_TuJSAfdZY6WJhlhM_q2oQQq9wjIR
   udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /websocket
-    headers:
-      Host: 188.132.174.62
+- name: 🇹🇷 土耳其 (Turkey) 03 - homeip
+  type: ss
+  server: tr.subscriptionservice.ir
+  port: 2089
+  cipher: chacha20-ietf-poly1305
+  password: lZZzfo1mqH7PqnloAogdi2XBhlgiofMy
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -31,6 +32,7 @@ proxy-groups:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - homeip
   - 🇹🇷 土耳其 (Turkey) 02 - homeip
+  - 🇹🇷 土耳其 (Turkey) 03 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -38,5 +40,6 @@ proxy-groups:
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - homeip
   - 🇹🇷 土耳其 (Turkey) 02 - homeip
+  - 🇹🇷 土耳其 (Turkey) 03 - homeip
 rules:
 - MATCH,PROXIES

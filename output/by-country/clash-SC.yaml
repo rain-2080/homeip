@@ -12,66 +12,33 @@ proxies:
   password: gj1+XKulKV0nmw6IThckOkkJh5DSM7+C
   udp: true
 - name: 🇸🇨 SC 02 - homeip
-  type: vless
-  server: 45.145.56.191
-  port: 443
-  uuid: a184841a-15ac-49c1-a8b2-43a3867cd202
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 45.145.56.78
-- name: 🇸🇨 SC 03 - homeip
   type: ss
   server: 45.207.207.25
   port: 443
   cipher: aes-256-gcm
   password: gj1+XKulKV0nmw6IThckOkkJh5DSM7+C
   udp: true
+- name: 🇸🇨 SC 03 - homeip
+  type: vless
+  server: 45.145.56.134
+  port: 443
+  uuid: 881ae950-6a86-491e-aa90-7087d243637c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: de5.omgcloud.ru
 - name: 🇸🇨 SC 04 - homeip
   type: vless
-  server: 45.145.56.39
+  server: 196.196.148.85
   port: 443
-  uuid: a184841a-15ac-49c1-a8b2-43a3867cd202
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: de.omgcloud.ru
-- name: 🇸🇨 SC 05 - homeip
-  type: vless
-  server: 193.41.86.1
-  port: 443
-  uuid: a184841a-15ac-49c1-a8b2-43a3867cd202
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 193.41.86.1
-- name: 🇸🇨 SC 06 - homeip
-  type: vless
-  server: 185.126.67.30
-  port: 443
-  uuid: a184841a-15ac-49c1-a8b2-43a3867cd202
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: de4.omgcloud.ru
-- name: 🇸🇨 SC 07 - homeip
-  type: vless
-  server: 193.41.86.1
-  port: 443
-  uuid: a184841a-15ac-49c1-a8b2-43a3867cd202
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 193.41.86.1
-- name: 🇸🇨 SC 08 - homeip
-  type: vless
-  server: leviko-de5219.shopingggg.ir
-  port: 443
-  uuid: a184841a-15ac-49c1-a8b2-43a3867cd202
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: de.omgcloud.ru
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -81,10 +48,6 @@ proxy-groups:
   - 🇸🇨 SC 02 - homeip
   - 🇸🇨 SC 03 - homeip
   - 🇸🇨 SC 04 - homeip
-  - 🇸🇨 SC 05 - homeip
-  - 🇸🇨 SC 06 - homeip
-  - 🇸🇨 SC 07 - homeip
-  - 🇸🇨 SC 08 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -94,9 +57,5 @@ proxy-groups:
   - 🇸🇨 SC 02 - homeip
   - 🇸🇨 SC 03 - homeip
   - 🇸🇨 SC 04 - homeip
-  - 🇸🇨 SC 05 - homeip
-  - 🇸🇨 SC 06 - homeip
-  - 🇸🇨 SC 07 - homeip
-  - 🇸🇨 SC 08 - homeip
 rules:
 - MATCH,PROXIES

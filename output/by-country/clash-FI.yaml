@@ -6,29 +6,14 @@ log-level: info
 proxies:
 - name: 🇫🇮 FI 01 - homeip
   type: vless
-  server: 95.216.27.15
-  port: 2053
-  uuid: 3e8e7ad0-ec18-474c-b17a-d225418218dc
+  server: leviko-fi9113.shopingggg.ir
+  port: 8009
+  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
-  servername: www.google.com
-  client-fingerprint: chrome
+  servername: hy.cksurge.ir
 - name: 🇫🇮 FI 02 - homeip
-  type: vless
-  server: leviko-fi7160.shopingggg.ir
-  port: 2053
-  uuid: 3e8e7ad0-ec18-474c-b17a-d225418218dc
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
-  servername: www.google.com
-  client-fingerprint: chrome
-- name: 🇫🇮 FI 03 - homeip
   type: vless
   server: 45.144.234.157
   port: 14430
@@ -41,6 +26,32 @@ proxies:
     path: /vless
     headers:
       Host: 45.144.234.157
+- name: 🇫🇮 FI 03 - homeip
+  type: vless
+  server: 92.242.165.10
+  port: 2083
+  uuid: 75b517db-1f97-4bda-a479-863d988c31a0
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: speedtestmark.com
+  network: ws
+  ws-opts:
+    path: /vless-ws
+    headers:
+      Host: 92.242.165.10
+- name: 🇫🇮 FI 04 - homeip
+  type: vless
+  server: leviko-fi7160.shopingggg.ir
+  port: 2053
+  uuid: 3e8e7ad0-ec18-474c-b17a-d225418218dc
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
+  servername: www.google.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -49,6 +60,7 @@ proxy-groups:
   - 🇫🇮 FI 01 - homeip
   - 🇫🇮 FI 02 - homeip
   - 🇫🇮 FI 03 - homeip
+  - 🇫🇮 FI 04 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -57,5 +69,6 @@ proxy-groups:
   - 🇫🇮 FI 01 - homeip
   - 🇫🇮 FI 02 - homeip
   - 🇫🇮 FI 03 - homeip
+  - 🇫🇮 FI 04 - homeip
 rules:
 - MATCH,PROXIES
