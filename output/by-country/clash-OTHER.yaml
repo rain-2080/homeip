@@ -6,62 +6,6 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - homeip
   type: vless
-  server: 789156.xyz
-  port: 443
-  uuid: 5f11c240-89df-494c-9c81-8b619023bb58
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 789156.xyz
-  network: ws
-  ws-opts:
-    path: /fp=chromefp=chrome
-    headers:
-      Host: 789156.xyz
-- name: 🌐 其他地区 (Other) 02 - homeip
-  type: vmess
-  server: 104.17.77.77
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: v2ray1.dozapp.xyz
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: 🌐 其他地区 (Other) 03 - homeip
-  type: vless
-  server: 104.26.13.31
-  port: 8080
-  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
-- name: 🌐 其他地区 (Other) 04 - homeip
-  type: vless
-  server: 104.18.109.147
-  port: 2052
-  uuid: c29d39bd-92a4-45db-bb61-56013998617c
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /Telegram-XV2ry2?ed=2048
-    headers:
-      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
-- name: 🌐 其他地区 (Other) 05 - homeip
-  type: vless
   server: www.gov.se
   port: 8080
   uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
@@ -73,19 +17,50 @@ proxies:
     path: /
     headers:
       Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
-- name: 🌐 其他地区 (Other) 06 - homeip
+- name: 🌐 其他地区 (Other) 02 - homeip
   type: vless
-  server: 104.17.0.1
-  port: 8080
-  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
+  server: chatgpt.com
+  port: 443
+  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: sinavm2.soft10.ir
   network: ws
   ws-opts:
-    path: /xiron
+    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
     headers:
-      Host: xstack.mahanfixe.workers.dev
+      Host: sinavm2.soft10.ir
+- name: 🌐 其他地区 (Other) 03 - homeip
+  type: vless
+  server: 104.17.210.74
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 04 - homeip
+  type: vmess
+  server: maintained-therefore-publications-transport.trycloudflare.com
+  port: 443
+  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: maintained-therefore-publications-transport.trycloudflare.com
+  network: ws
+  ws-opts:
+    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
+    headers:
+      Host: maintained-therefore-publications-transport.trycloudflare.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -95,8 +70,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 02 - homeip
   - 🌐 其他地区 (Other) 03 - homeip
   - 🌐 其他地区 (Other) 04 - homeip
-  - 🌐 其他地区 (Other) 05 - homeip
-  - 🌐 其他地区 (Other) 06 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -106,7 +79,5 @@ proxy-groups:
   - 🌐 其他地区 (Other) 02 - homeip
   - 🌐 其他地区 (Other) 03 - homeip
   - 🌐 其他地区 (Other) 04 - homeip
-  - 🌐 其他地区 (Other) 05 - homeip
-  - 🌐 其他地区 (Other) 06 - homeip
 rules:
 - MATCH,PROXIES
