@@ -1,0 +1,37 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇹🇷 土耳其 (Turkey) 01 - homeip
+  type: ss
+  server: 206.1.102.18
+  port: 34315
+  cipher: 2022-blake3-aes-256-gcm
+  password: 4kvZP4tB/2+lEz5nwbxbm6LTA91i+7GYKfRguljJsIU=:YdUcxD0soko3QdPJ5i/MQDxyUCYfm4+p4VA+bTysb2s=
+  udp: true
+- name: 🇹🇷 土耳其 (Turkey) 02 - homeip
+  type: vless
+  server: 188.132.174.237
+  port: 55164
+  uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
+  udp: true
+  tls: false
+  skip-cert-verify: true
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇹🇷 土耳其 (Turkey) 01 - homeip
+  - 🇹🇷 土耳其 (Turkey) 02 - homeip
+- name: AUTO
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  proxies:
+  - 🇹🇷 土耳其 (Turkey) 01 - homeip
+  - 🇹🇷 土耳其 (Turkey) 02 - homeip
+rules:
+- MATCH,PROXIES

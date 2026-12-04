@@ -4,27 +4,26 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇲🇽 MX 01 - homeip
-  type: vmess
-  server: 38.60.224.173
-  port: 32153
-  uuid: 5cf1f470-3f70-4589-a2a4-4657ea3a1edf
-  alterId: 0
-  cipher: auto
+- name: 🇺🇦 UA 01 - homeip
+  type: vless
+  server: static.114.244.109.65.clients.your-server.de
+  port: 443
+  uuid: 93e81c90-4691-4019-85d1-1f04706f0da3
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: static.2.248.225.46.clients.your-server.de
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇲🇽 MX 01 - homeip
+  - 🇺🇦 UA 01 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇲🇽 MX 01 - homeip
+  - 🇺🇦 UA 01 - homeip
 rules:
 - MATCH,PROXIES

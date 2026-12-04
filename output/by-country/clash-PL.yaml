@@ -6,17 +6,26 @@ log-level: info
 proxies:
 - name: 🇵🇱 PL 01 - homeip
   type: vless
-  server: 196.196.148.247
+  server: 191.217.253.12
   port: 443
-  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+  uuid: c9dcf142-10a2-4864-8359-71d4a211b512
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: pEyJlQvRSBJYTJDa04wUUE2lxhaQ-RS-tsjKCw8Jjl8
-  servername: 6bab49t.pl4.h1clayd.click
-  client-fingerprint: firefox
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+  servername: 191.217.253.12
+  client-fingerprint: chrome
 - name: 🇵🇱 PL 02 - homeip
+  type: vless
+  server: 144.31.171.20
+  port: 443
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 03 - homeip
   type: vless
   server: 191.217.253.12
   port: 443
@@ -28,43 +37,19 @@ proxies:
     public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
   servername: 191.217.253.12
   client-fingerprint: chrome
-- name: 🇵🇱 PL 03 - homeip
-  type: vless
-  server: 196.196.148.247
-  port: 443
-  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: pEyJlQvRSBJYTJDa04wUUE2lxhaQ-RS-tsjKCw8Jjl8
-  servername: 6bab49t.pl4.h1clayd.click
-  client-fingerprint: firefox
 - name: 🇵🇱 PL 04 - homeip
   type: vless
-  server: 196.196.148.247
+  server: 191.217.253.12
   port: 443
-  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+  uuid: 6dd17e9f-5b7c-466d-a53a-7c30f5dc8338
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: pEyJlQvRSBJYTJDa04wUUE2lxhaQ-RS-tsjKCw8Jjl8
-  servername: 6bab49t.pl4.h1clayd.click
-  client-fingerprint: firefox
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+  servername: 191.217.253.12
+  client-fingerprint: chrome
 - name: 🇵🇱 PL 05 - homeip
-  type: vless
-  server: 196.196.148.247
-  port: 443
-  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: pEyJlQvRSBJYTJDa04wUUE2lxhaQ-RS-tsjKCw8Jjl8
-  servername: 6bab49t.pl4.h1clayd.click
-  client-fingerprint: firefox
-- name: 🇵🇱 PL 06 - homeip
   type: vless
   server: 144.31.171.12
   port: 443
@@ -73,18 +58,24 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 07 - homeip
+- name: 🇵🇱 PL 06 - homeip
   type: vless
-  server: 191.217.253.12
+  server: 144.31.171.20
   port: 443
-  uuid: 6dd17e9f-5b7c-466d-a53a-7c30f5dc8338
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
-  servername: 191.217.253.12
-  client-fingerprint: chrome
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 07 - homeip
+  type: vless
+  server: 144.31.171.12
+  port: 443
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
 proxy-groups:
 - name: PROXIES
   type: select
