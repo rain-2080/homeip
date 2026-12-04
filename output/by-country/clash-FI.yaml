@@ -19,20 +19,6 @@ proxies:
       Host: 45.144.234.157
 - name: 🇫🇮 FI 02 - homeip
   type: vless
-  server: mail3.besttotaldns.com
-  port: 443
-  uuid: 18fe142e-1522-47ae-af55-bd8daf627320
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: mail3.besttotaldns.com
-  network: ws
-  ws-opts:
-    path: /wo9a5v3jcz
-    headers:
-      Host: mail3.besttotaldns.com
-- name: 🇫🇮 FI 03 - homeip
-  type: vless
   server: 45.144.234.157
   port: 14430
   uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
@@ -51,7 +37,6 @@ proxy-groups:
   - AUTO
   - 🇫🇮 FI 01 - homeip
   - 🇫🇮 FI 02 - homeip
-  - 🇫🇮 FI 03 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -59,6 +44,5 @@ proxy-groups:
   proxies:
   - 🇫🇮 FI 01 - homeip
   - 🇫🇮 FI 02 - homeip
-  - 🇫🇮 FI 03 - homeip
 rules:
 - MATCH,PROXIES

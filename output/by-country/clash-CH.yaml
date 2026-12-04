@@ -5,13 +5,44 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇭 CH 01 - homeip
+  type: vless
+  server: 13.141.36.121
+  port: 443
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+  servername: bdc5a0t.lt1.h1clayd.click
+  client-fingerprint: firefox
+- name: 🇨🇭 CH 02 - homeip
   type: ss
-  server: 79.127.184.75
+  server: 23.166.88.189
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇭 CH 02 - homeip
+- name: 🇨🇭 CH 03 - homeip
+  type: ss
+  server: 79.127.184.104
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 04 - homeip
+  type: vless
+  server: 208.69.78.217
+  port: 2053
+  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇨🇭 CH 05 - homeip
   type: vless
   server: 13.141.36.121
   port: 443
@@ -23,32 +54,6 @@ proxies:
     public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
   servername: bdc5a0t.lt1.h1clayd.click
   client-fingerprint: chrome
-- name: 🇨🇭 CH 03 - homeip
-  type: ss
-  server: 23.166.88.127
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 04 - homeip
-  type: ss
-  server: 186.190.215.251
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 05 - homeip
-  type: vless
-  server: 45.15.179.54
-  port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-  servername: bdc5a0t.lt4.h1clayd.click
-  client-fingerprint: firefox
 - name: 🇨🇭 CH 06 - homeip
   type: vless
   server: 208.69.78.217
@@ -60,28 +65,22 @@ proxies:
   reality-opts:
     public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
   servername: www.apple.com
-  client-fingerprint: ios
+  client-fingerprint: random
 - name: 🇨🇭 CH 07 - homeip
-  type: ss
-  server: 79.127.184.104
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 08 - homeip
-  type: vmess
-  server: 186.190.215.4
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 208.69.78.217
+  port: 2053
+  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇨🇭 CH 09 - homeip
+  reality-opts:
+    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
+  servername: www.apple.com
+  client-fingerprint: safari
+- name: 🇨🇭 CH 08 - homeip
   type: vless
-  server: 13.141.36.121
+  server: 89.40.0.183
   port: 443
   uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
   udp: true
@@ -89,29 +88,37 @@ proxies:
   skip-cert-verify: true
   reality-opts:
     public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-  servername: bdc5a0t.lt1.h1clayd.click
+  servername: bdc5a0t.lt3.h1clayd.click
   client-fingerprint: firefox
+- name: 🇨🇭 CH 09 - homeip
+  type: ss
+  server: 23.166.88.127
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇨🇭 CH 10 - homeip
-  type: vmess
-  server: 186.190.215.4
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 208.69.78.217
+  port: 2053
+  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  reality-opts:
+    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
+  servername: www.apple.com
+  client-fingerprint: ios
 - name: 🇨🇭 CH 11 - homeip
   type: ss
-  server: 79.127.184.104
+  server: 186.190.215.251
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 12 - homeip
   type: ss
-  server: 23.166.88.189
+  server: 23.166.88.127
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -124,37 +131,6 @@ proxies:
   password: ncIkubmoDGslAA
   udp: true
 - name: 🇨🇭 CH 14 - homeip
-  type: vless
-  server: 208.69.78.217
-  port: 2053
-  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇨🇭 CH 15 - homeip
-  type: vless
-  server: 13.141.36.121
-  port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-  servername: bdc5a0t.lt1.h1clayd.click
-  client-fingerprint: chrome
-- name: 🇨🇭 CH 16 - homeip
-  type: ss
-  server: 23.166.88.127
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 17 - homeip
   type: vmess
   server: 186.190.215.4
   port: 1270
@@ -164,15 +140,19 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇨🇭 CH 18 - homeip
-  type: ss
-  server: 208.69.78.133
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: ncIkubmoDGslAA
+  servername: xmfhlpy.com
+- name: 🇨🇭 CH 15 - homeip
+  type: vmess
+  server: 186.190.215.4
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-- name: 🇨🇭 CH 19 - homeip
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇨🇭 CH 16 - homeip
   type: vless
   server: 89.40.0.183
   port: 443
@@ -184,6 +164,80 @@ proxies:
     public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
   servername: bdc5a0t.lt3.h1clayd.click
   client-fingerprint: firefox
+- name: 🇨🇭 CH 17 - homeip
+  type: vless
+  server: 13.141.36.121
+  port: 443
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+  servername: bdc5a0t.lt1.h1clayd.click
+  client-fingerprint: chrome
+- name: 🇨🇭 CH 18 - homeip
+  type: vless
+  server: 45.15.179.54
+  port: 443
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+  servername: bdc5a0t.lt4.h1clayd.click
+  client-fingerprint: firefox
+- name: 🇨🇭 CH 19 - homeip
+  type: ss
+  server: 79.127.184.75
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 20 - homeip
+  type: ss
+  server: 208.69.78.133
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: ncIkubmoDGslAA
+  udp: true
+- name: 🇨🇭 CH 21 - homeip
+  type: vless
+  server: 208.69.78.217
+  port: 2053
+  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
+  servername: www.apple.com
+  client-fingerprint: edge
+- name: 🇨🇭 CH 22 - homeip
+  type: vless
+  server: bdc5a0t.lt4.h1clayd.click
+  port: 443
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+  servername: bdc5a0t.lt4.h1clayd.click
+  client-fingerprint: firefox
+- name: 🇨🇭 CH 23 - homeip
+  type: vless
+  server: 208.69.78.217
+  port: 2053
+  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
+  servername: www.apple.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -208,6 +262,10 @@ proxy-groups:
   - 🇨🇭 CH 17 - homeip
   - 🇨🇭 CH 18 - homeip
   - 🇨🇭 CH 19 - homeip
+  - 🇨🇭 CH 20 - homeip
+  - 🇨🇭 CH 21 - homeip
+  - 🇨🇭 CH 22 - homeip
+  - 🇨🇭 CH 23 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -232,5 +290,9 @@ proxy-groups:
   - 🇨🇭 CH 17 - homeip
   - 🇨🇭 CH 18 - homeip
   - 🇨🇭 CH 19 - homeip
+  - 🇨🇭 CH 20 - homeip
+  - 🇨🇭 CH 21 - homeip
+  - 🇨🇭 CH 22 - homeip
+  - 🇨🇭 CH 23 - homeip
 rules:
 - MATCH,PROXIES
