@@ -5,122 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇩🇪 德国 (Germany) 01 - homeip
-  type: ss
-  server: 193.108.116.98
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 02 - homeip
-  type: vless
-  server: hw7.jirjirakirani.com
-  port: 993
-  uuid: 52406fc7-b008-4985-8de1-4bc43b2b873a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: hw7.jirjirakirani.com.
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: hw7.jirjirakirani.com.
-- name: 🇩🇪 德国 (Germany) 03 - homeip
-  type: vless
-  server: 46.247.109.135
-  port: 443
-  uuid: e5827b6d-aa77-4ab8-a670-24193cfd1ec5
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: K41mxSIT1WcM8QEiZQxs7n_qOroaPucFMHamzWICKVQ
-  servername: graff.cosmograff.com
-  client-fingerprint: firefox
-- name: 🇩🇪 德国 (Germany) 04 - homeip
-  type: vless
-  server: 91.107.185.86
-  port: 16893
-  uuid: 80256d6f-7cd3-4a3a-8df6-2981e52551dc
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: dpmXAfLC6-Sf6cPjkQKGx_NliRQRFZ_oUiiPA5ALW0I
-  servername: play.google.com
-  client-fingerprint: edge
-- name: 🇩🇪 德国 (Germany) 05 - homeip
-  type: ss
-  server: 57.129.113.16
-  port: 8388
-  cipher: chacha20-ietf-poly1305
-  password: NcAXc0UZI6yQJE1p8QmOv8
-  udp: true
-- name: 🇩🇪 德国 (Germany) 06 - homeip
-  type: ss
-  server: 47.254.174.203
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 07 - homeip
-  type: vless
-  server: 5da0f2t.de40.hopnode.icu
-  port: 443
-  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: wlk0wR76szPRM8sZx_s0ARqzHreR-JYQGh8lW2wNFlg
-  servername: 5da0f2t.de40.hopnode.icu
-  client-fingerprint: firefox
-- name: 🇩🇪 德国 (Germany) 08 - homeip
-  type: vmess
-  server: 193.108.119.87
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇩🇪 德国 (Germany) 09 - homeip
-  type: vmess
-  server: avgobeat.org
-  port: 443
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: avgobeat.org
-  network: ws
-  ws-opts:
-    path: /linkvws
-    headers:
-      Host: avgobeat.org
-- name: 🇩🇪 德国 (Germany) 10 - homeip
-  type: vmess
-  server: 193.108.117.61
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 11 - homeip
-  type: ss
-  server: 47.254.171.1
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 12 - homeip
   type: vless
   server: hw8.iranichergh.com
   port: 993
@@ -134,35 +18,80 @@ proxies:
     path: /
     headers:
       Host: hw8.iranichergh.com.
-- name: 🇩🇪 德国 (Germany) 13 - homeip
-  type: ss
-  server: 8.211.38.164
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 14 - homeip
-  type: ss
-  server: 8.209.80.18
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 15 - homeip
+- name: 🇩🇪 德国 (Germany) 02 - homeip
   type: vless
-  server: 191.217.215.228
-  port: 2096
-  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  server: cloudflare.dev
+  port: 443
+  uuid: dd2525ab-e5b7-58c4-a9b4-511100000001
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: st3b6e5.rumedia-cdn.com
+  servername: xtdp.akaram-5624-cba.workers.dev
   network: ws
   ws-opts:
-    path: /cdn/v3/live
+    path: /sync
     headers:
-      Host: 191.217.215.228
-- name: 🇩🇪 德国 (Germany) 16 - homeip
+      Host: xtdp.akaram-5624-cba.workers.dev
+- name: 🇩🇪 德国 (Germany) 03 - homeip
+  type: vless
+  server: 71b840t.de7.h1clayd.click
+  port: 443
+  uuid: 26843758-24de-4f76-b5d0-624038e353c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
+  servername: 71b840t.de7.h1clayd.click
+  client-fingerprint: random
+- name: 🇩🇪 德国 (Germany) 04 - homeip
+  type: vless
+  server: 153.56.229.218
+  port: 443
+  uuid: ba0dbd83-3569-46dc-bc3d-ef6e58ffc97b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
+  servername: 71b840t.de7.h1clayd.click
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 05 - homeip
+  type: vless
+  server: 195.206.235.72
+  port: 443
+  uuid: 26843758-24de-4f76-b5d0-624038e353c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
+  servername: 71b840t.de7.h1clayd.click
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 06 - homeip
+  type: vless
+  server: static.237.152.62.46.clients.your-server.de
+  port: 8009
+  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: hy.cksurge.ir
+- name: 🇩🇪 德国 (Germany) 07 - homeip
+  type: vless
+  server: 89.167.2.185
+  port: 993
+  uuid: 17ead557-8407-42ae-b9a1-f11a869f99c6
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ifi1.modemjibi.com.
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 89.167.2.185
+- name: 🇩🇪 德国 (Germany) 08 - homeip
   type: vless
   server: 91.107.185.86
   port: 16893
@@ -173,31 +102,174 @@ proxies:
   reality-opts:
     public-key: dpmXAfLC6-Sf6cPjkQKGx_NliRQRFZ_oUiiPA5ALW0I
   servername: play.google.com
-  client-fingerprint: firefox
-- name: 🇩🇪 德国 (Germany) 17 - homeip
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 09 - homeip
   type: ss
-  server: 136.176.66.193
+  server: 35.158.143.139
   port: 443
-  cipher: chacha20-ietf-poly1305
-  password: SWBJ2eOCrLJkAAA
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: 🇩🇪 德国 (Germany) 18 - homeip
+- name: 🇩🇪 德国 (Germany) 10 - homeip
+  type: vless
+  server: 71b840t.de7.h1clayd.click
+  port: 443
+  uuid: 26843758-24de-4f76-b5d0-624038e353c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
+  servername: 71b840t.de7.h1clayd.click
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 11 - homeip
+  type: vless
+  server: kp09bn7y.easyiran.org
+  port: 8443
+  uuid: ee0311ec-5ad9-43de-82cb-c9b3e06848bf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: kp09bn7y.easyiran.org
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: kp09bn7y.easyiran.org
+- name: 🇩🇪 德国 (Germany) 12 - homeip
+  type: vless
+  server: 71b840t.de7.h1clayd.click
+  port: 443
+  uuid: 26843758-24de-4f76-b5d0-624038e353c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
+  servername: 71b840t.de7.h1clayd.click
+  client-fingerprint: edge
+- name: 🇩🇪 德国 (Germany) 13 - homeip
+  type: vless
+  server: ifi1.modemjibi.com
+  port: 993
+  uuid: 17ead557-8407-42ae-b9a1-f11a869f99c6
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ifi1.modemjibi.com.
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: ifi1.modemjibi.com.
+- name: 🇩🇪 德国 (Germany) 14 - homeip
   type: ss
-  server: 185.226.172.8
-  port: 8008
+  server: 213.202.208.199
+  port: 5000
   cipher: aes-256-gcm
-  password: XKFKl2rULjIp74
+  password: Y6R9pAtvxxzmGC
   udp: true
+- name: 🇩🇪 德国 (Germany) 15 - homeip
+  type: ss
+  server: 156.67.120.205
+  port: 51628
+  cipher: chacha20-ietf-poly1305
+  password: 29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF
+  udp: true
+- name: 🇩🇪 德国 (Germany) 16 - homeip
+  type: vless
+  server: 159.195.207.238
+  port: 49313
+  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇩🇪 德国 (Germany) 17 - homeip
+  type: vless
+  server: 46.247.109.135
+  port: 443
+  uuid: e5827b6d-aa77-4ab8-a670-24193cfd1ec5
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: K41mxSIT1WcM8QEiZQxs7n_qOroaPucFMHamzWICKVQ
+  servername: graff.cosmograff.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 18 - homeip
+  type: vless
+  server: 46.247.109.135
+  port: 443
+  uuid: e5827b6d-aa77-4ab8-a670-24193cfd1ec5
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: K41mxSIT1WcM8QEiZQxs7n_qOroaPucFMHamzWICKVQ
+  servername: graff.cosmograff.com
+  client-fingerprint: firefox
 - name: 🇩🇪 德国 (Germany) 19 - homeip
   type: ss
-  server: 8.211.53.194
+  server: 47.254.128.109
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
 - name: 🇩🇪 德国 (Germany) 20 - homeip
+  type: vless
+  server: 188.114.96.9
+  port: 443
+  uuid: 2e305ebe-f6e6-4689-b32f-cd04ab5ff541
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: IdB8ONMVbntuYT5t7t6cEJfw8vLrb.paGEs.DeV
+  network: ws
+  ws-opts:
+    path: /vl/9yvcoLdzdOXLUYfH7r5gwJhu1CHrj
+    headers:
+      Host: idb8onmvbntuyt5t7t6cejfw8vlrb.pages.dev
+- name: 🇩🇪 德国 (Germany) 21 - homeip
+  type: vless
+  server: 57.129.41.216
+  port: 80
+  uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: ov-germany1.09vpn.com
+- name: 🇩🇪 德国 (Germany) 22 - homeip
+  type: vless
+  server: 194.15.36.61
+  port: 443
+  uuid: e5827b6d-aa77-4ab8-a670-24193cfd1ec5
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: K41mxSIT1WcM8QEiZQxs7n_qOroaPucFMHamzWICKVQ
+  servername: playza-app.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 23 - homeip
+  type: vless
+  server: 57.129.41.216
+  port: 80
+  uuid: 18535741-e8b3-4b43-9348-785b55936751
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: 57.129.41.216
+- name: 🇩🇪 德国 (Germany) 24 - homeip
   type: vmess
-  server: 193.108.117.61
+  server: 193.108.119.87
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -205,51 +277,21 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇩🇪 德国 (Germany) 21 - homeip
-  type: vmess
-  server: avgobeat.org
-  port: 443
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  alterId: 0
-  cipher: auto
+  servername: ''
+- name: 🇩🇪 德国 (Germany) 25 - homeip
+  type: vless
+  server: ifi1.modemjibi.com
+  port: 993
+  uuid: 17ead557-8407-42ae-b9a1-f11a869f99c6
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: avgobeat.org
+  servername: ifi1.modemjibi.com
   network: ws
   ws-opts:
-    path: /linkvws
+    path: /
     headers:
-      Host: avgobeat.org
-- name: 🇩🇪 德国 (Germany) 22 - homeip
-  type: ss
-  server: 8.211.50.195
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 23 - homeip
-  type: ss
-  server: 8.209.117.187
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 24 - homeip
-  type: ss
-  server: 18.134.246.224
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 25 - homeip
-  type: ss
-  server: 47.245.173.25
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
+      Host: ifi1.modemjibi.com
 - name: 🇩🇪 德国 (Germany) 26 - homeip
   type: vmess
   server: 185.177.229.95
@@ -262,192 +304,6 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇩🇪 德国 (Germany) 27 - homeip
-  type: ss
-  server: 185.176.204.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 28 - homeip
-  type: vless
-  server: 159.195.207.238
-  port: 49313
-  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇩🇪 德国 (Germany) 29 - homeip
-  type: ss
-  server: 47.91.73.73
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 30 - homeip
-  type: ss
-  server: 178.162.254.38
-  port: 8388
-  cipher: aes-256-gcm
-  password: itzvpn@321
-  udp: true
-- name: 🇩🇪 德国 (Germany) 31 - homeip
-  type: ss
-  server: 47.254.149.88
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 32 - homeip
-  type: ss
-  server: 136.176.66.193
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: SWBJ2eOCrLJkAAA
-  udp: true
-- name: 🇩🇪 德国 (Germany) 33 - homeip
-  type: vmess
-  server: 193.108.119.87
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 34 - homeip
-  type: ss
-  server: 8.211.8.225
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 35 - homeip
-  type: vless
-  server: 195.206.235.72
-  port: 443
-  uuid: 26843758-24de-4f76-b5d0-624038e353c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
-  servername: 71b840t.de7.h1clayd.click
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 36 - homeip
-  type: vless
-  server: 159.195.207.238
-  port: 49313
-  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇩🇪 德国 (Germany) 37 - homeip
-  type: vmess
-  server: 185.177.229.95
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 38 - homeip
-  type: vless
-  server: 91.107.185.86
-  port: 16893
-  uuid: 80256d6f-7cd3-4a3a-8df6-2981e52551dc
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: dpmXAfLC6-Sf6cPjkQKGx_NliRQRFZ_oUiiPA5ALW0I
-  servername: play.google.com
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 39 - homeip
-  type: vless
-  server: 71b840t.de7.h1clayd.click
-  port: 443
-  uuid: 26843758-24de-4f76-b5d0-624038e353c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
-  servername: 71b840t.de7.h1clayd.click
-  client-fingerprint: edge
-- name: 🇩🇪 德国 (Germany) 40 - homeip
-  type: vless
-  server: 201.8.71.251
-  port: 443
-  uuid: 26843758-24de-4f76-b5d0-624038e353c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
-  servername: 71b840t.de7.h1clayd.click
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 41 - homeip
-  type: vmess
-  server: avgobeat.org
-  port: 443
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: avgobeat.org
-  network: ws
-  ws-opts:
-    path: /linkvws
-    headers:
-      Host: avgobeat.org
-- name: 🇩🇪 德国 (Germany) 42 - homeip
-  type: ss
-  server: 47.254.149.216
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 43 - homeip
-  type: ss
-  server: 47.254.171.1
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 44 - homeip
-  type: ss
-  server: 47.254.171.1
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 45 - homeip
-  type: ss
-  server: 47.254.149.216
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 46 - homeip
-  type: ss
-  server: 47.91.74.232
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 47 - homeip
-  type: ss
-  server: 8.209.119.127
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 48 - homeip
   type: vless
   server: 91.107.182.189
   port: 993
@@ -461,140 +317,44 @@ proxies:
     path: /
     headers:
       Host: hw8.iranichergh.com.
-- name: 🇩🇪 德国 (Germany) 49 - homeip
-  type: vless
-  server: 159.195.207.238
-  port: 49313
-  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+- name: 🇩🇪 德国 (Germany) 28 - homeip
+  type: vmess
+  server: dashboard.abdshop.top
+  port: 5382
+  uuid: d67ae4d2-5cbf-4a27-91a5-442495ba347b
+  alterId: 0
+  cipher: auto
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇩🇪 德国 (Germany) 50 - homeip
+- name: 🇩🇪 德国 (Germany) 29 - homeip
+  type: ss
+  server: 193.108.116.98
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 30 - homeip
+  type: ss
+  server: 136.176.66.193
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: SWBJ2eOCrLJkAAA
+  udp: true
+- name: 🇩🇪 德国 (Germany) 31 - homeip
   type: vless
-  server: 91.107.185.86
-  port: 16893
-  uuid: 80256d6f-7cd3-4a3a-8df6-2981e52551dc
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: dpmXAfLC6-Sf6cPjkQKGx_NliRQRFZ_oUiiPA5ALW0I
-  servername: play.google.com
-  client-fingerprint: safari
-- name: 🇩🇪 德国 (Germany) 51 - homeip
-  type: ss
-  server: 8.211.56.24
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 52 - homeip
-  type: ss
-  server: 8.211.56.24
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 53 - homeip
-  type: ss
-  server: 47.254.143.251
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 54 - homeip
-  type: ss
-  server: 47.254.143.169
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 55 - homeip
-  type: ss
-  server: 47.254.167.157
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 56 - homeip
-  type: vless
-  server: 159.195.207.238
-  port: 49313
-  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+  server: 57.129.41.216
+  port: 80
+  uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇩🇪 德国 (Germany) 57 - homeip
-  type: ss
-  server: 47.254.170.95
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 58 - homeip
-  type: ss
-  server: 47.245.174.67
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 59 - homeip
-  type: ss
-  server: 35.178.6.34
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 60 - homeip
-  type: ss
-  server: 8.209.106.54
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 61 - homeip
-  type: ss
-  server: 8.211.38.49
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 62 - homeip
-  type: ss
-  server: 8.209.96.89
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 63 - homeip
-  type: ss
-  server: 47.254.143.169
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 64 - homeip
-  type: vless
-  server: 191.217.215.228
-  port: 2096
-  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: st3b6e5.rumedia-cdn.com
   network: ws
   ws-opts:
-    path: /cdn/v3/live
+    path: /vless/
     headers:
-      Host: st3b6e5.rumedia-cdn.com
-- name: 🇩🇪 德国 (Germany) 65 - homeip
-  type: ss
-  server: 8.209.119.13
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 66 - homeip
+      Host: ov-germany1.09vpn.com
+- name: 🇩🇪 德国 (Germany) 32 - homeip
   type: vless
   server: 45.131.65.242
   port: 443
@@ -606,25 +366,90 @@ proxies:
     public-key: K41mxSIT1WcM8QEiZQxs7n_qOroaPucFMHamzWICKVQ
   servername: playza-app.com
   client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 67 - homeip
+- name: 🇩🇪 德国 (Germany) 33 - homeip
+  type: vmess
+  server: 193.108.119.87
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇩🇪 德国 (Germany) 34 - homeip
   type: ss
-  server: 8.211.57.86
+  server: 13.135.247.233
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
   udp: true
-- name: 🇩🇪 德国 (Germany) 68 - homeip
-  type: ss
-  server: 47.245.167.223
+- name: 🇩🇪 德国 (Germany) 35 - homeip
+  type: vless
+  server: 91.107.182.189
+  port: 993
+  uuid: 978d2a58-bd01-4b61-b953-dc8e66728460
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: hw8.iranichergh.com.
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: hw8.iranichergh.com.
+- name: 🇩🇪 德国 (Germany) 36 - homeip
+  type: vless
+  server: 45.86.158.239
   port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  uuid: 012c68c0-8f80-4f42-a6c3-1c30b775c2c1
   udp: true
-- name: 🇩🇪 德国 (Germany) 69 - homeip
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: V5QMSIW411RqZ4aR_6iQHpsgVgMEc1t_x2e6VT5-px4
+  servername: c86c75t.de8.hopnode.icu
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 37 - homeip
+  type: vless
+  server: 159.195.207.238
+  port: 49313
+  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇩🇪 德国 (Germany) 38 - homeip
+  type: ss
+  server: 57.129.113.16
+  port: 8388
+  cipher: chacha20-ietf-poly1305
+  password: NcAXc0UZI6yQJE1p8QmOv8
+  udp: true
+- name: 🇩🇪 德国 (Germany) 39 - homeip
   type: vless
   server: ov-germany1.09vpn.com
   port: 80
-  uuid: 7d74eae4-8a06-4306-a923-ad686f30bf26
+  uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: ov-germany1.09vpn.com
+- name: 🇩🇪 德国 (Germany) 40 - homeip
+  type: ss
+  server: 47.254.149.216
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 41 - homeip
+  type: vless
+  server: OV-Germany1.09vpn.com
+  port: 80
+  uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
   udp: true
   tls: false
   skip-cert-verify: true
@@ -633,42 +458,50 @@ proxies:
     path: /vless/
     headers:
       Host: OV-Germany1.09vpn.com
-- name: 🇩🇪 德国 (Germany) 70 - homeip
+- name: 🇩🇪 德国 (Germany) 42 - homeip
+  type: vless
+  server: d2hplu8rn1zhez.cloudfront.net
+  port: 443
+  uuid: f17a82cc-4b2b-49bc-8875-51c43cc49c36
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: d2hplu8rn1zhez.cloudfront.net
+  network: ws
+  ws-opts:
+    path: /api/v3/ws/events
+    headers:
+      Host: d2hplu8rn1zhez.cloudfront.net
+- name: 🇩🇪 德国 (Germany) 43 - homeip
+  type: vless
+  server: 159.195.207.238
+  port: 49313
+  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇩🇪 德国 (Germany) 44 - homeip
   type: ss
-  server: 8.211.57.86
+  server: 47.91.74.232
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: 🇩🇪 德国 (Germany) 71 - homeip
+- name: 🇩🇪 德国 (Germany) 45 - homeip
   type: ss
-  server: 47.245.173.25
+  server: 47.245.170.82
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: 🇩🇪 德国 (Germany) 72 - homeip
+- name: 🇩🇪 德国 (Germany) 46 - homeip
   type: ss
-  server: 47.245.180.177
+  server: 18.134.246.224
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
   udp: true
-- name: 🇩🇪 德国 (Germany) 73 - homeip
-  type: ss
-  server: 8.209.115.219
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 74 - homeip
-  type: ss
-  server: 8.220.81.25
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 75 - homeip
+- name: 🇩🇪 德国 (Germany) 47 - homeip
   type: vless
   server: hw7.jirjirakirani.com
   port: 993
@@ -682,91 +515,326 @@ proxies:
     path: /
     headers:
       Host: hw7.jirjirakirani.com.
-- name: 🇩🇪 德国 (Germany) 76 - homeip
-  type: ss
-  server: 47.245.170.82
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: 🇩🇪 德国 (Germany) 48 - homeip
+  type: vless
+  server: ifi1.modemjibi.com
+  port: 993
+  uuid: 17ead557-8407-42ae-b9a1-f11a869f99c6
   udp: true
-- name: 🇩🇪 德国 (Germany) 77 - homeip
-  type: ss
-  server: 8.211.56.98
+  tls: true
+  skip-cert-verify: true
+  servername: ifi1.modemjibi.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: ifi1.modemjibi.com
+- name: 🇩🇪 德国 (Germany) 49 - homeip
+  type: vless
+  server: 45.90.99.86
   port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  uuid: e5827b6d-aa77-4ab8-a670-24193cfd1ec5
   udp: true
-- name: 🇩🇪 德国 (Germany) 78 - homeip
-  type: ss
-  server: 8.220.83.202
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: K41mxSIT1WcM8QEiZQxs7n_qOroaPucFMHamzWICKVQ
+  servername: playza-app.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 50 - homeip
+  type: vless
+  server: tether.dev
   port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  uuid: dd2525ab-e5b7-58c4-a9b4-511100000000
   udp: true
-- name: 🇩🇪 德国 (Germany) 79 - homeip
-  type: ss
-  server: 47.254.169.3
+  tls: true
+  skip-cert-verify: true
+  servername: xtdp.akaram-5624-cba.workers.dev
+  network: ws
+  ws-opts:
+    path: /sync
+    headers:
+      Host: xtdp.akaram-5624-cba.workers.dev
+- name: 🇩🇪 德国 (Germany) 51 - homeip
+  type: vless
+  server: 159.195.207.238
+  port: 49313
+  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇩🇪 德国 (Germany) 52 - homeip
+  type: vmess
+  server: 204.12.225.226
   port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  alterId: 0
+  cipher: auto
   udp: true
-- name: 🇩🇪 德国 (Germany) 80 - homeip
+  tls: true
+  skip-cert-verify: true
+  servername: avgobeat.org
+  network: ws
+  ws-opts:
+    path: /linkvws
+    headers:
+      Host: avgobeat.org
+- name: 🇩🇪 德国 (Germany) 53 - homeip
+  type: vless
+  server: 104.21.43.115
+  port: 443
+  uuid: ccaa9413-2163-466e-a915-29c215b0be0a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: nETra-28E601.rUzgarsiS053GmaiLCoMSAccOunT.wOrKErs.DEV
+  network: ws
+  ws-opts:
+    path: /vl/77fpEQtFkK8EbA8c6?ed=2560
+    headers:
+      Host: netra-28e601.ruzgarsis053gmailcomsaccount.workers.dev
+- name: 🇩🇪 德国 (Germany) 54 - homeip
   type: ss
-  server: 52.56.191.141
+  server: 13.40.153.225
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
   udp: true
-- name: 🇩🇪 德国 (Germany) 81 - homeip
+- name: 🇩🇪 德国 (Germany) 55 - homeip
   type: ss
-  server: 47.245.174.186
+  server: 47.254.149.216
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: 🇩🇪 德国 (Germany) 82 - homeip
+- name: 🇩🇪 德国 (Germany) 56 - homeip
+  type: vless
+  server: ov-germany1.09vpn.com
+  port: 80
+  uuid: 7d74eae4-8a06-4306-a923-ad686f30bf26
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: OV-Germany1.09vpn.com
+- name: 🇩🇪 德国 (Germany) 57 - homeip
   type: ss
-  server: 47.245.170.82
+  server: 107.151.141.238
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 58 - homeip
+  type: ss
+  server: 8.211.38.49
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: 🇩🇪 德国 (Germany) 83 - homeip
-  type: ss
-  server: 8.211.56.132
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 84 - homeip
-  type: ss
-  server: 47.254.143.251
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 85 - homeip
-  type: ss
-  server: 8.209.80.18
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 86 - homeip
-  type: ss
-  server: 8.209.106.54
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 87 - homeip
+- name: 🇩🇪 德国 (Germany) 59 - homeip
   type: ss
   server: 47.254.149.88
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: 🇩🇪 德国 (Germany) 88 - homeip
+- name: 🇩🇪 德国 (Germany) 60 - homeip
+  type: ss
+  server: 35.178.6.34
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 61 - homeip
+  type: ss
+  server: 47.245.167.223
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 62 - homeip
+  type: ss
+  server: 107.151.141.238
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 63 - homeip
+  type: ss
+  server: 13.135.66.202
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 64 - homeip
+  type: ss
+  server: 47.254.170.95
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 65 - homeip
+  type: ss
+  server: 185.176.204.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 66 - homeip
+  type: ss
+  server: 8.209.72.224
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 67 - homeip
+  type: vmess
+  server: 193.108.117.61
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇩🇪 德国 (Germany) 68 - homeip
+  type: vless
+  server: 83.243.86.189
+  port: 443
+  uuid: cd78f948-69a7-43e6-b1b3-fa09eba50d5d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: jfPQXsfvAIZNCDFvW_W3n3Akt6HJv1GD6XaWSApmPGk
+  servername: www.tradingview.com
+  client-fingerprint: firefox
+- name: 🇩🇪 德国 (Germany) 69 - homeip
+  type: vless
+  server: 89.167.2.185
+  port: 993
+  uuid: 17ead557-8407-42ae-b9a1-f11a869f99c6
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ifi1.modemjibi.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: ifi1.modemjibi.com
+- name: 🇩🇪 德国 (Germany) 70 - homeip
+  type: vless
+  server: 31.76.35.90
+  port: 443
+  uuid: 9af37b34-dd12-4a8b-923a-da0682489780
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 31.76.35.90
+- name: 🇩🇪 德国 (Germany) 71 - homeip
+  type: vmess
+  server: 192.9.250.241
+  port: 443
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: avgobeat.org
+  network: ws
+  ws-opts:
+    path: /linkvws
+    headers:
+      Host: avgobeat.org
+- name: 🇩🇪 德国 (Germany) 72 - homeip
+  type: vless
+  server: 104.27.109.16
+  port: 443
+  uuid: 67ab86b7-69fb-41bf-8967-290cbd08f0ac
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jLDmwA9CfRug7b03Cr1vs.paGes.DEV
+  network: ws
+  ws-opts:
+    path: /vl/43gYvFJEPmUtPFSZ?ed=2560
+    headers:
+      Host: jldmwa9cfrug7b03cr1vs.pages.dev
+- name: 🇩🇪 德国 (Germany) 73 - homeip
+  type: vless
+  server: hw7.jirjirakirani.com
+  port: 993
+  uuid: 52406fc7-b008-4985-8de1-4bc43b2b873a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: hw7.jirjirakirani.com.
+  network: ws
+  ws-opts:
+    path: /?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM
+    headers:
+      Host: hw7.jirjirakirani.com.
+- name: 🇩🇪 德国 (Germany) 74 - homeip
+  type: vless
+  server: ifi1.modemjibi.com
+  port: 993
+  uuid: 17ead557-8407-42ae-b9a1-f11a869f99c6
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ifi1.modemjibi.com.
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: ifi1.modemjibi.com
+- name: 🇩🇪 德国 (Germany) 75 - homeip
+  type: vless
+  server: 45.131.65.242
+  port: 443
+  uuid: e5827b6d-aa77-4ab8-a670-24193cfd1ec5
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: K41mxSIT1WcM8QEiZQxs7n_qOroaPucFMHamzWICKVQ
+  servername: playza-app.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 76 - homeip
+  type: vless
+  server: 159.195.207.238
+  port: 49313
+  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇩🇪 德国 (Germany) 77 - homeip
+  type: vmess
+  server: 193.108.117.61
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇩🇪 德国 (Germany) 78 - homeip
+  type: vless
+  server: 46.62.152.237
+  port: 8009
+  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: hy.cksurge.ir
+- name: 🇩🇪 德国 (Germany) 79 - homeip
   type: vless
   server: 46.247.109.135
   port: 443
@@ -778,58 +846,55 @@ proxies:
     public-key: K41mxSIT1WcM8QEiZQxs7n_qOroaPucFMHamzWICKVQ
   servername: graff.cosmograff.com
   client-fingerprint: firefox
-- name: 🇩🇪 德国 (Germany) 89 - homeip
+- name: 🇩🇪 德国 (Germany) 80 - homeip
   type: ss
-  server: 47.91.74.232
+  server: 185.226.172.8
+  port: 8008
+  cipher: aes-256-gcm
+  password: XKFKl2rULjIp74
+  udp: true
+- name: 🇩🇪 德国 (Germany) 81 - homeip
+  type: ss
+  server: 47.245.173.25
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: 🇩🇪 德国 (Germany) 90 - homeip
+- name: 🇩🇪 德国 (Germany) 82 - homeip
   type: ss
-  server: 8.209.72.224
+  server: 47.254.171.1
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: 🇩🇪 德国 (Germany) 91 - homeip
-  type: ss
-  server: 8.209.72.224
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: 🇩🇪 德国 (Germany) 83 - homeip
+  type: vmess
+  server: 185.177.229.95
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-- name: 🇩🇪 德国 (Germany) 92 - homeip
-  type: ss
-  server: 47.254.170.95
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 93 - homeip
-  type: ss
-  server: 13.135.66.202
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 94 - homeip
-  type: ss
-  server: 35.178.6.34
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 95 - homeip
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇩🇪 德国 (Germany) 84 - homeip
   type: ss
   server: 47.245.174.67
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: 🇩🇪 德国 (Germany) 96 - homeip
+- name: 🇩🇪 德国 (Germany) 85 - homeip
   type: ss
-  server: 47.254.149.216
+  server: 8.220.83.236
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 86 - homeip
+  type: ss
+  server: 47.254.175.2
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
@@ -925,16 +990,6 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 84 - homeip
   - 🇩🇪 德国 (Germany) 85 - homeip
   - 🇩🇪 德国 (Germany) 86 - homeip
-  - 🇩🇪 德国 (Germany) 87 - homeip
-  - 🇩🇪 德国 (Germany) 88 - homeip
-  - 🇩🇪 德国 (Germany) 89 - homeip
-  - 🇩🇪 德国 (Germany) 90 - homeip
-  - 🇩🇪 德国 (Germany) 91 - homeip
-  - 🇩🇪 德国 (Germany) 92 - homeip
-  - 🇩🇪 德国 (Germany) 93 - homeip
-  - 🇩🇪 德国 (Germany) 94 - homeip
-  - 🇩🇪 德国 (Germany) 95 - homeip
-  - 🇩🇪 德国 (Germany) 96 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -1026,15 +1081,5 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 84 - homeip
   - 🇩🇪 德国 (Germany) 85 - homeip
   - 🇩🇪 德国 (Germany) 86 - homeip
-  - 🇩🇪 德国 (Germany) 87 - homeip
-  - 🇩🇪 德国 (Germany) 88 - homeip
-  - 🇩🇪 德国 (Germany) 89 - homeip
-  - 🇩🇪 德国 (Germany) 90 - homeip
-  - 🇩🇪 德国 (Germany) 91 - homeip
-  - 🇩🇪 德国 (Germany) 92 - homeip
-  - 🇩🇪 德国 (Germany) 93 - homeip
-  - 🇩🇪 德国 (Germany) 94 - homeip
-  - 🇩🇪 德国 (Germany) 95 - homeip
-  - 🇩🇪 德国 (Germany) 96 - homeip
 rules:
 - MATCH,PROXIES
