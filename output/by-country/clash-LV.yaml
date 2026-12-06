@@ -6,20 +6,6 @@ log-level: info
 proxies:
 - name: 🇱🇻 LV 01 - homeip
   type: vless
-  server: dl.plumstatic.com
-  port: 443
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: dl.plumstatic.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: dl.plumstatic.com
-- name: 🇱🇻 LV 02 - homeip
-  type: vless
   server: s3.plumstatic.com
   port: 443
   uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
@@ -32,6 +18,20 @@ proxies:
     path: /ws
     headers:
       Host: s3.plumstatic.com
+- name: 🇱🇻 LV 02 - homeip
+  type: vless
+  server: dl.plumstatic.com
+  port: 443
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: dl.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: dl.plumstatic.com
 proxy-groups:
 - name: PROXIES
   type: select
