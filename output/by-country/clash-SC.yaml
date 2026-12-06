@@ -15,25 +15,25 @@ proxies:
   servername: de.omgcloud.ru
 - name: 🇸🇨 SC 02 - homeip
   type: vless
-  server: 196.196.148.85
+  server: e89a95t.es4.nodegate.club
   port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: firefox
+    public-key: iUKBATPLoOIEKrcfu55qEAIbp7mBKffOFtuE04H_rxM
+  servername: e89a95t.es4.nodegate.club
+  client-fingerprint: chrome
 - name: 🇸🇨 SC 03 - homeip
   type: vless
-  server: 45.145.56.45
+  server: 45.145.56.87
   port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  uuid: 6ff8a124-831e-457f-b63b-1a87f82fe2cf
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 45.145.56.78
+  servername: de.omgcloud.ru
 - name: 🇸🇨 SC 04 - homeip
   type: vless
   server: 45.145.56.45
@@ -66,18 +66,6 @@ proxies:
   servername: 45.145.56.78
 - name: 🇸🇨 SC 07 - homeip
   type: vless
-  server: 196.196.148.85
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: firefox
-- name: 🇸🇨 SC 08 - homeip
-  type: vless
   server: 45.145.56.45
   port: 443
   uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
@@ -85,6 +73,24 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 45.145.56.78
+- name: 🇸🇨 SC 08 - homeip
+  type: vless
+  server: 45.145.56.134
+  port: 443
+  uuid: 881ae950-6a86-491e-aa90-7087d243637c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: de5.omgcloud.ru
+- name: 🇸🇨 SC 09 - homeip
+  type: vless
+  server: 45.145.56.134
+  port: 443
+  uuid: 881ae950-6a86-491e-aa90-7087d243637c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: de5.omgcloud.ru
 proxy-groups:
 - name: PROXIES
   type: select
@@ -98,6 +104,7 @@ proxy-groups:
   - 🇸🇨 SC 06 - homeip
   - 🇸🇨 SC 07 - homeip
   - 🇸🇨 SC 08 - homeip
+  - 🇸🇨 SC 09 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -111,5 +118,6 @@ proxy-groups:
   - 🇸🇨 SC 06 - homeip
   - 🇸🇨 SC 07 - homeip
   - 🇸🇨 SC 08 - homeip
+  - 🇸🇨 SC 09 - homeip
 rules:
 - MATCH,PROXIES

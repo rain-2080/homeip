@@ -4,31 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇿 CZ 01 - homeip
+- name: 🇭🇺 HU 01 - homeip
   type: vless
-  server: 153.76.190.31
+  server: 172.67.131.125
   port: 2083
-  uuid: d6eb8a46-e6a4-4891-b22e-dfaa609c6afd
+  uuid: f418674e-f518-4318-8ff9-e10000000046
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: speedtestmark.com
+  servername: smart-edge-424.arti98399-1905.workers.dev
   network: ws
   ws-opts:
-    path: /vless-ws
+    path: /sync
     headers:
-      Host: 153.76.190.31
+      Host: smart-edge-424.arti98399-1905.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇨🇿 CZ 01 - homeip
+  - 🇭🇺 HU 01 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇿 CZ 01 - homeip
+  - 🇭🇺 HU 01 - homeip
 rules:
 - MATCH,PROXIES

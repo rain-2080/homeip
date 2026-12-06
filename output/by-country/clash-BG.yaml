@@ -8,6 +8,34 @@ proxies:
   type: vless
   server: assets2.plumstatic.com
   port: 443
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: assets2.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: assets2.plumstatic.com
+- name: 🇧🇬 BG 02 - homeip
+  type: vless
+  server: mirror.plumstatic.com
+  port: 443
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: mirror.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: mirror.plumstatic.com
+- name: 🇧🇬 BG 03 - homeip
+  type: vless
+  server: assets2.plumstatic.com
+  port: 443
   uuid: c9c0a897-3a9a-461d-9185-50654ed88180
   udp: true
   tls: true
@@ -24,11 +52,15 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇧🇬 BG 01 - homeip
+  - 🇧🇬 BG 02 - homeip
+  - 🇧🇬 BG 03 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇧🇬 BG 01 - homeip
+  - 🇧🇬 BG 02 - homeip
+  - 🇧🇬 BG 03 - homeip
 rules:
 - MATCH,PROXIES

@@ -6,6 +6,20 @@ log-level: info
 proxies:
 - name: 🇫🇮 FI 01 - homeip
   type: vless
+  server: 77.232.140.7
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-5a447647929f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: bbz1x6eau6gs.88bahpu62r.workers.dev
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/5a447647929f
+    headers:
+      Host: bbz1x6eau6gs.88bahpu62r.workers.dev
+- name: 🇫🇮 FI 02 - homeip
+  type: vless
   server: 45.144.234.157
   port: 14430
   uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
@@ -23,11 +37,13 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇫🇮 FI 01 - homeip
+  - 🇫🇮 FI 02 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇫🇮 FI 01 - homeip
+  - 🇫🇮 FI 02 - homeip
 rules:
 - MATCH,PROXIES
