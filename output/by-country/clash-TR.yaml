@@ -5,6 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - homeip
+  type: ss
+  server: 194.87.41.228
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: JU2q16VbzePsdasZEbPXWT
+  udp: true
+- name: 🇹🇷 土耳其 (Turkey) 02 - homeip
   type: vless
   server: 188.132.174.237
   port: 44309
@@ -12,14 +19,14 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇹🇷 土耳其 (Turkey) 02 - homeip
-  type: ss
-  server: 194.87.41.228
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: JU2q16VbzePsdasZEbPXWT
-  udp: true
 - name: 🇹🇷 土耳其 (Turkey) 03 - homeip
+  type: ss
+  server: netherlandemg.zeromusix.top
+  port: 6464
+  cipher: chacha20-ietf-poly1305
+  password: I2a_NSONeVOie_XwIv6nNs5aZrqFpGgM
+  udp: true
+- name: 🇹🇷 土耳其 (Turkey) 04 - homeip
   type: ss
   server: 194.87.41.228
   port: 443
@@ -34,6 +41,7 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 01 - homeip
   - 🇹🇷 土耳其 (Turkey) 02 - homeip
   - 🇹🇷 土耳其 (Turkey) 03 - homeip
+  - 🇹🇷 土耳其 (Turkey) 04 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -42,5 +50,6 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 01 - homeip
   - 🇹🇷 土耳其 (Turkey) 02 - homeip
   - 🇹🇷 土耳其 (Turkey) 03 - homeip
+  - 🇹🇷 土耳其 (Turkey) 04 - homeip
 rules:
 - MATCH,PROXIES
