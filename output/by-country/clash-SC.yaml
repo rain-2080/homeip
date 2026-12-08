@@ -6,16 +6,13 @@ log-level: info
 proxies:
 - name: 🇸🇨 SC 01 - homeip
   type: vless
-  server: 196.196.148.85
+  server: 45.145.56.45
   port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: chrome
+  servername: 45.145.56.78
 - name: 🇸🇨 SC 02 - homeip
   type: vless
   server: 45.145.56.45
@@ -27,15 +24,15 @@ proxies:
   servername: 45.145.56.78
 - name: 🇸🇨 SC 03 - homeip
   type: vless
-  server: e89a95t.es4.nodegate.club
+  server: 196.242.3.9
   port: 443
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: iUKBATPLoOIEKrcfu55qEAIbp7mBKffOFtuE04H_rxM
-  servername: e89a95t.es4.nodegate.club
+    public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
+  servername: c12d96t.es7.h1clayd.click
   client-fingerprint: chrome
 - name: 🇸🇨 SC 04 - homeip
   type: vless
@@ -48,6 +45,66 @@ proxies:
   servername: 45.145.56.78
 - name: 🇸🇨 SC 05 - homeip
   type: vless
+  server: 196.196.148.85
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: firefox
+- name: 🇸🇨 SC 06 - homeip
+  type: vless
+  server: 196.196.148.85
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: chrome
+- name: 🇸🇨 SC 07 - homeip
+  type: vless
+  server: 196.196.148.85
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: chrome
+- name: 🇸🇨 SC 08 - homeip
+  type: vless
+  server: 196.196.148.85
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: firefox
+- name: 🇸🇨 SC 09 - homeip
+  type: vless
+  server: 196.196.148.85
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: chrome
+- name: 🇸🇨 SC 10 - homeip
+  type: vless
   server: 196.242.3.9
   port: 443
   uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
@@ -57,16 +114,7 @@ proxies:
   reality-opts:
     public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
   servername: c12d96t.es7.h1clayd.click
-  client-fingerprint: firefox
-- name: 🇸🇨 SC 06 - homeip
-  type: vless
-  server: 45.145.56.45
-  port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 45.145.56.78
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -78,6 +126,10 @@ proxy-groups:
   - 🇸🇨 SC 04 - homeip
   - 🇸🇨 SC 05 - homeip
   - 🇸🇨 SC 06 - homeip
+  - 🇸🇨 SC 07 - homeip
+  - 🇸🇨 SC 08 - homeip
+  - 🇸🇨 SC 09 - homeip
+  - 🇸🇨 SC 10 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -89,5 +141,9 @@ proxy-groups:
   - 🇸🇨 SC 04 - homeip
   - 🇸🇨 SC 05 - homeip
   - 🇸🇨 SC 06 - homeip
+  - 🇸🇨 SC 07 - homeip
+  - 🇸🇨 SC 08 - homeip
+  - 🇸🇨 SC 09 - homeip
+  - 🇸🇨 SC 10 - homeip
 rules:
 - MATCH,PROXIES

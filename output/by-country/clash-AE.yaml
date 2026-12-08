@@ -5,18 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇪 阿联酋 (UAE) 01 - homeip
-  type: vless
-  server: 95.174.68.188
-  port: 14430
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  type: ss
+  server: 151.241.19.29
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 95.174.68.188
 - name: 🇦🇪 阿联酋 (UAE) 02 - homeip
   type: vless
   server: 95.174.68.188
@@ -46,18 +40,24 @@ proxies:
   udp: true
 - name: 🇦🇪 阿联酋 (UAE) 05 - homeip
   type: ss
-  server: 151.241.19.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇪 阿联酋 (UAE) 06 - homeip
-  type: ss
   server: 89.125.151.127
   port: 443
   cipher: chacha20-ietf-poly1305
   password: 2RXtncRmxOCPnNJvr9E2Ko
   udp: true
+- name: 🇦🇪 阿联酋 (UAE) 06 - homeip
+  type: vless
+  server: 95.174.68.188
+  port: 14430
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 95.174.68.188
 - name: 🇦🇪 阿联酋 (UAE) 07 - homeip
   type: vless
   server: 95.174.68.188
@@ -72,39 +72,45 @@ proxies:
     headers:
       Host: 95.174.68.188
 - name: 🇦🇪 阿联酋 (UAE) 08 - homeip
-  type: ss
-  server: 151.241.19.29
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇪 阿联酋 (UAE) 09 - homeip
   type: vless
-  server: 84.235.244.108
-  port: 22573
-  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+  server: 95.174.68.188
+  port: 14430
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
   udp: true
   tls: false
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /
+    path: /vless
     headers:
-      Host: uae.unixzone.us
+      Host: 95.174.68.188
+- name: 🇦🇪 阿联酋 (UAE) 09 - homeip
+  type: vless
+  server: 95.174.68.188
+  port: 14430
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 95.174.68.188
 - name: 🇦🇪 阿联酋 (UAE) 10 - homeip
   type: vless
-  server: blob.plumstatic.com
+  server: static.plumstatic.com
   port: 443
   uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: blob.plumstatic.com
+  servername: static.plumstatic.com
   network: ws
   ws-opts:
     path: /ws
     headers:
-      Host: blob.plumstatic.com
+      Host: static.plumstatic.com
 - name: 🇦🇪 阿联酋 (UAE) 11 - homeip
   type: vless
   server: 95.174.68.188
@@ -120,73 +126,38 @@ proxies:
       Host: 95.174.68.188
 - name: 🇦🇪 阿联酋 (UAE) 12 - homeip
   type: vless
-  server: 95.174.68.188
-  port: 14430
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  server: 84.235.244.108
+  port: 22573
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
   udp: true
   tls: false
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /vless
+    path: /
     headers:
-      Host: 95.174.68.188
+      Host: uae.unixzone.us
 - name: 🇦🇪 阿联酋 (UAE) 13 - homeip
   type: vless
-  server: static.plumstatic.com
+  server: blob.plumstatic.com
   port: 443
   uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: static.plumstatic.com
+  servername: blob.plumstatic.com
   network: ws
   ws-opts:
     path: /ws
     headers:
-      Host: static.plumstatic.com
+      Host: blob.plumstatic.com
 - name: 🇦🇪 阿联酋 (UAE) 14 - homeip
-  type: vless
-  server: 95.174.68.188
-  port: 14430
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 95.174.68.188
-- name: 🇦🇪 阿联酋 (UAE) 15 - homeip
-  type: vless
-  server: 95.174.68.188
-  port: 14430
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 95.174.68.188
-- name: 🇦🇪 阿联酋 (UAE) 16 - homeip
   type: ss
   server: 89.125.151.127
   port: 443
   cipher: chacha20-ietf-poly1305
   password: 2RXtncRmxOCPnNJvr9E2Ko
   udp: true
-- name: 🇦🇪 阿联酋 (UAE) 17 - homeip
-  type: vless
-  server: 217.60.147.54
-  port: 443
-  uuid: c92f130b-7679-49eb-9473-8b6fea5dd0cf
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 217.60.147.54
 proxy-groups:
 - name: PROXIES
   type: select
@@ -206,9 +177,6 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 12 - homeip
   - 🇦🇪 阿联酋 (UAE) 13 - homeip
   - 🇦🇪 阿联酋 (UAE) 14 - homeip
-  - 🇦🇪 阿联酋 (UAE) 15 - homeip
-  - 🇦🇪 阿联酋 (UAE) 16 - homeip
-  - 🇦🇪 阿联酋 (UAE) 17 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -228,8 +196,5 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 12 - homeip
   - 🇦🇪 阿联酋 (UAE) 13 - homeip
   - 🇦🇪 阿联酋 (UAE) 14 - homeip
-  - 🇦🇪 阿联酋 (UAE) 15 - homeip
-  - 🇦🇪 阿联酋 (UAE) 16 - homeip
-  - 🇦🇪 阿联酋 (UAE) 17 - homeip
 rules:
 - MATCH,PROXIES
