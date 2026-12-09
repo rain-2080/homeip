@@ -5,30 +5,41 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - homeip
-  type: vless
-  server: 78.135.73.190
-  port: 443
-  uuid: 4f0a9990-90f4-44a4-ba9c-ea0ebc0a9e18
+  type: ss
+  server: tr.subscriptionservice.ir
+  port: 2089
+  cipher: chacha20-ietf-poly1305
+  password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: direct-turkey.gamecenter-apple.info
-  network: ws
-  ws-opts:
-    path: /2PDrNF7CCXQrRUSXflJ1Mw3l
-    headers:
-      Host: direct-turkey.gamecenter-apple.info
+- name: 🇹🇷 土耳其 (Turkey) 02 - homeip
+  type: ss
+  server: tr.subscriptionservice.ir
+  port: 2089
+  cipher: chacha20-ietf-poly1305
+  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
+  udp: true
+- name: 🇹🇷 土耳其 (Turkey) 03 - homeip
+  type: ss
+  server: tr.subscriptionservice.ir
+  port: 2089
+  cipher: chacha20-ietf-poly1305
+  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - homeip
+  - 🇹🇷 土耳其 (Turkey) 02 - homeip
+  - 🇹🇷 土耳其 (Turkey) 03 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - homeip
+  - 🇹🇷 土耳其 (Turkey) 02 - homeip
+  - 🇹🇷 土耳其 (Turkey) 03 - homeip
 rules:
 - MATCH,PROXIES
