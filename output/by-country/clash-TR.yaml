@@ -9,20 +9,6 @@ proxies:
   server: tr.subscriptionservice.ir
   port: 2089
   cipher: chacha20-ietf-poly1305
-  password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
-  udp: true
-- name: 🇹🇷 土耳其 (Turkey) 02 - homeip
-  type: ss
-  server: tr.subscriptionservice.ir
-  port: 2089
-  cipher: chacha20-ietf-poly1305
-  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
-  udp: true
-- name: 🇹🇷 土耳其 (Turkey) 03 - homeip
-  type: ss
-  server: tr.subscriptionservice.ir
-  port: 2089
-  cipher: chacha20-ietf-poly1305
   password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
   udp: true
 proxy-groups:
@@ -31,15 +17,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - homeip
-  - 🇹🇷 土耳其 (Turkey) 02 - homeip
-  - 🇹🇷 土耳其 (Turkey) 03 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - homeip
-  - 🇹🇷 土耳其 (Turkey) 02 - homeip
-  - 🇹🇷 土耳其 (Turkey) 03 - homeip
 rules:
 - MATCH,PROXIES

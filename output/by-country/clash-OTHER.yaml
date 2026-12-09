@@ -6,35 +6,35 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - homeip
   type: vless
-  server: 104.16.10.9
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  server: 104.24.9.103
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 02 - homeip
-  type: vless
-  server: proxy-34l.pages.dev
-  port: 2087
-  uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxy-34l.pages.dev
+  servername: site.check-looks.space
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: proxy-34l.pages.dev
+      Host: site.check-looks.space
+- name: 🌐 其他地区 (Other) 02 - homeip
+  type: vless
+  server: oracle.585456.xyz
+  port: 443
+  uuid: ee1075f8-9e83-45d5-969d-8fd7c122d4af
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: oracle.585456.xyz
+  network: ws
+  ws-opts:
+    path: /oracle-ws
+    headers:
+      Host: oracle.585456.xyz
 - name: 🌐 其他地区 (Other) 03 - homeip
   type: vless
-  server: 104.18.41.190
+  server: 172.64.155.209
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -47,33 +47,77 @@ proxies:
       Host: free.nadun.store
 - name: 🌐 其他地区 (Other) 04 - homeip
   type: vless
-  server: 104.26.13.31
-  port: 8080
-  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+  server: 172.64.190.13
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: jp3.yohototo.top
   network: ws
   ws-opts:
-    path: /
+    path: /tyxyws
     headers:
-      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
+      Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 05 - homeip
   type: vless
-  server: www.gov.se
-  port: 8080
-  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
+  server: 104.16.10.9
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 06 - homeip
+  type: vless
+  server: 172.64.150.13
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
-- name: 🌐 其他地区 (Other) 06 - homeip
+      Host: site.check-looks.space
+- name: 🌐 其他地区 (Other) 07 - homeip
   type: vless
-  server: 188.114.98.0
+  server: 104.17.145.145
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+    headers:
+      Host: site.check-looks.space
+- name: 🌐 其他地区 (Other) 08 - homeip
+  type: vless
+  server: 104.17.145.145
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: 🌐 其他地区 (Other) 09 - homeip
+  type: vless
+  server: 104.18.37.228
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -84,33 +128,94 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: 🌐 其他地区 (Other) 07 - homeip
+- name: 🌐 其他地区 (Other) 10 - homeip
   type: vless
-  server: 104.16.244.34
-  port: 2053
-  uuid: 97514cec-cf70-42b1-9743-3f89122adc8e
+  server: 172.67.74.177
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: cffq.pages.dev
+  servername: site.check-looks.space
   network: ws
   ws-opts:
-    path: /?ed=2560fp=chrome
+    path: /
     headers:
-      Host: cffq.pages.dev
-- name: 🌐 其他地区 (Other) 08 - homeip
+      Host: site.check-looks.space
+- name: 🌐 其他地区 (Other) 11 - homeip
   type: vless
-  server: 104.18.109.147
-  port: 2052
-  uuid: c29d39bd-92a4-45db-bb61-56013998617c
+  server: 172.64.150.205
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: site.check-looks.space
   network: ws
   ws-opts:
-    path: /Telegram-XV2ry2?ed=2048
+    path: /
     headers:
-      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
+      Host: site.check-looks.space
+- name: 🌐 其他地区 (Other) 12 - homeip
+  type: vless
+  server: 104.17.3.81
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: 🌐 其他地区 (Other) 13 - homeip
+  type: vmess
+  server: 188.114.99.137
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: v2ray1.dozapp.xyz
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: 🌐 其他地区 (Other) 14 - homeip
+  type: vmess
+  server: 188.114.96.3
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: v2ray1.dozapp.xyz
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: 🌐 其他地区 (Other) 15 - homeip
+  type: vless
+  server: 104.26.14.111
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
 proxy-groups:
 - name: PROXIES
   type: select
@@ -124,6 +229,13 @@ proxy-groups:
   - 🌐 其他地区 (Other) 06 - homeip
   - 🌐 其他地区 (Other) 07 - homeip
   - 🌐 其他地区 (Other) 08 - homeip
+  - 🌐 其他地区 (Other) 09 - homeip
+  - 🌐 其他地区 (Other) 10 - homeip
+  - 🌐 其他地区 (Other) 11 - homeip
+  - 🌐 其他地区 (Other) 12 - homeip
+  - 🌐 其他地区 (Other) 13 - homeip
+  - 🌐 其他地区 (Other) 14 - homeip
+  - 🌐 其他地区 (Other) 15 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -137,5 +249,12 @@ proxy-groups:
   - 🌐 其他地区 (Other) 06 - homeip
   - 🌐 其他地区 (Other) 07 - homeip
   - 🌐 其他地区 (Other) 08 - homeip
+  - 🌐 其他地区 (Other) 09 - homeip
+  - 🌐 其他地区 (Other) 10 - homeip
+  - 🌐 其他地区 (Other) 11 - homeip
+  - 🌐 其他地区 (Other) 12 - homeip
+  - 🌐 其他地区 (Other) 13 - homeip
+  - 🌐 其他地区 (Other) 14 - homeip
+  - 🌐 其他地区 (Other) 15 - homeip
 rules:
 - MATCH,PROXIES
