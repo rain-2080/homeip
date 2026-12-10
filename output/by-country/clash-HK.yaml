@@ -5,13 +5,37 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 - homeip
-  type: ss
-  server: 213.176.92.148
-  port: 40647
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  type: vmess
+  server: 38.55.96.246
+  port: 2082
+  uuid: e8d0f1ad-1b9c-4d92-a334-449dc4c38ff8
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vmess
+    headers:
+      Host: ''
 - name: 🇭🇰 中国香港 (Hong Kong) 02 - homeip
+  type: vmess
+  server: bYWXdhIRqKJj8XAZ.v.3dns.vip
+  port: 443
+  uuid: 234a80412b4d44a3a8d8523cbfd58dc4
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: bYWXdhIRqKJj8XAZ.v.3dns.vip
+  network: ws
+  ws-opts:
+    path: /ws-vmess
+    headers:
+      Host: bYWXdhIRqKJj8XAZ.v.3dns.vip
+- name: 🇭🇰 中国香港 (Hong Kong) 03 - homeip
   type: vmess
   server: bywxdhirqkjj8xaz.v.3dns.vip
   port: 443
@@ -27,15 +51,6 @@ proxies:
     path: /ws-vmess
     headers:
       Host: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 03 - homeip
-  type: vless
-  server: 91.199.84.134
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: speedtest.net
 - name: 🇭🇰 中国香港 (Hong Kong) 04 - homeip
   type: vmess
   server: 156.245.232.239
@@ -52,12 +67,21 @@ proxies:
     headers:
       Host: ''
 - name: 🇭🇰 中国香港 (Hong Kong) 05 - homeip
-  type: ss
-  server: 213.176.92.148
-  port: 40647
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  type: vmess
+  server: bywxdhirqkjj8xaz.v.3dns.vip
+  port: 443
+  uuid: 234a80412b4d44a3a8d8523cbfd58dc4
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+  network: ws
+  ws-opts:
+    path: /ws-vmess
+    headers:
+      Host: ''
 - name: 🇭🇰 中国香港 (Hong Kong) 06 - homeip
   type: ss
   server: 47.242.116.137
@@ -65,6 +89,106 @@ proxies:
   cipher: aes-256-gcm
   password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
   udp: true
+- name: 🇭🇰 中国香港 (Hong Kong) 07 - homeip
+  type: vmess
+  server: 156.245.232.239
+  port: 35043
+  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: ''
+    headers:
+      Host: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 08 - homeip
+  type: vmess
+  server: 47.86.90.31
+  port: 443
+  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: bywxdhirqkjj8xaz.v.3dns.vip
+  network: ws
+  ws-opts:
+    path: /ws-vmess
+    headers:
+      Host: bywxdhirqkjj8xaz.v.3dns.vip
+- name: 🇭🇰 中国香港 (Hong Kong) 09 - homeip
+  type: ss
+  server: leviko-fi9955.shopingggg.ir
+  port: 40647
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  udp: true
+- name: 🇭🇰 中国香港 (Hong Kong) 10 - homeip
+  type: vmess
+  server: 156.245.232.239
+  port: 35043
+  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: ''
+    headers:
+      Host: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 11 - homeip
+  type: vmess
+  server: 156.245.232.239
+  port: 35043
+  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 12 - homeip
+  type: vmess
+  server: bywxdhirqkjj8xaz.v.3dns.vip
+  port: 443
+  uuid: 234a80412b4d44a3a8d8523cbfd58dc4
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+  network: ws
+  ws-opts:
+    path: /ws-vmess
+    headers:
+      Host: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 13 - homeip
+  type: vmess
+  server: 47.86.90.31
+  port: 443
+  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: bywxdhirqkjj8xaz.v.3dns.vip
+  network: ws
+  ws-opts:
+    path: /ws-vmess
+    headers:
+      Host: bywxdhirqkjj8xaz.v.3dns.vip
 proxy-groups:
 - name: PROXIES
   type: select
@@ -76,6 +200,13 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 04 - homeip
   - 🇭🇰 中国香港 (Hong Kong) 05 - homeip
   - 🇭🇰 中国香港 (Hong Kong) 06 - homeip
+  - 🇭🇰 中国香港 (Hong Kong) 07 - homeip
+  - 🇭🇰 中国香港 (Hong Kong) 08 - homeip
+  - 🇭🇰 中国香港 (Hong Kong) 09 - homeip
+  - 🇭🇰 中国香港 (Hong Kong) 10 - homeip
+  - 🇭🇰 中国香港 (Hong Kong) 11 - homeip
+  - 🇭🇰 中国香港 (Hong Kong) 12 - homeip
+  - 🇭🇰 中国香港 (Hong Kong) 13 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -87,5 +218,12 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 04 - homeip
   - 🇭🇰 中国香港 (Hong Kong) 05 - homeip
   - 🇭🇰 中国香港 (Hong Kong) 06 - homeip
+  - 🇭🇰 中国香港 (Hong Kong) 07 - homeip
+  - 🇭🇰 中国香港 (Hong Kong) 08 - homeip
+  - 🇭🇰 中国香港 (Hong Kong) 09 - homeip
+  - 🇭🇰 中国香港 (Hong Kong) 10 - homeip
+  - 🇭🇰 中国香港 (Hong Kong) 11 - homeip
+  - 🇭🇰 中国香港 (Hong Kong) 12 - homeip
+  - 🇭🇰 中国香港 (Hong Kong) 13 - homeip
 rules:
 - MATCH,PROXIES
