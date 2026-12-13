@@ -5,47 +5,22 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - homeip
-  type: vless
+  type: vmess
   server: 104.18.32.47
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: v2ray1.dozapp.xyz
   network: ws
   ws-opts:
-    path: /
+    path: /lMnsZUN4/
     headers:
-      Host: free.nadun.store
+      Host: v2ray1.dozapp.xyz
 - name: 🌐 其他地区 (Other) 02 - homeip
-  type: vless
-  server: 104.17.145.43
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: 🌐 其他地区 (Other) 03 - homeip
-  type: vless
-  server: 104.17.145.145
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: 🌐 其他地区 (Other) 04 - homeip
   type: vless
   server: 104.16.79.73
   port: 443
@@ -59,23 +34,9 @@ proxies:
     path: /pg/lzy1258-5675ea7a3f631ef6
     headers:
       Host: jkafhkak.jy.edus.lovie.me
-- name: 🌐 其他地区 (Other) 05 - homeip
+- name: 🌐 其他地区 (Other) 03 - homeip
   type: vless
-  server: 172.64.150.205
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
-    headers:
-      Host: site.check-looks.space
-- name: 🌐 其他地区 (Other) 06 - homeip
-  type: vless
-  server: 188.114.98.0
+  server: 104.26.12.54
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -86,61 +47,6 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: 🌐 其他地区 (Other) 07 - homeip
-  type: vless
-  server: 104.17.145.145
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
-    headers:
-      Host: site.check-looks.space
-- name: 🌐 其他地区 (Other) 08 - homeip
-  type: vless
-  server: 104.18.37.228
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🌐 其他地区 (Other) 09 - homeip
-  type: vless
-  server: 104.26.14.111
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: 🌐 其他地区 (Other) 10 - homeip
-  type: vless
-  server: 172.64.150.205
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-    headers:
-      Host: site.check-looks.space
 proxy-groups:
 - name: PROXIES
   type: select
@@ -149,13 +55,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 01 - homeip
   - 🌐 其他地区 (Other) 02 - homeip
   - 🌐 其他地区 (Other) 03 - homeip
-  - 🌐 其他地区 (Other) 04 - homeip
-  - 🌐 其他地区 (Other) 05 - homeip
-  - 🌐 其他地区 (Other) 06 - homeip
-  - 🌐 其他地区 (Other) 07 - homeip
-  - 🌐 其他地区 (Other) 08 - homeip
-  - 🌐 其他地区 (Other) 09 - homeip
-  - 🌐 其他地区 (Other) 10 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -164,12 +63,5 @@ proxy-groups:
   - 🌐 其他地区 (Other) 01 - homeip
   - 🌐 其他地区 (Other) 02 - homeip
   - 🌐 其他地区 (Other) 03 - homeip
-  - 🌐 其他地区 (Other) 04 - homeip
-  - 🌐 其他地区 (Other) 05 - homeip
-  - 🌐 其他地区 (Other) 06 - homeip
-  - 🌐 其他地区 (Other) 07 - homeip
-  - 🌐 其他地区 (Other) 08 - homeip
-  - 🌐 其他地区 (Other) 09 - homeip
-  - 🌐 其他地区 (Other) 10 - homeip
 rules:
 - MATCH,PROXIES
