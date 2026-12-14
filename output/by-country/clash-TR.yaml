@@ -6,10 +6,17 @@ log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - homeip
   type: ss
-  server: netherlandemg.zeromusix.top
-  port: 6464
+  server: tr.subscriptionservice.ir
+  port: 2089
   cipher: chacha20-ietf-poly1305
-  password: I2a_NSONeVOie_XwIv6nNs5aZrqFpGgM
+  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
+  udp: true
+- name: 🇹🇷 土耳其 (Turkey) 02 - homeip
+  type: ss
+  server: trtn.fusetea.ir
+  port: 4050
+  cipher: chacha20-ietf-poly1305
+  password: -f7a0Ot25UHgeN1BRFSrgsvDKkwJXYC8
   udp: true
 proxy-groups:
 - name: PROXIES
@@ -17,11 +24,13 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - homeip
+  - 🇹🇷 土耳其 (Turkey) 02 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - homeip
+  - 🇹🇷 土耳其 (Turkey) 02 - homeip
 rules:
 - MATCH,PROXIES
