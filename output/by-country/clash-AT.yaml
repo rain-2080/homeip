@@ -13,25 +13,18 @@ proxies:
   udp: true
 - name: 🇦🇹 AT 02 - homeip
   type: ss
+  server: 82.110.60.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇹 AT 03 - homeip
+  type: ss
   server: 152.53.1.57
   port: 8388
   cipher: chacha20-ietf-poly1305
   password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
   udp: true
-- name: 🇦🇹 AT 03 - homeip
-  type: vless
-  server: 159.195.248.130
-  port: 443
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: tvvtvtv.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: tvvtvtv.pages.dev
 proxy-groups:
 - name: PROXIES
   type: select

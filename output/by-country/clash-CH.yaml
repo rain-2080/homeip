@@ -6,29 +6,29 @@ log-level: info
 proxies:
 - name: 🇨🇭 CH 01 - homeip
   type: ss
-  server: 79.127.184.104
+  server: 79.127.184.75
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 02 - homeip
   type: vless
-  server: 153.56.229.45
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  server: p2real5.greewebservices.ir
+  port: 1350
+  uuid: 0dae9c97-b08e-498b-8d9e-84ac68b82cc1
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
-  servername: db66aft.ch1.h1clayd.click
+    public-key: xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8
+  servername: play.googleapis.com
   client-fingerprint: chrome
 - name: 🇨🇭 CH 03 - homeip
   type: ss
-  server: 208.69.78.133
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: ncIkubmoDGslAA
+  server: 79.127.184.104
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 04 - homeip
   type: ss
@@ -39,7 +39,7 @@ proxies:
   udp: true
 - name: 🇨🇭 CH 05 - homeip
   type: ss
-  server: 79.127.184.75
+  server: 79.127.184.104
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -52,13 +52,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 07 - homeip
-  type: ss
-  server: 79.127.184.104
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 08 - homeip
   type: vless
   server: 208.69.78.217
   port: 2053
@@ -70,25 +63,32 @@ proxies:
     public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
   servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇨🇭 CH 09 - homeip
+- name: 🇨🇭 CH 08 - homeip
   type: ss
-  server: 23.166.88.189
+  server: leviko-ch3523.shopingggg.ir
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇭 CH 10 - homeip
+- name: 🇨🇭 CH 09 - homeip
   type: vless
-  server: 208.69.78.217
-  port: 2053
-  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
+  server: 153.56.229.45
+  port: 443
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
-  servername: www.apple.com
-  client-fingerprint: firefox
+    public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
+  servername: db66aft.ch1.h1clayd.click
+  client-fingerprint: chrome
+- name: 🇨🇭 CH 10 - homeip
+  type: ss
+  server: leviko-ch3835.shopingggg.ir
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇨🇭 CH 11 - homeip
   type: vless
   server: 208.69.78.217
@@ -100,7 +100,19 @@ proxies:
   reality-opts:
     public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
   servername: www.apple.com
-  client-fingerprint: edge
+  client-fingerprint: firefox
+- name: 🇨🇭 CH 12 - homeip
+  type: vless
+  server: 208.69.78.217
+  port: 2053
+  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
+  servername: www.apple.com
+  client-fingerprint: ios
 proxy-groups:
 - name: PROXIES
   type: select
@@ -117,6 +129,7 @@ proxy-groups:
   - 🇨🇭 CH 09 - homeip
   - 🇨🇭 CH 10 - homeip
   - 🇨🇭 CH 11 - homeip
+  - 🇨🇭 CH 12 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -133,5 +146,6 @@ proxy-groups:
   - 🇨🇭 CH 09 - homeip
   - 🇨🇭 CH 10 - homeip
   - 🇨🇭 CH 11 - homeip
+  - 🇨🇭 CH 12 - homeip
 rules:
 - MATCH,PROXIES
