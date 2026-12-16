@@ -16,16 +16,12 @@ proxies:
   skip-cert-verify: true
   servername: 151.245.149.15
 - name: 🇮🇪 IE 02 - homeip
-  type: vmess
-  server: 151.245.149.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 151.245.149.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.245.149.15
 - name: 🇮🇪 IE 03 - homeip
   type: vmess
   server: 151.245.149.15
@@ -38,13 +34,28 @@ proxies:
   skip-cert-verify: true
   servername: 151.245.149.15
 - name: 🇮🇪 IE 04 - homeip
-  type: ss
-  server: 151.245.149.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 151.245.149.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.245.149.15
 - name: 🇮🇪 IE 05 - homeip
+  type: vmess
+  server: 149.34.243.244
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇪 IE 06 - homeip
   type: ss
   server: 151.245.149.18
   port: 19999
@@ -61,6 +72,7 @@ proxy-groups:
   - 🇮🇪 IE 03 - homeip
   - 🇮🇪 IE 04 - homeip
   - 🇮🇪 IE 05 - homeip
+  - 🇮🇪 IE 06 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -71,5 +83,6 @@ proxy-groups:
   - 🇮🇪 IE 03 - homeip
   - 🇮🇪 IE 04 - homeip
   - 🇮🇪 IE 05 - homeip
+  - 🇮🇪 IE 06 - homeip
 rules:
 - MATCH,PROXIES

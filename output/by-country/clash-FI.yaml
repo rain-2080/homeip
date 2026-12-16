@@ -29,12 +29,13 @@ proxies:
   tls: false
   skip-cert-verify: true
 - name: 🇫🇮 FI 04 - homeip
-  type: ss
-  server: 213.176.92.148
-  port: 40647
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  type: vless
+  server: 65.109.182.74
+  port: 8585
+  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
   udp: true
+  tls: false
+  skip-cert-verify: true
 - name: 🇫🇮 FI 05 - homeip
   type: vless
   server: 65.109.182.74
@@ -44,42 +45,15 @@ proxies:
   tls: false
   skip-cert-verify: true
 - name: 🇫🇮 FI 06 - homeip
-  type: vless
-  server: walletcentral.newbuzideas.org
-  port: 443
-  uuid: 3245bd1b-dad2-4148-9a23-faa461089239
+  type: ss
+  server: 213.176.92.148
+  port: 40647
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: walletcentral.newbuzideas.org
-  network: ws
-  ws-opts:
-    path: /media/ws/
-    headers:
-      Host: walletcentral.newbuzideas.org
 - name: 🇫🇮 FI 07 - homeip
   type: vless
-  server: 65.109.182.74
-  port: 8585
-  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇫🇮 FI 08 - homeip
-  type: vless
-  server: 95.216.27.15
-  port: 2054
-  uuid: 68015e8f-7a89-458d-88e0-fb31d607c3e0
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
-  servername: www.google.com
-  client-fingerprint: chrome
-- name: 🇫🇮 FI 09 - homeip
-  type: vless
-  server: 164.5.225.125
+  server: 164.5.225.144
   port: 443
   uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
   udp: true
@@ -89,38 +63,13 @@ proxies:
     public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
   servername: 55661dt.nl9.hopnode.icu
   client-fingerprint: firefox
-- name: 🇫🇮 FI 10 - homeip
-  type: vless
-  server: 164.5.225.125
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+- name: 🇫🇮 FI 08 - homeip
+  type: ss
+  server: 213.176.92.148
+  port: 40647
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-  servername: 55661dt.nl9.hopnode.icu
-  client-fingerprint: chrome
-- name: 🇫🇮 FI 11 - homeip
-  type: vless
-  server: 65.109.182.74
-  port: 8585
-  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇫🇮 FI 12 - homeip
-  type: vless
-  server: 95.216.27.15
-  port: 2054
-  uuid: 68015e8f-7a89-458d-88e0-fb31d607c3e0
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
-  servername: www.google.com
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -134,10 +83,6 @@ proxy-groups:
   - 🇫🇮 FI 06 - homeip
   - 🇫🇮 FI 07 - homeip
   - 🇫🇮 FI 08 - homeip
-  - 🇫🇮 FI 09 - homeip
-  - 🇫🇮 FI 10 - homeip
-  - 🇫🇮 FI 11 - homeip
-  - 🇫🇮 FI 12 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -151,9 +96,5 @@ proxy-groups:
   - 🇫🇮 FI 06 - homeip
   - 🇫🇮 FI 07 - homeip
   - 🇫🇮 FI 08 - homeip
-  - 🇫🇮 FI 09 - homeip
-  - 🇫🇮 FI 10 - homeip
-  - 🇫🇮 FI 11 - homeip
-  - 🇫🇮 FI 12 - homeip
 rules:
 - MATCH,PROXIES
