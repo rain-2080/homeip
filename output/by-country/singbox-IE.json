@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇮🇪 IE 01 - homeip",
+        "🇮🇪 IE 02 - homeip",
+        "🇮🇪 IE 03 - homeip",
+        "🇮🇪 IE 04 - homeip",
+        "🇮🇪 IE 05 - homeip"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇮🇪 IE 01 - homeip",
+        "🇮🇪 IE 02 - homeip",
+        "🇮🇪 IE 03 - homeip",
+        "🇮🇪 IE 04 - homeip",
+        "🇮🇪 IE 05 - homeip"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}
