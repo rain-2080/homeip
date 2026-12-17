@@ -5,52 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 FI 01 - homeip
-  type: ss
-  server: 107.149.35.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇮 FI 02 - homeip
-  type: vless
-  server: 65.109.182.74
-  port: 8585
-  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇫🇮 FI 03 - homeip
-  type: vless
-  server: 164.5.225.125
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-  servername: 55661dt.nl9.hopnode.icu
-  client-fingerprint: firefox
-- name: 🇫🇮 FI 04 - homeip
-  type: ss
-  server: 213.176.92.148
-  port: 40647
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-  udp: true
-- name: 🇫🇮 FI 05 - homeip
-  type: vless
-  server: 164.5.225.144
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-  servername: 55661dt.nl9.hopnode.icu
-  client-fingerprint: chrome
-- name: 🇫🇮 FI 06 - homeip
   type: vmess
   server: 107.149.35.15
   port: 11371
@@ -61,6 +15,43 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇫🇮 FI 02 - homeip
+  type: vless
+  server: 65.109.182.74
+  port: 8585
+  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇫🇮 FI 03 - homeip
+  type: ss
+  server: 213.176.92.148
+  port: 40647
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  udp: true
+- name: 🇫🇮 FI 04 - homeip
+  type: ss
+  server: 107.149.35.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇮 FI 05 - homeip
+  type: ss
+  server: 213.176.92.148
+  port: 40647
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  udp: true
+- name: 🇫🇮 FI 06 - homeip
+  type: vless
+  server: 65.109.182.74
+  port: 8585
+  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
+  udp: true
+  tls: false
+  skip-cert-verify: true
 - name: 🇫🇮 FI 07 - homeip
   type: vless
   server: 65.109.182.74
@@ -70,13 +61,6 @@ proxies:
   tls: false
   skip-cert-verify: true
 - name: 🇫🇮 FI 08 - homeip
-  type: ss
-  server: 213.176.92.148
-  port: 40647
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-  udp: true
-- name: 🇫🇮 FI 09 - homeip
   type: vless
   server: 65.109.182.74
   port: 8585
@@ -84,7 +68,7 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇫🇮 FI 10 - homeip
+- name: 🇫🇮 FI 09 - homeip
   type: vless
   server: c53d64t.fi17.mirabelt.icu
   port: 443
@@ -110,7 +94,6 @@ proxy-groups:
   - 🇫🇮 FI 07 - homeip
   - 🇫🇮 FI 08 - homeip
   - 🇫🇮 FI 09 - homeip
-  - 🇫🇮 FI 10 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -125,6 +108,5 @@ proxy-groups:
   - 🇫🇮 FI 07 - homeip
   - 🇫🇮 FI 08 - homeip
   - 🇫🇮 FI 09 - homeip
-  - 🇫🇮 FI 10 - homeip
 rules:
 - MATCH,PROXIES

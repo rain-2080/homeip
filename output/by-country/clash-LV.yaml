@@ -6,8 +6,8 @@ log-level: info
 proxies:
 - name: 🇱🇻 LV 01 - homeip
   type: vmess
-  server: 87.82.206.17
-  port: 1270
+  server: 87.82.206.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -16,28 +16,6 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇱🇻 LV 02 - homeip
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.15
-- name: 🇱🇻 LV 03 - homeip
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇱🇻 LV 04 - homeip
   type: vmess
   server: 87.82.206.17
   port: 1270
@@ -48,6 +26,52 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 87.82.206.17
+- name: 🇱🇻 LV 03 - homeip
+  type: vless
+  server: 82.24.145.46
+  port: 443
+  uuid: c9bd36f2-b3a8-4fc7-a3bd-6a4597d8eacd
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 7EdAyo2noqBOpvAUkbE8mhYDHUzSmO_d0_tI5VpWbDw
+  servername: e842det.lv1.hopnode.icu
+  client-fingerprint: chrome
+- name: 🇱🇻 LV 04 - homeip
+  type: vmess
+  server: 87.82.206.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇱🇻 LV 05 - homeip
+  type: vmess
+  server: 87.82.206.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.82.206.15
+- name: 🇱🇻 LV 06 - homeip
+  type: vless
+  server: 45.38.143.210
+  port: 30584
+  uuid: cebc5f19-18d9-48e6-9029-fb4b04caf393
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y
+  servername: m.vk.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -57,6 +81,8 @@ proxy-groups:
   - 🇱🇻 LV 02 - homeip
   - 🇱🇻 LV 03 - homeip
   - 🇱🇻 LV 04 - homeip
+  - 🇱🇻 LV 05 - homeip
+  - 🇱🇻 LV 06 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -66,5 +92,7 @@ proxy-groups:
   - 🇱🇻 LV 02 - homeip
   - 🇱🇻 LV 03 - homeip
   - 🇱🇻 LV 04 - homeip
+  - 🇱🇻 LV 05 - homeip
+  - 🇱🇻 LV 06 - homeip
 rules:
 - MATCH,PROXIES
