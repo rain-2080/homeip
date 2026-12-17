@@ -14,15 +14,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 149.34.243.244
 - name: 🇮🇪 IE 02 - homeip
-  type: ss
-  server: 151.245.149.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇪 IE 03 - homeip
   type: vmess
   server: 151.245.149.15
   port: 11371
@@ -33,7 +26,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.245.149.15
-- name: 🇮🇪 IE 04 - homeip
+- name: 🇮🇪 IE 03 - homeip
   type: vmess
   server: 149.34.243.244
   port: 1270
@@ -43,8 +36,22 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 149.34.243.244
+  servername: ''
+- name: 🇮🇪 IE 04 - homeip
+  type: ss
+  server: 151.245.149.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇮🇪 IE 05 - homeip
+  type: ss
+  server: 151.245.149.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇪 IE 06 - homeip
   type: vmess
   server: 149.34.243.244
   port: 1270
@@ -65,6 +72,7 @@ proxy-groups:
   - 🇮🇪 IE 03 - homeip
   - 🇮🇪 IE 04 - homeip
   - 🇮🇪 IE 05 - homeip
+  - 🇮🇪 IE 06 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -75,5 +83,6 @@ proxy-groups:
   - 🇮🇪 IE 03 - homeip
   - 🇮🇪 IE 04 - homeip
   - 🇮🇪 IE 05 - homeip
+  - 🇮🇪 IE 06 - homeip
 rules:
 - MATCH,PROXIES
