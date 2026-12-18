@@ -6,20 +6,15 @@ log-level: info
 proxies:
 - name: 🇮🇱 IL 01 - homeip
   type: vmess
-  server: cf.877774.xyz
-  port: 443
-  uuid: 60518fc8-889b-4ef0-8b09-63004f8b2964
+  server: 79.176.255.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: sap-il.086571.xyz
-  network: ws
-  ws-opts:
-    path: /vmess-argo
-    headers:
-      Host: sap-il.086571.xyz
+  servername: 79.176.255.15
 - name: 🇮🇱 IL 02 - homeip
   type: ss
   server: 79.176.255.9
@@ -48,7 +43,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 79.176.255.15
+  servername: ''
 - name: 🇮🇱 IL 05 - homeip
   type: vmess
   server: 79.176.255.15
@@ -61,21 +56,12 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇮🇱 IL 06 - homeip
-  type: vmess
-  server: cf.877774.xyz
-  port: 443
-  uuid: 60518fc8-889b-4ef0-8b09-63004f8b2964
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 79.176.255.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: sap-il.086571.xyz
-  network: ws
-  ws-opts:
-    path: /vmess-argo
-    headers:
-      Host: sap-il.086571.xyz
 proxy-groups:
 - name: PROXIES
   type: select

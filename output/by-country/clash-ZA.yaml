@@ -12,6 +12,13 @@ proxies:
   password: aduB9HGxQHjA2SBMRjkHX6
   udp: true
 - name: 🇿🇦 ZA 02 - homeip
+  type: ss
+  server: 102.133.165.160
+  port: 16233
+  cipher: chacha20-ietf-poly1305
+  password: Xsy8Ox4yOV3xLlpxtjzs3X
+  udp: true
+- name: 🇿🇦 ZA 03 - homeip
   type: vmess
   server: 217.217.207.8
   port: 1270
@@ -22,20 +29,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 217.217.207.8
-- name: 🇿🇦 ZA 03 - homeip
-  type: ss
-  server: 102.37.156.224
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: aduB9HGxQHjA2SBMRjkHX6
-  udp: true
-- name: 🇿🇦 ZA 04 - homeip
-  type: ss
-  server: 102.133.165.160
-  port: 16233
-  cipher: chacha20-ietf-poly1305
-  password: Xsy8Ox4yOV3xLlpxtjzs3X
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -44,7 +37,6 @@ proxy-groups:
   - 🇿🇦 ZA 01 - homeip
   - 🇿🇦 ZA 02 - homeip
   - 🇿🇦 ZA 03 - homeip
-  - 🇿🇦 ZA 04 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -53,6 +45,5 @@ proxy-groups:
   - 🇿🇦 ZA 01 - homeip
   - 🇿🇦 ZA 02 - homeip
   - 🇿🇦 ZA 03 - homeip
-  - 🇿🇦 ZA 04 - homeip
 rules:
 - MATCH,PROXIES

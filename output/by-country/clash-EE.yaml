@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇪🇪 EE 01 - homeip
   type: vmess
-  server: 158.173.197.15
+  server: 158.173.197.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -16,15 +16,8 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇪🇪 EE 02 - homeip
-  type: ss
-  server: 158.173.197.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇪 EE 03 - homeip
   type: vmess
-  server: 158.173.197.6
+  server: 158.173.197.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -40,7 +33,6 @@ proxy-groups:
   - AUTO
   - 🇪🇪 EE 01 - homeip
   - 🇪🇪 EE 02 - homeip
-  - 🇪🇪 EE 03 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -48,6 +40,5 @@ proxy-groups:
   proxies:
   - 🇪🇪 EE 01 - homeip
   - 🇪🇪 EE 02 - homeip
-  - 🇪🇪 EE 03 - homeip
 rules:
 - MATCH,PROXIES
