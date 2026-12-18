@@ -17,6 +17,17 @@ proxies:
   servername: ''
 - name: 🇪🇬 EG 02 - homeip
   type: vmess
+  server: 87.83.235.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.83.235.15
+- name: 🇪🇬 EG 03 - homeip
+  type: vmess
   server: 87.83.235.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -26,7 +37,18 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇪🇬 EG 03 - homeip
+- name: 🇪🇬 EG 04 - homeip
+  type: vmess
+  server: 87.83.235.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇪🇬 EG 05 - homeip
   type: vmess
   server: 87.83.235.8
   port: 1270
@@ -37,7 +59,18 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇪🇬 EG 04 - homeip
+- name: 🇪🇬 EG 06 - homeip
+  type: vmess
+  server: 87.83.235.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.83.235.15
+- name: 🇪🇬 EG 07 - homeip
   type: ss
   server: 87.83.235.9
   port: 19999
@@ -53,6 +86,9 @@ proxy-groups:
   - 🇪🇬 EG 02 - homeip
   - 🇪🇬 EG 03 - homeip
   - 🇪🇬 EG 04 - homeip
+  - 🇪🇬 EG 05 - homeip
+  - 🇪🇬 EG 06 - homeip
+  - 🇪🇬 EG 07 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -62,5 +98,8 @@ proxy-groups:
   - 🇪🇬 EG 02 - homeip
   - 🇪🇬 EG 03 - homeip
   - 🇪🇬 EG 04 - homeip
+  - 🇪🇬 EG 05 - homeip
+  - 🇪🇬 EG 06 - homeip
+  - 🇪🇬 EG 07 - homeip
 rules:
 - MATCH,PROXIES

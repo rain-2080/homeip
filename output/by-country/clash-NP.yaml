@@ -17,15 +17,15 @@ proxies:
   servername: ''
 - name: 🇳🇵 NP 02 - homeip
   type: vmess
-  server: 147.136.86.8
-  port: 1270
+  server: 147.136.86.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 147.136.86.8
+  servername: ''
 - name: 🇳🇵 NP 03 - homeip
   type: vmess
   server: 147.136.86.6
@@ -36,7 +36,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇳🇵 NP 04 - homeip
   type: vmess
   server: 147.136.86.6
@@ -69,7 +69,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇳🇵 NP 07 - homeip
   type: vmess
   server: 147.136.86.6
@@ -91,7 +91,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 147.136.86.6
+  servername: ''
 - name: 🇳🇵 NP 09 - homeip
   type: vmess
   server: 147.136.86.6
@@ -104,6 +104,39 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇳🇵 NP 10 - homeip
+  type: vmess
+  server: 147.136.86.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 147.136.86.8
+- name: 🇳🇵 NP 11 - homeip
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇳🇵 NP 12 - homeip
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇳🇵 NP 13 - homeip
   type: vmess
   server: 147.136.86.6
   port: 11371
@@ -129,6 +162,9 @@ proxy-groups:
   - 🇳🇵 NP 08 - homeip
   - 🇳🇵 NP 09 - homeip
   - 🇳🇵 NP 10 - homeip
+  - 🇳🇵 NP 11 - homeip
+  - 🇳🇵 NP 12 - homeip
+  - 🇳🇵 NP 13 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -144,5 +180,8 @@ proxy-groups:
   - 🇳🇵 NP 08 - homeip
   - 🇳🇵 NP 09 - homeip
   - 🇳🇵 NP 10 - homeip
+  - 🇳🇵 NP 11 - homeip
+  - 🇳🇵 NP 12 - homeip
+  - 🇳🇵 NP 13 - homeip
 rules:
 - MATCH,PROXIES

@@ -6,21 +6,14 @@ log-level: info
 proxies:
 - name: 🇦🇹 AT 01 - homeip
   type: ss
-  server: 152.53.1.57
-  port: 8388
-  cipher: chacha20-ietf-poly1305
-  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
-  udp: true
-- name: 🇦🇹 AT 02 - homeip
-  type: ss
   server: 31.77.117.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇦🇹 AT 03 - homeip
+- name: 🇦🇹 AT 02 - homeip
   type: vmess
-  server: 154.47.19.45
+  server: 82.110.60.69
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -28,7 +21,14 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 82.110.60.69
+- name: 🇦🇹 AT 03 - homeip
+  type: ss
+  server: 154.47.19.43
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇦🇹 AT 04 - homeip
   type: vmess
   server: 31.77.117.17
@@ -39,26 +39,19 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: 31.77.117.17
 - name: 🇦🇹 AT 05 - homeip
-  type: ss
-  server: 82.110.60.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇹 AT 06 - homeip
   type: vmess
-  server: 82.110.60.89
-  port: 1270
+  server: 82.110.60.69
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.110.60.89
-- name: 🇦🇹 AT 07 - homeip
+  servername: 82.110.60.69
+- name: 🇦🇹 AT 06 - homeip
   type: vmess
   server: 95.177.87.58
   port: 1270
@@ -69,18 +62,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇦🇹 AT 08 - homeip
-  type: vmess
-  server: 82.110.60.96
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇦🇹 AT 07 - homeip
+  type: ss
+  server: 82.110.60.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.110.60.96
-- name: 🇦🇹 AT 09 - homeip
+- name: 🇦🇹 AT 08 - homeip
   type: vmess
   server: 95.177.87.46
   port: 1270
@@ -91,13 +80,28 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇦🇹 AT 10 - homeip
-  type: ss
-  server: 154.47.19.43
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇦🇹 AT 09 - homeip
+  type: vmess
+  server: 154.47.19.226
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇦🇹 AT 10 - homeip
+  type: vmess
+  server: 82.110.60.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇦🇹 AT 11 - homeip
   type: vmess
   server: 82.110.60.96
@@ -110,6 +114,31 @@ proxies:
   skip-cert-verify: true
   servername: 82.110.60.96
 - name: 🇦🇹 AT 12 - homeip
+  type: ss
+  server: 82.110.60.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇹 AT 13 - homeip
+  type: ss
+  server: 152.53.1.57
+  port: 8388
+  cipher: chacha20-ietf-poly1305
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+  udp: true
+- name: 🇦🇹 AT 14 - homeip
+  type: vmess
+  server: 154.47.19.45
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇦🇹 AT 15 - homeip
   type: vmess
   server: 95.177.87.46
   port: 11371
@@ -120,18 +149,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇦🇹 AT 13 - homeip
-  type: vmess
-  server: 154.47.19.226
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇦🇹 AT 14 - homeip
+- name: 🇦🇹 AT 16 - homeip
   type: vmess
   server: 31.77.117.17
   port: 1270
@@ -141,15 +159,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 31.77.117.17
-- name: 🇦🇹 AT 15 - homeip
-  type: ss
-  server: 31.77.117.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇹 AT 16 - homeip
+  servername: xmfhlpy.com
+- name: 🇦🇹 AT 17 - homeip
   type: vmess
   server: 95.177.87.56
   port: 11371
@@ -160,17 +171,24 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇦🇹 AT 17 - homeip
+- name: 🇦🇹 AT 18 - homeip
   type: vmess
-  server: 82.110.60.96
-  port: 11371
+  server: 82.110.60.89
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.110.60.96
+  servername: 82.110.60.89
+- name: 🇦🇹 AT 19 - homeip
+  type: ss
+  server: 31.77.117.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -193,6 +211,8 @@ proxy-groups:
   - 🇦🇹 AT 15 - homeip
   - 🇦🇹 AT 16 - homeip
   - 🇦🇹 AT 17 - homeip
+  - 🇦🇹 AT 18 - homeip
+  - 🇦🇹 AT 19 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -215,5 +235,7 @@ proxy-groups:
   - 🇦🇹 AT 15 - homeip
   - 🇦🇹 AT 16 - homeip
   - 🇦🇹 AT 17 - homeip
+  - 🇦🇹 AT 18 - homeip
+  - 🇦🇹 AT 19 - homeip
 rules:
 - MATCH,PROXIES
