@@ -5,6 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇴 RO 01 - homeip
+  type: ss
+  server: 172.111.130.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇷🇴 RO 02 - homeip
   type: vmess
   server: 172.111.130.8
   port: 1270
@@ -21,11 +28,13 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇷🇴 RO 01 - homeip
+  - 🇷🇴 RO 02 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇷🇴 RO 01 - homeip
+  - 🇷🇴 RO 02 - homeip
 rules:
 - MATCH,PROXIES

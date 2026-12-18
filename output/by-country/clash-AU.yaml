@@ -51,6 +51,28 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇦🇺 澳大利亚 (Australia) 06 - homeip
+  type: vmess
+  server: 158.173.18.208
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 158.173.18.208
+- name: 🇦🇺 澳大利亚 (Australia) 07 - homeip
+  type: vmess
+  server: 158.173.18.208
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -61,6 +83,8 @@ proxy-groups:
   - 🇦🇺 澳大利亚 (Australia) 03 - homeip
   - 🇦🇺 澳大利亚 (Australia) 04 - homeip
   - 🇦🇺 澳大利亚 (Australia) 05 - homeip
+  - 🇦🇺 澳大利亚 (Australia) 06 - homeip
+  - 🇦🇺 澳大利亚 (Australia) 07 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -71,5 +95,7 @@ proxy-groups:
   - 🇦🇺 澳大利亚 (Australia) 03 - homeip
   - 🇦🇺 澳大利亚 (Australia) 04 - homeip
   - 🇦🇺 澳大利亚 (Australia) 05 - homeip
+  - 🇦🇺 澳大利亚 (Australia) 06 - homeip
+  - 🇦🇺 澳大利亚 (Australia) 07 - homeip
 rules:
 - MATCH,PROXIES
