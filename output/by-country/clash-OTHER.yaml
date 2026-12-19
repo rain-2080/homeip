@@ -6,79 +6,51 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - homeip
   type: vless
-  server: 104.24.31.89
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  server: 104.17.157.48
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
+  servername: site.check-looks.space
   network: ws
   ws-opts:
-    path: /tyxyws
+    path: /?------------
     headers:
-      Host: jp3.yohototo.top
+      Host: site.check-looks.space
 - name: 🌐 其他地区 (Other) 02 - homeip
-  type: vless
-  server: 104.16.10.135
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 03 - homeip
-  type: vless
-  server: 172.67.159.162
-  port: 443
-  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: abibas.nl.eu.org
-  network: ws
-  ws-opts:
-    path: /l33tLhx0SFASG4l9FERJ1g
-    headers:
-      Host: abibas.nl.eu.org
-- name: 🌐 其他地区 (Other) 04 - homeip
-  type: vless
-  server: 104.19.33.25
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 05 - homeip
   type: vmess
-  server: 104.17.77.77
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  server: 172.66.203.67
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: v2ray1.dozapp.xyz
+  servername: vmess.lbw666.dpdns.org
   network: ws
   ws-opts:
-    path: /lMnsZUN4/
+    path: /ws
     headers:
-      Host: v2ray1.dozapp.xyz
-- name: 🌐 其他地区 (Other) 06 - homeip
+      Host: vmess.lbw666.dpdns.org
+- name: 🌐 其他地区 (Other) 03 - homeip
   type: vless
-  server: 104.16.111.195
+  server: 104.17.139.193
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: 🌐 其他地区 (Other) 04 - homeip
+  type: vless
+  server: 104.16.10.104
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -87,7 +59,7 @@ proxies:
   servername: jp3.yohototo.top
   network: ws
   ws-opts:
-    path: /tyxyws
+    path: /tyxyws#telegram--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI
     headers:
       Host: jp3.yohototo.top
 proxy-groups:
@@ -99,8 +71,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 02 - homeip
   - 🌐 其他地区 (Other) 03 - homeip
   - 🌐 其他地区 (Other) 04 - homeip
-  - 🌐 其他地区 (Other) 05 - homeip
-  - 🌐 其他地区 (Other) 06 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -110,7 +80,5 @@ proxy-groups:
   - 🌐 其他地区 (Other) 02 - homeip
   - 🌐 其他地区 (Other) 03 - homeip
   - 🌐 其他地区 (Other) 04 - homeip
-  - 🌐 其他地区 (Other) 05 - homeip
-  - 🌐 其他地区 (Other) 06 - homeip
 rules:
 - MATCH,PROXIES
