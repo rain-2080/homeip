@@ -13,7 +13,7 @@ proxies:
   udp: true
 - name: 🇺🇦 UA 02 - homeip
   type: ss
-  server: 178.94.237.9
+  server: 178.94.237.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -27,7 +27,7 @@ proxies:
   udp: true
 - name: 🇺🇦 UA 04 - homeip
   type: ss
-  server: 178.94.237.18
+  server: 185.164.175.81
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -40,6 +40,20 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
+- name: 🇺🇦 UA 06 - homeip
+  type: ss
+  server: 178.94.237.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇦 UA 07 - homeip
+  type: ss
+  server: 143.244.46.241
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -50,6 +64,8 @@ proxy-groups:
   - 🇺🇦 UA 03 - homeip
   - 🇺🇦 UA 04 - homeip
   - 🇺🇦 UA 05 - homeip
+  - 🇺🇦 UA 06 - homeip
+  - 🇺🇦 UA 07 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -60,5 +76,7 @@ proxy-groups:
   - 🇺🇦 UA 03 - homeip
   - 🇺🇦 UA 04 - homeip
   - 🇺🇦 UA 05 - homeip
+  - 🇺🇦 UA 06 - homeip
+  - 🇺🇦 UA 07 - homeip
 rules:
 - MATCH,PROXIES

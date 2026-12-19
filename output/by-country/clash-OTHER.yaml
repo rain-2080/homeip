@@ -5,21 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - homeip
-  type: vmess
-  server: 172.67.161.144
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 104.24.31.89
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: v2ray1.dozapp.xyz
+  servername: jp3.yohototo.top
   network: ws
   ws-opts:
-    path: /lMnsZUN4/
+    path: /tyxyws
     headers:
-      Host: v2ray1.dozapp.xyz
+      Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 02 - homeip
   type: vless
   server: 104.16.10.135
@@ -36,18 +34,62 @@ proxies:
       Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 03 - homeip
   type: vless
-  server: cf.meiqiu816.top
-  port: 2083
-  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
+  server: 172.67.159.162
+  port: 443
+  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: cf.meiqiu816.top
+  servername: abibas.nl.eu.org
   network: ws
   ws-opts:
-    path: /cfws
+    path: /l33tLhx0SFASG4l9FERJ1g
     headers:
-      Host: cf.meiqiu816.top
+      Host: abibas.nl.eu.org
+- name: 🌐 其他地区 (Other) 04 - homeip
+  type: vless
+  server: 104.19.33.25
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 05 - homeip
+  type: vmess
+  server: 104.17.77.77
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: v2ray1.dozapp.xyz
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: 🌐 其他地区 (Other) 06 - homeip
+  type: vless
+  server: 104.16.111.195
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
 proxy-groups:
 - name: PROXIES
   type: select
@@ -56,6 +98,9 @@ proxy-groups:
   - 🌐 其他地区 (Other) 01 - homeip
   - 🌐 其他地区 (Other) 02 - homeip
   - 🌐 其他地区 (Other) 03 - homeip
+  - 🌐 其他地区 (Other) 04 - homeip
+  - 🌐 其他地区 (Other) 05 - homeip
+  - 🌐 其他地区 (Other) 06 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -64,5 +109,8 @@ proxy-groups:
   - 🌐 其他地区 (Other) 01 - homeip
   - 🌐 其他地区 (Other) 02 - homeip
   - 🌐 其他地区 (Other) 03 - homeip
+  - 🌐 其他地区 (Other) 04 - homeip
+  - 🌐 其他地区 (Other) 05 - homeip
+  - 🌐 其他地区 (Other) 06 - homeip
 rules:
 - MATCH,PROXIES
