@@ -5,20 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇺🇦 UA 01 - homeip
-  type: ss
-  server: 178.94.237.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇦 UA 02 - homeip
-  type: ss
-  server: 178.94.237.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇦 UA 03 - homeip
   type: vless
   server: 87.76.154.28
   port: 57231
@@ -26,7 +12,28 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
+- name: 🇺🇦 UA 02 - homeip
+  type: ss
+  server: 178.94.237.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇦 UA 03 - homeip
+  type: ss
+  server: 178.94.237.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇺🇦 UA 04 - homeip
+  type: ss
+  server: 178.94.237.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇦 UA 05 - homeip
   type: ss
   server: 178.94.237.18
   port: 19999
@@ -42,6 +49,7 @@ proxy-groups:
   - 🇺🇦 UA 02 - homeip
   - 🇺🇦 UA 03 - homeip
   - 🇺🇦 UA 04 - homeip
+  - 🇺🇦 UA 05 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -51,5 +59,6 @@ proxy-groups:
   - 🇺🇦 UA 02 - homeip
   - 🇺🇦 UA 03 - homeip
   - 🇺🇦 UA 04 - homeip
+  - 🇺🇦 UA 05 - homeip
 rules:
 - MATCH,PROXIES
