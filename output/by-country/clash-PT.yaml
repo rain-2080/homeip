@@ -19,13 +19,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇵🇹 PT 03 - homeip
-  type: ss
-  server: 185.231.233.146
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇵🇹 PT 04 - homeip
   type: vmess
   server: 185.222.203.8
   port: 1270
@@ -36,7 +29,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇵🇹 PT 05 - homeip
+- name: 🇵🇹 PT 04 - homeip
   type: vmess
   server: 185.222.203.6
   port: 11371
@@ -46,8 +39,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇵🇹 PT 06 - homeip
+  servername: None
+- name: 🇵🇹 PT 05 - homeip
   type: ss
   server: leviko-pt4607.shopingggg.ir
   port: 19999
@@ -64,7 +57,6 @@ proxy-groups:
   - 🇵🇹 PT 03 - homeip
   - 🇵🇹 PT 04 - homeip
   - 🇵🇹 PT 05 - homeip
-  - 🇵🇹 PT 06 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -75,6 +67,5 @@ proxy-groups:
   - 🇵🇹 PT 03 - homeip
   - 🇵🇹 PT 04 - homeip
   - 🇵🇹 PT 05 - homeip
-  - 🇵🇹 PT 06 - homeip
 rules:
 - MATCH,PROXIES
