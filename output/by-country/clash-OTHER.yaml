@@ -5,148 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - homeip
-  type: vmess
-  server: cf.0sm.com
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 172.67.159.162
+  port: 443
+  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: abibas.nl.eu.org
   network: ws
   ws-opts:
-    path: /ws?ed=2048
+    path: /l33tLhx0SFASG4l9FERJ1g
     headers:
-      Host: vmess.lbw666.dpdns.org
+      Host: abibas.nl.eu.org
 - name: 🌐 其他地区 (Other) 02 - homeip
-  type: vless
-  server: 104.18.109.147
-  port: 2052
-  uuid: c29d39bd-92a4-45db-bb61-56013998617c
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /Telegram-XV2ry2?ed=2048
-    headers:
-      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
-- name: 🌐 其他地区 (Other) 03 - homeip
-  type: vless
-  server: 104.21.14.232
-  port: 443
-  uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: nuclear.us.kg
-  network: ws
-  ws-opts:
-    path: /free/1.226.227.169:50001
-    headers:
-      Host: nuclear.us.kg
-- name: 🌐 其他地区 (Other) 04 - homeip
-  type: vmess
-  server: 104.21.7.133
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: vmess.lbw666.dpdns.org
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 05 - homeip
-  type: vless
-  server: 104.24.196.20
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🌐 其他地区 (Other) 06 - homeip
-  type: vless
-  server: 172.66.170.172
-  port: 80
-  uuid: e081da45-9fae-4687-9376-f9a6a0dbbe83
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /id-amz
-    headers:
-      Host: e33xr.qzz.io
-- name: 🌐 其他地区 (Other) 07 - homeip
-  type: vless
-  server: 104.26.13.31
-  port: 8080
-  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
-- name: 🌐 其他地区 (Other) 08 - homeip
-  type: vmess
-  server: cf.090227.xyz
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: vmess.lbw666.dpdns.org
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 09 - homeip
-  type: vmess
-  server: 104.16.0.1
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: v2ray1.dozapp.xyz
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: 🌐 其他地区 (Other) 10 - homeip
-  type: vless
-  server: 104.16.148.244
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🌐 其他地区 (Other) 11 - homeip
   type: vmess
   server: 104.17.77.77
   port: 8443
@@ -162,9 +34,23 @@ proxies:
     path: /lMnsZUN4/
     headers:
       Host: v2ray1.dozapp.xyz
-- name: 🌐 其他地区 (Other) 12 - homeip
+- name: 🌐 其他地区 (Other) 03 - homeip
+  type: vless
+  server: 104.26.14.111
+  port: 8443
+  uuid: 75689fde-9424-4005-aece-5718bb202b8a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: lfk45ky1.zibayeman.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: lfk45ky1.zibayeman.com
+- name: 🌐 其他地区 (Other) 04 - homeip
   type: vmess
-  server: 104.16.0.1
+  server: 104.17.0.1
   port: 8443
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
@@ -178,36 +64,22 @@ proxies:
     path: /lMnsZUN4/
     headers:
       Host: v2ray1.dozapp.xyz
-- name: 🌐 其他地区 (Other) 13 - homeip
+- name: 🌐 其他地区 (Other) 05 - homeip
   type: vmess
-  server: 104.21.7.133
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  server: 104.18.0.1
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: v2ray1.dozapp.xyz
   network: ws
   ws-opts:
-    path: /ws?ed=2048
+    path: /lMnsZUN4/
     headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 14 - homeip
-  type: vmess
-  server: 104.21.7.133
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
+      Host: v2ray1.dozapp.xyz
 proxy-groups:
 - name: PROXIES
   type: select
@@ -218,15 +90,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 03 - homeip
   - 🌐 其他地区 (Other) 04 - homeip
   - 🌐 其他地区 (Other) 05 - homeip
-  - 🌐 其他地区 (Other) 06 - homeip
-  - 🌐 其他地区 (Other) 07 - homeip
-  - 🌐 其他地区 (Other) 08 - homeip
-  - 🌐 其他地区 (Other) 09 - homeip
-  - 🌐 其他地区 (Other) 10 - homeip
-  - 🌐 其他地区 (Other) 11 - homeip
-  - 🌐 其他地区 (Other) 12 - homeip
-  - 🌐 其他地区 (Other) 13 - homeip
-  - 🌐 其他地区 (Other) 14 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -237,14 +100,5 @@ proxy-groups:
   - 🌐 其他地区 (Other) 03 - homeip
   - 🌐 其他地区 (Other) 04 - homeip
   - 🌐 其他地区 (Other) 05 - homeip
-  - 🌐 其他地区 (Other) 06 - homeip
-  - 🌐 其他地区 (Other) 07 - homeip
-  - 🌐 其他地区 (Other) 08 - homeip
-  - 🌐 其他地区 (Other) 09 - homeip
-  - 🌐 其他地区 (Other) 10 - homeip
-  - 🌐 其他地区 (Other) 11 - homeip
-  - 🌐 其他地区 (Other) 12 - homeip
-  - 🌐 其他地区 (Other) 13 - homeip
-  - 🌐 其他地区 (Other) 14 - homeip
 rules:
 - MATCH,PROXIES
