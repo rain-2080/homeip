@@ -20,6 +20,20 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇻🇳 VN 03 - homeip
+  type: ss
+  server: 123.31.38.177
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇻🇳 VN 04 - homeip
+  type: ss
+  server: 171.244.3.121
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇻🇳 VN 05 - homeip
   type: vless
   server: 150.95.109.109
   port: 2086
@@ -35,6 +49,8 @@ proxy-groups:
   - 🇻🇳 VN 01 - homeip
   - 🇻🇳 VN 02 - homeip
   - 🇻🇳 VN 03 - homeip
+  - 🇻🇳 VN 04 - homeip
+  - 🇻🇳 VN 05 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -43,5 +59,7 @@ proxy-groups:
   - 🇻🇳 VN 01 - homeip
   - 🇻🇳 VN 02 - homeip
   - 🇻🇳 VN 03 - homeip
+  - 🇻🇳 VN 04 - homeip
+  - 🇻🇳 VN 05 - homeip
 rules:
 - MATCH,PROXIES
