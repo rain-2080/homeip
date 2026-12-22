@@ -13,7 +13,7 @@ proxies:
   udp: true
 - name: 🇦🇺 澳大利亚 (Australia) 02 - homeip
   type: vmess
-  server: 158.173.18.208
+  server: 158.173.18.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -23,13 +23,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇦🇺 澳大利亚 (Australia) 03 - homeip
-  type: ss
-  server: 158.173.18.209
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇺 澳大利亚 (Australia) 04 - homeip
   type: vmess
   server: 158.173.18.8
   port: 1270
@@ -40,7 +33,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇦🇺 澳大利亚 (Australia) 05 - homeip
+- name: 🇦🇺 澳大利亚 (Australia) 04 - homeip
   type: vmess
   server: 158.173.18.208
   port: 1270
@@ -50,7 +43,14 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 158.173.18.208
+  servername: ''
+- name: 🇦🇺 澳大利亚 (Australia) 05 - homeip
+  type: ss
+  server: 158.173.18.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇦🇺 澳大利亚 (Australia) 06 - homeip
   type: vmess
   server: 158.173.18.208
@@ -61,15 +61,22 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇦🇺 澳大利亚 (Australia) 07 - homeip
+  type: ss
+  server: 158.173.18.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇺 澳大利亚 (Australia) 08 - homeip
   type: ss
   server: 158.173.18.209
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇦🇺 澳大利亚 (Australia) 08 - homeip
+- name: 🇦🇺 澳大利亚 (Australia) 09 - homeip
   type: vmess
   server: 158.173.18.8
   port: 1270
@@ -80,13 +87,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 158.173.18.8
-- name: 🇦🇺 澳大利亚 (Australia) 09 - homeip
-  type: ss
-  server: 158.173.18.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇦🇺 澳大利亚 (Australia) 10 - homeip
   type: vmess
   server: 158.173.18.8
@@ -97,7 +97,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 158.173.18.8
+  servername: ''
 - name: 🇦🇺 澳大利亚 (Australia) 11 - homeip
   type: vmess
   server: 158.173.18.8
@@ -108,7 +108,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 158.173.18.8
 - name: 🇦🇺 澳大利亚 (Australia) 12 - homeip
   type: vmess
   server: 158.173.18.8
@@ -119,7 +119,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 158.173.18.8
+  servername: ''
 - name: 🇦🇺 澳大利亚 (Australia) 13 - homeip
   type: vmess
   server: 158.173.18.208
@@ -130,19 +130,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: 158.173.18.208
 - name: 🇦🇺 澳大利亚 (Australia) 14 - homeip
-  type: vmess
-  server: 158.173.18.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇦🇺 澳大利亚 (Australia) 15 - homeip
   type: vmess
   server: 158.173.18.208
   port: 1270
@@ -152,7 +141,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -172,7 +161,6 @@ proxy-groups:
   - 🇦🇺 澳大利亚 (Australia) 12 - homeip
   - 🇦🇺 澳大利亚 (Australia) 13 - homeip
   - 🇦🇺 澳大利亚 (Australia) 14 - homeip
-  - 🇦🇺 澳大利亚 (Australia) 15 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -192,6 +180,5 @@ proxy-groups:
   - 🇦🇺 澳大利亚 (Australia) 12 - homeip
   - 🇦🇺 澳大利亚 (Australia) 13 - homeip
   - 🇦🇺 澳大利亚 (Australia) 14 - homeip
-  - 🇦🇺 澳大利亚 (Australia) 15 - homeip
 rules:
 - MATCH,PROXIES

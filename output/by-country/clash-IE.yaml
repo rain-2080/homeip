@@ -13,7 +13,7 @@ proxies:
   udp: true
 - name: 🇮🇪 IE 02 - homeip
   type: vmess
-  server: 151.245.149.8
+  server: 151.245.149.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -21,26 +21,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.245.149.8
+  servername: ''
 - name: 🇮🇪 IE 03 - homeip
-  type: vmess
-  server: 151.245.149.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇮🇪 IE 04 - homeip
-  type: ss
-  server: 20.238.68.98
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: JAtY5Wbs6LywMFwH
-  udp: true
-- name: 🇮🇪 IE 05 - homeip
   type: vmess
   server: 149.34.243.244
   port: 1270
@@ -51,6 +33,28 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇮🇪 IE 04 - homeip
+  type: vmess
+  server: 151.245.149.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.245.149.8
+- name: 🇮🇪 IE 05 - homeip
+  type: vmess
+  server: 151.245.149.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
