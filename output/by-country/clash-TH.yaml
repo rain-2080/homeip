@@ -5,18 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇭 TH 01 - homeip
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
+  type: vmess
+  server: 82.110.49.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /yay
-    headers:
-      Host: d37bawnvqx75hf.cloudfront.net
+  servername: xmfhlpy.com
 - name: 🇹🇭 TH 02 - homeip
   type: vmess
   server: 82.110.49.17
@@ -38,8 +36,45 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: 82.110.49.17
 - name: 🇹🇭 TH 04 - homeip
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /yay
+    headers:
+      Host: d37bawnvqx75hf.cloudfront.net
+- name: 🇹🇭 TH 05 - homeip
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /put
+    headers:
+      Host: ds6fb3q8fg3nh.cloudfront.net
+- name: 🇹🇭 TH 06 - homeip
+  type: vmess
+  server: 82.110.49.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇹🇭 TH 07 - homeip
   type: vmess
   server: 82.110.49.15
   port: 11371
@@ -50,7 +85,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇭 TH 05 - homeip
+- name: 🇹🇭 TH 08 - homeip
   type: vmess
   server: 82.110.49.17
   port: 1270
@@ -61,47 +96,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇭 TH 06 - homeip
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /put
-    headers:
-      Host: ds6fb3q8fg3nh.cloudfront.net
-- name: 🇹🇭 TH 07 - homeip
-  type: vmess
-  server: 82.110.49.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇹🇭 TH 08 - homeip
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /put
-    headers:
-      Host: ds6fb3q8fg3nh.cloudfront.net
 - name: 🇹🇭 TH 09 - homeip
   type: vmess
-  server: 82.110.49.17
-  port: 1270
+  server: 82.110.49.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -134,67 +132,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.110.49.15
+  servername: None
 - name: 🇹🇭 TH 12 - homeip
-  type: vmess
-  server: 82.110.49.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇭 TH 13 - homeip
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /yay
-    headers:
-      Host: d37bawnvqx75hf.cloudfront.net
-- name: 🇹🇭 TH 14 - homeip
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ggf
-    headers:
-      Host: dz1wsoabehhmc.cloudfront.net
-- name: 🇹🇭 TH 15 - homeip
-  type: vmess
-  server: 82.110.49.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.110.49.17
-- name: 🇹🇭 TH 16 - homeip
-  type: vmess
-  server: 82.110.49.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇭 TH 17 - homeip
   type: vless
   server: aisplay.ais.co.th
   port: 80
@@ -207,7 +146,7 @@ proxies:
     path: /hag
     headers:
       Host: dqui7e5fwurxg.cloudfront.net
-- name: 🇹🇭 TH 18 - homeip
+- name: 🇹🇭 TH 13 - homeip
   type: vmess
   server: 82.110.49.17
   port: 1270
@@ -218,7 +157,31 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 82.110.49.17
-- name: 🇹🇭 TH 19 - homeip
+- name: 🇹🇭 TH 14 - homeip
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /yay
+    headers:
+      Host: d37bawnvqx75hf.cloudfront.net
+- name: 🇹🇭 TH 15 - homeip
+  type: vmess
+  server: 82.110.49.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇭 TH 16 - homeip
   type: vmess
   server: 82.110.49.15
   port: 11371
@@ -229,19 +192,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇭 TH 20 - homeip
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+- name: 🇹🇭 TH 17 - homeip
+  type: vmess
+  server: 82.110.49.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /put
-    headers:
-      Host: ds6fb3q8fg3nh.cloudfront.net
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -264,9 +225,6 @@ proxy-groups:
   - 🇹🇭 TH 15 - homeip
   - 🇹🇭 TH 16 - homeip
   - 🇹🇭 TH 17 - homeip
-  - 🇹🇭 TH 18 - homeip
-  - 🇹🇭 TH 19 - homeip
-  - 🇹🇭 TH 20 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -289,8 +247,5 @@ proxy-groups:
   - 🇹🇭 TH 15 - homeip
   - 🇹🇭 TH 16 - homeip
   - 🇹🇭 TH 17 - homeip
-  - 🇹🇭 TH 18 - homeip
-  - 🇹🇭 TH 19 - homeip
-  - 🇹🇭 TH 20 - homeip
 rules:
 - MATCH,PROXIES
