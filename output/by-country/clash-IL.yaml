@@ -24,12 +24,28 @@ proxies:
   udp: true
 - name: 🇮🇱 IL 03 - homeip
   type: ss
-  server: 79.176.255.18
+  server: 79.176.255.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇮🇱 IL 04 - homeip
+  type: vmess
+  server: cf.877774.xyz
+  port: 443
+  uuid: 60518fc8-889b-4ef0-8b09-63004f8b2964
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: sap-il.086571.xyz
+  network: ws
+  ws-opts:
+    path: /vmess-argo
+    headers:
+      Host: sap-il.086571.xyz
+- name: 🇮🇱 IL 05 - homeip
   type: vmess
   server: 79.176.255.15
   port: 11371
@@ -40,9 +56,25 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 79.176.255.15
-- name: 🇮🇱 IL 05 - homeip
+- name: 🇮🇱 IL 06 - homeip
+  type: vmess
+  server: cf.877774.xyz
+  port: 443
+  uuid: 60518fc8-889b-4ef0-8b09-63004f8b2964
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: sap-il.086571.xyz
+  network: ws
+  ws-opts:
+    path: /vmess-argo
+    headers:
+      Host: sap-il.086571.xyz
+- name: 🇮🇱 IL 07 - homeip
   type: ss
-  server: 79.176.255.9
+  server: 79.176.255.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -57,6 +89,8 @@ proxy-groups:
   - 🇮🇱 IL 03 - homeip
   - 🇮🇱 IL 04 - homeip
   - 🇮🇱 IL 05 - homeip
+  - 🇮🇱 IL 06 - homeip
+  - 🇮🇱 IL 07 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -67,5 +101,7 @@ proxy-groups:
   - 🇮🇱 IL 03 - homeip
   - 🇮🇱 IL 04 - homeip
   - 🇮🇱 IL 05 - homeip
+  - 🇮🇱 IL 06 - homeip
+  - 🇮🇱 IL 07 - homeip
 rules:
 - MATCH,PROXIES
