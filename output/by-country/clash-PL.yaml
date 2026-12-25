@@ -5,13 +5,24 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 PL 01 - homeip
+  type: vmess
+  server: 84.20.4.84
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇵🇱 PL 02 - homeip
   type: ss
   server: 178.95.224.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇵🇱 PL 02 - homeip
+- name: 🇵🇱 PL 03 - homeip
   type: vmess
   server: 178.95.224.8
   port: 1270
@@ -21,173 +32,22 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇵🇱 PL 03 - homeip
-  type: vless
-  server: 212.2.39.52
-  port: 443
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
-  servername: 8d3887t.nl25.h1clayd.shop
-  client-fingerprint: chrome
+  servername: 178.95.224.8
 - name: 🇵🇱 PL 04 - homeip
-  type: vless
-  server: 146.19.24.188
-  port: 8447
-  uuid: d21b34d9-59af-42c1-87ed-1086c8f15678
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: api-mcp-pol.kaneki.cfd
-- name: 🇵🇱 PL 05 - homeip
-  type: vless
-  server: 82.41.188.60
-  port: 443
-  uuid: 2fd63417-41cd-49a4-837f-19b897ac218f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: N4reaIrvthnhHKlvFBOOzwmGl9nUVG-TKbaINVlKWXc
-  servername: 1907f0t.pl14.hopnode.icu
-  client-fingerprint: firefox
-- name: 🇵🇱 PL 06 - homeip
-  type: vless
-  server: 138.124.245.12
-  port: 443
-  uuid: 91a4cc43-7cf6-40cc-8756-0b796394b14c
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: gw-nl.bruhvpn.ru
-  network: ws
-  ws-opts:
-    path: /bruh-vpn-pl
-    headers:
-      Host: gw-nl.bruhvpn.ru
-- name: 🇵🇱 PL 07 - homeip
-  type: vless
-  server: 82.24.154.9
-  port: 443
-  uuid: 2fd63417-41cd-49a4-837f-19b897ac218f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: N4reaIrvthnhHKlvFBOOzwmGl9nUVG-TKbaINVlKWXc
-  servername: 1907f0t.pl14.hopnode.icu
-  client-fingerprint: firefox
-- name: 🇵🇱 PL 08 - homeip
-  type: vless
-  server: 79.182.72.75
-  port: 443
-  uuid: 5a193882-3672-41cc-aef9-bb69bf6fa353
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: N4reaIrvthnhHKlvFBOOzwmGl9nUVG-TKbaINVlKWXc
-  servername: 1907f0t.pl14.hopnode.icu
-  client-fingerprint: firefox
-- name: 🇵🇱 PL 09 - homeip
-  type: vmess
-  server: 178.95.224.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇵🇱 PL 10 - homeip
-  type: vless
-  server: 82.41.162.212
-  port: 443
-  uuid: 2fd63417-41cd-49a4-837f-19b897ac218f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: N4reaIrvthnhHKlvFBOOzwmGl9nUVG-TKbaINVlKWXc
-  servername: 1907f0t.pl14.hopnode.icu
-  client-fingerprint: firefox
-- name: 🇵🇱 PL 11 - homeip
   type: ss
   server: 178.95.224.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇵🇱 PL 12 - homeip
+- name: 🇵🇱 PL 05 - homeip
   type: ss
   server: 178.95.224.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇵🇱 PL 13 - homeip
-  type: vless
-  server: 1907f0t.pl14.hopnode.icu
-  port: 443
-  uuid: 2fd63417-41cd-49a4-837f-19b897ac218f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: N4reaIrvthnhHKlvFBOOzwmGl9nUVG-TKbaINVlKWXc
-  servername: 1907f0t.pl14.hopnode.icu
-  client-fingerprint: firefox
-- name: 🇵🇱 PL 14 - homeip
-  type: vless
-  server: 84.75.64.238
-  port: 443
-  uuid: 2572194e-39b2-4c45-a0a5-a29d3fb4c722
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: oazeMWo_lIaz0vLo2S6it1rBCangfIW6Rw3c3O-LAAo
-  servername: 3642abt.pl4.fernpath.top
-  client-fingerprint: firefox
-- name: 🇵🇱 PL 15 - homeip
-  type: vless
-  server: 82.24.154.211
-  port: 443
-  uuid: 2fd63417-41cd-49a4-837f-19b897ac218f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: N4reaIrvthnhHKlvFBOOzwmGl9nUVG-TKbaINVlKWXc
-  servername: 1907f0t.pl14.hopnode.icu
-  client-fingerprint: firefox
-- name: 🇵🇱 PL 16 - homeip
-  type: vless
-  server: 2.27.171.13
-  port: 443
-  uuid: a560ae32-a2f9-4bcd-b1fc-e8b145c208fe
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: sweetshop.freeprovider.online
-  network: ws
-  ws-opts:
-    path: /api/track/visits
-    headers:
-      Host: sweetshop.freeprovider.online
-- name: 🇵🇱 PL 17 - homeip
-  type: ss
-  server: 84.20.4.84
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇵🇱 PL 18 - homeip
+- name: 🇵🇱 PL 06 - homeip
   type: vmess
   server: 178.95.224.15
   port: 11371
@@ -198,29 +58,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 178.95.224.15
-- name: 🇵🇱 PL 19 - homeip
-  type: ss
-  server: 84.20.4.84
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇵🇱 PL 20 - homeip
-  type: vless
-  server: 82.41.162.15
-  port: 443
-  uuid: 2fd63417-41cd-49a4-837f-19b897ac218f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: N4reaIrvthnhHKlvFBOOzwmGl9nUVG-TKbaINVlKWXc
-  servername: 1907f0t.pl14.hopnode.icu
-  client-fingerprint: firefox
-- name: 🇵🇱 PL 21 - homeip
+- name: 🇵🇱 PL 07 - homeip
   type: vmess
-  server: 84.20.4.84
-  port: 1270
+  server: 178.95.224.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -228,30 +69,20 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇵🇱 PL 22 - homeip
-  type: vless
-  server: 3642abt.pl4.fernpath.top
-  port: 443
-  uuid: 2572194e-39b2-4c45-a0a5-a29d3fb4c722
+- name: 🇵🇱 PL 08 - homeip
+  type: ss
+  server: 84.20.4.84
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: oazeMWo_lIaz0vLo2S6it1rBCangfIW6Rw3c3O-LAAo
-  servername: 3642abt.pl4.fernpath.top
-  client-fingerprint: firefox
-- name: 🇵🇱 PL 23 - homeip
-  type: vless
-  server: 79.182.72.75
-  port: 443
-  uuid: 5a193882-3672-41cc-aef9-bb69bf6fa353
+- name: 🇵🇱 PL 09 - homeip
+  type: ss
+  server: 84.20.4.84
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: N4reaIrvthnhHKlvFBOOzwmGl9nUVG-TKbaINVlKWXc
-  servername: 1907f0t.pl14.hopnode.icu
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -266,20 +97,6 @@ proxy-groups:
   - 🇵🇱 PL 07 - homeip
   - 🇵🇱 PL 08 - homeip
   - 🇵🇱 PL 09 - homeip
-  - 🇵🇱 PL 10 - homeip
-  - 🇵🇱 PL 11 - homeip
-  - 🇵🇱 PL 12 - homeip
-  - 🇵🇱 PL 13 - homeip
-  - 🇵🇱 PL 14 - homeip
-  - 🇵🇱 PL 15 - homeip
-  - 🇵🇱 PL 16 - homeip
-  - 🇵🇱 PL 17 - homeip
-  - 🇵🇱 PL 18 - homeip
-  - 🇵🇱 PL 19 - homeip
-  - 🇵🇱 PL 20 - homeip
-  - 🇵🇱 PL 21 - homeip
-  - 🇵🇱 PL 22 - homeip
-  - 🇵🇱 PL 23 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -294,19 +111,5 @@ proxy-groups:
   - 🇵🇱 PL 07 - homeip
   - 🇵🇱 PL 08 - homeip
   - 🇵🇱 PL 09 - homeip
-  - 🇵🇱 PL 10 - homeip
-  - 🇵🇱 PL 11 - homeip
-  - 🇵🇱 PL 12 - homeip
-  - 🇵🇱 PL 13 - homeip
-  - 🇵🇱 PL 14 - homeip
-  - 🇵🇱 PL 15 - homeip
-  - 🇵🇱 PL 16 - homeip
-  - 🇵🇱 PL 17 - homeip
-  - 🇵🇱 PL 18 - homeip
-  - 🇵🇱 PL 19 - homeip
-  - 🇵🇱 PL 20 - homeip
-  - 🇵🇱 PL 21 - homeip
-  - 🇵🇱 PL 22 - homeip
-  - 🇵🇱 PL 23 - homeip
 rules:
 - MATCH,PROXIES

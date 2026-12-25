@@ -6,31 +6,6 @@ log-level: info
 proxies:
 - name: 🇦🇪 阿联酋 (UAE) 01 - homeip
   type: vless
-  server: 84.235.244.108
-  port: 22573
-  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: uae.unixzone.us
-- name: 🇦🇪 阿联酋 (UAE) 02 - homeip
-  type: vless
-  server: 31.58.191.140
-  port: 8443
-  uuid: ddba5bcc-f901-4188-bdb1-a1e725463763
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: X77b9yraSB4efd1T1sw-9uy_CnyDUUsoE7JmmNeYUjc
-  servername: aws.amazon.com
-  client-fingerprint: firefox
-- name: 🇦🇪 阿联酋 (UAE) 03 - homeip
-  type: vless
   server: 95.174.68.188
   port: 14430
   uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
@@ -42,42 +17,31 @@ proxies:
     path: /vless
     headers:
       Host: 95.174.68.188
-- name: 🇦🇪 阿联酋 (UAE) 04 - homeip
-  type: vmess
-  server: 151.244.213.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇦🇪 阿联酋 (UAE) 02 - homeip
+  type: vless
+  server: 84.235.244.108
+  port: 22573
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: uae.unixzone.us
+- name: 🇦🇪 阿联酋 (UAE) 03 - homeip
+  type: vless
+  server: 31.58.191.140
+  port: 8443
+  uuid: ddba5bcc-f901-4188-bdb1-a1e725463763
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.244.213.51
-- name: 🇦🇪 阿联酋 (UAE) 05 - homeip
-  type: ss
-  server: 151.244.213.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇪 阿联酋 (UAE) 06 - homeip
-  type: vmess
-  server: 151.244.213.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.42
-- name: 🇦🇪 阿联酋 (UAE) 07 - homeip
-  type: ss
-  server: 151.244.213.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  reality-opts:
+    public-key: X77b9yraSB4efd1T1sw-9uy_CnyDUUsoE7JmmNeYUjc
+  servername: aws.amazon.com
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -86,10 +50,6 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 01 - homeip
   - 🇦🇪 阿联酋 (UAE) 02 - homeip
   - 🇦🇪 阿联酋 (UAE) 03 - homeip
-  - 🇦🇪 阿联酋 (UAE) 04 - homeip
-  - 🇦🇪 阿联酋 (UAE) 05 - homeip
-  - 🇦🇪 阿联酋 (UAE) 06 - homeip
-  - 🇦🇪 阿联酋 (UAE) 07 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -98,9 +58,5 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 01 - homeip
   - 🇦🇪 阿联酋 (UAE) 02 - homeip
   - 🇦🇪 阿联酋 (UAE) 03 - homeip
-  - 🇦🇪 阿联酋 (UAE) 04 - homeip
-  - 🇦🇪 阿联酋 (UAE) 05 - homeip
-  - 🇦🇪 阿联酋 (UAE) 06 - homeip
-  - 🇦🇪 阿联酋 (UAE) 07 - homeip
 rules:
 - MATCH,PROXIES
