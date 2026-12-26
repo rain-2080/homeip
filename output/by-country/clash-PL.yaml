@@ -5,67 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 PL 01 - homeip
-  type: vmess
+  type: ss
   server: 84.20.4.84
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇵🇱 PL 02 - homeip
-  type: ss
-  server: 84.20.4.84
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇵🇱 PL 03 - homeip
-  type: ss
-  server: 178.95.224.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇵🇱 PL 04 - homeip
-  type: vmess
-  server: 178.95.224.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.95.224.8
-- name: 🇵🇱 PL 05 - homeip
-  type: ss
-  server: 178.95.224.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇵🇱 PL 06 - homeip
-  type: ss
-  server: 178.95.224.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇵🇱 PL 07 - homeip
-  type: vmess
-  server: 178.95.224.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.95.224.15
-- name: 🇵🇱 PL 08 - homeip
   type: vmess
   server: 178.95.224.6
   port: 11371
@@ -76,6 +22,72 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇵🇱 PL 03 - homeip
+  type: ss
+  server: 178.95.224.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇵🇱 PL 04 - homeip
+  type: ss
+  server: 178.95.224.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇵🇱 PL 05 - homeip
+  type: vmess
+  server: 84.20.4.84
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇵🇱 PL 06 - homeip
+  type: vless
+  server: 109.66.98.170
+  port: 443
+  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: pEyJlQvRSBJYTJDa04wUUE2lxhaQ-RS-tsjKCw8Jjl8
+  servername: 6bab49t.pl4.fernpath.top
+  client-fingerprint: firefox
+- name: 🇵🇱 PL 07 - homeip
+  type: ss
+  server: 178.95.224.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇵🇱 PL 08 - homeip
+  type: vmess
+  server: 178.95.224.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.95.224.15
+- name: 🇵🇱 PL 09 - homeip
+  type: vmess
+  server: 178.95.224.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.95.224.8
 proxy-groups:
 - name: PROXIES
   type: select
@@ -89,6 +101,7 @@ proxy-groups:
   - 🇵🇱 PL 06 - homeip
   - 🇵🇱 PL 07 - homeip
   - 🇵🇱 PL 08 - homeip
+  - 🇵🇱 PL 09 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -102,5 +115,6 @@ proxy-groups:
   - 🇵🇱 PL 06 - homeip
   - 🇵🇱 PL 07 - homeip
   - 🇵🇱 PL 08 - homeip
+  - 🇵🇱 PL 09 - homeip
 rules:
 - MATCH,PROXIES
