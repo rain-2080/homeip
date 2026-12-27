@@ -5,36 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - homeip
-  type: vmess
-  server: 172.66.203.67
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: vmess.lbw666.dpdns.org
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 02 - homeip
-  type: vless
-  server: 188.114.99.0
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 03 - homeip
   type: vless
   server: www.price.com.hk
   port: 443
@@ -48,23 +18,9 @@ proxies:
     path: /
     headers:
       Host: xx.jimobenpao.com
-- name: 🌐 其他地区 (Other) 04 - homeip
+- name: 🌐 其他地区 (Other) 02 - homeip
   type: vless
-  server: 162.159.249.219
-  port: 443
-  uuid: b538377e-c372-414d-bd02-becfed21852f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: shazam.wbciran.com
-  network: ws
-  ws-opts:
-    path: /u7HtaBd
-    headers:
-      Host: shazam.wbciran.com
-- name: 🌐 其他地区 (Other) 05 - homeip
-  type: vless
-  server: 104.21.83.94
+  server: xx.jimobenpao.com
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -76,21 +32,53 @@ proxies:
     path: /
     headers:
       Host: xx.jimobenpao.com
-- name: 🌐 其他地区 (Other) 06 - homeip
-  type: vless
-  server: 188.114.99.137
+- name: 🌐 其他地区 (Other) 03 - homeip
+  type: vmess
+  server: 104.21.7.133
   port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
+  servername: vmess.lbw666.dpdns.org
   network: ws
   ws-opts:
-    path: /tyxyws
+    path: /ws
     headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 07 - homeip
+      Host: vmess.lbw666.dpdns.org
+- name: 🌐 其他地区 (Other) 04 - homeip
+  type: vmess
+  server: 104.16.0.1
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 🌐 其他地区 (Other) 05 - homeip
+  type: vmess
+  server: 104.18.37.116
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 🌐 其他地区 (Other) 06 - homeip
   type: vless
   server: 172.64.150.17
   port: 443
@@ -104,9 +92,37 @@ proxies:
     path: /
     headers:
       Host: xx.jimobenpao.com
+- name: 🌐 其他地区 (Other) 07 - homeip
+  type: vless
+  server: 188.114.96.3
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 08 - homeip
   type: vless
-  server: cmcc.090227.xyz
+  server: 188.114.99.137
+  port: 443
+  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: abibas.nl.eu.org
+  network: ws
+  ws-opts:
+    path: /l33tLhx0SFASG4l9FERJ1g
+    headers:
+      Host: abibas.nl.eu.org
+- name: 🌐 其他地区 (Other) 09 - homeip
+  type: vless
+  server: 104.18.125.141
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -118,34 +134,19 @@ proxies:
     path: /
     headers:
       Host: xx.jimobenpao.com
-- name: 🌐 其他地区 (Other) 09 - homeip
-  type: vmess
-  server: 104.17.0.1
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ws?ed=2048
-    headers:
-      Host: vmess.lbw666.dpdns.org
 - name: 🌐 其他地区 (Other) 10 - homeip
   type: vless
-  server: 104.26.0.1
-  port: 2052
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  server: 104.21.73.135
+  port: 80
+  uuid: 50414e45-4c5f-5a45-5553-7bac159e3b40
   udp: true
   tls: false
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /rain1226
+    path: /api/ws
     headers:
-      Host: eu02.123450908.xyz
+      Host: web-app-ji3j1z.app-wuuhuw.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select

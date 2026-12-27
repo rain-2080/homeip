@@ -5,6 +5,37 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇿 KZ 01 - homeip
+  type: vmess
+  server: 38.107.234.57
+  port: 80
+  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vmess/
+    headers:
+      Host: ''
+- name: 🇰🇿 KZ 02 - homeip
+  type: vmess
+  server: 89.44.193.52
+  port: 443
+  uuid: 34417210-fdd7-4168-f99f-9b68e8874a7d
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+  network: ws
+  ws-opts:
+    path: /7788/secret
+    headers:
+      Host: ''
+- name: 🇰🇿 KZ 03 - homeip
   type: vless
   server: 3h-kazakhstan1.09vpn.com
   port: 8443
@@ -18,22 +49,7 @@ proxies:
     path: /vless/
     headers:
       Host: 3h-kazakhstan1.09vpn.com
-- name: 🇰🇿 KZ 02 - homeip
-  type: vmess
-  server: 3h-kazakhstan1.09vpn.com
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: ''
-- name: 🇰🇿 KZ 03 - homeip
+- name: 🇰🇿 KZ 04 - homeip
   type: vmess
   server: 136.176.125.6
   port: 11371
@@ -52,6 +68,7 @@ proxy-groups:
   - 🇰🇿 KZ 01 - homeip
   - 🇰🇿 KZ 02 - homeip
   - 🇰🇿 KZ 03 - homeip
+  - 🇰🇿 KZ 04 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -60,5 +77,6 @@ proxy-groups:
   - 🇰🇿 KZ 01 - homeip
   - 🇰🇿 KZ 02 - homeip
   - 🇰🇿 KZ 03 - homeip
+  - 🇰🇿 KZ 04 - homeip
 rules:
 - MATCH,PROXIES
