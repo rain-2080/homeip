@@ -16,28 +16,13 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇹🇯 TJ 02 - homeip
-  type: vmess
-  server: 186.241.190.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 186.241.190.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇹🇯 TJ 03 - homeip
-  type: vmess
-  server: 186.241.190.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇯 TJ 04 - homeip
   type: vmess
   server: 186.241.190.6
   port: 11371
@@ -48,7 +33,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 186.241.190.6
-- name: 🇹🇯 TJ 05 - homeip
+- name: 🇹🇯 TJ 04 - homeip
   type: vmess
   server: 186.241.190.17
   port: 1270
@@ -59,13 +44,28 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 186.241.190.17
-- name: 🇹🇯 TJ 06 - homeip
-  type: ss
-  server: 186.241.190.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇹🇯 TJ 05 - homeip
+  type: vmess
+  server: 186.241.190.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇯 TJ 06 - homeip
+  type: vmess
+  server: 186.241.190.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
