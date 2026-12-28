@@ -26,13 +26,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇵🇪 PE 03 - homeip
-  type: ss
-  server: 82.47.13.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -40,7 +33,6 @@ proxy-groups:
   - AUTO
   - 🇵🇪 PE 01 - homeip
   - 🇵🇪 PE 02 - homeip
-  - 🇵🇪 PE 03 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -48,6 +40,5 @@ proxy-groups:
   proxies:
   - 🇵🇪 PE 01 - homeip
   - 🇵🇪 PE 02 - homeip
-  - 🇵🇪 PE 03 - homeip
 rules:
 - MATCH,PROXIES

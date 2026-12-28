@@ -6,12 +6,19 @@ log-level: info
 proxies:
 - name: 🇫🇮 FI 01 - homeip
   type: ss
-  server: 107.149.35.9
-  port: 19999
+  server: 213.176.92.148
+  port: 40647
   cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
   udp: true
 - name: 🇫🇮 FI 02 - homeip
+  type: ss
+  server: 2.56.179.86
+  port: 1080
+  cipher: chacha20-ietf-poly1305
+  password: UtWhjh720Kl0Lsi5C8Y6qa65WZI5I4sW
+  udp: true
+- name: 🇫🇮 FI 03 - homeip
   type: vmess
   server: 107.149.35.6
   port: 11371
@@ -22,44 +29,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇫🇮 FI 03 - homeip
-  type: vless
-  server: 65.109.185.243
-  port: 443
-  uuid: 27fb8d25-a21d-4e15-98b9-63d2ca718255
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: s_L52Wkdpv-5Tig23qCF0_BMrpE5BGUA2k4MKljfBg8
-  servername: yahoo.com
-  client-fingerprint: firefox
 - name: 🇫🇮 FI 04 - homeip
-  type: vmess
-  server: 107.149.35.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 107.149.35.17
-- name: 🇫🇮 FI 05 - homeip
-  type: ss
-  server: 107.149.35.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇮 FI 06 - homeip
-  type: ss
-  server: 213.176.92.148
-  port: 40647
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-  udp: true
-- name: 🇫🇮 FI 07 - homeip
   type: vmess
   server: 107.149.35.15
   port: 11371
@@ -70,18 +40,24 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇫🇮 FI 08 - homeip
-  type: vless
-  server: 66.151.34.234
-  port: 443
-  uuid: c5499b59-f1f5-4245-83b7-dcc057ca4971
+- name: 🇫🇮 FI 05 - homeip
+  type: ss
+  server: 107.149.35.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇮 FI 06 - homeip
+  type: vmess
+  server: 107.149.35.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: 4eQItUpygXb5-K6w56pQXpYshFZs8TPSsSZhT_AA3VY
-  servername: 5post-gate.x5.ru
-  client-fingerprint: chrome
+  servername: 107.149.35.17
 proxy-groups:
 - name: PROXIES
   type: select
@@ -93,8 +69,6 @@ proxy-groups:
   - 🇫🇮 FI 04 - homeip
   - 🇫🇮 FI 05 - homeip
   - 🇫🇮 FI 06 - homeip
-  - 🇫🇮 FI 07 - homeip
-  - 🇫🇮 FI 08 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -106,7 +80,5 @@ proxy-groups:
   - 🇫🇮 FI 04 - homeip
   - 🇫🇮 FI 05 - homeip
   - 🇫🇮 FI 06 - homeip
-  - 🇫🇮 FI 07 - homeip
-  - 🇫🇮 FI 08 - homeip
 rules:
 - MATCH,PROXIES
