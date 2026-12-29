@@ -13,37 +13,6 @@ proxies:
   udp: true
 - name: 🇵🇱 PL 02 - homeip
   type: vmess
-  server: 178.95.224.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.95.224.8
-- name: 🇵🇱 PL 03 - homeip
-  type: ss
-  server: 178.95.224.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇵🇱 PL 04 - homeip
-  type: vless
-  server: L1.abol.ahbpanel.ir
-  port: 8080
-  uuid: 925a00dc-07cc-4c03-b6b5-fe7a58305f06
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: L1.abol.ahbpanel.ir
-- name: 🇵🇱 PL 05 - homeip
-  type: vmess
   server: 178.95.224.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -53,55 +22,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 178.95.224.15
-- name: 🇵🇱 PL 06 - homeip
-  type: vmess
-  server: 84.20.4.84
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇵🇱 PL 07 - homeip
-  type: ss
-  server: 178.95.224.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇵🇱 PL 08 - homeip
-  type: vless
-  server: 82.41.188.171
-  port: 443
-  uuid: 2572194e-39b2-4c45-a0a5-a29d3fb4c722
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: oazeMWo_lIaz0vLo2S6it1rBCangfIW6Rw3c3O-LAAo
-  servername: 3642abt.pl4.fernpath.top
-  client-fingerprint: firefox
-- name: 🇵🇱 PL 09 - homeip
-  type: vmess
-  server: 178.95.224.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇵🇱 PL 10 - homeip
+- name: 🇵🇱 PL 03 - homeip
   type: ss
   server: 178.95.224.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇵🇱 PL 11 - homeip
+- name: 🇵🇱 PL 04 - homeip
   type: vless
   server: 80.47.13.5
   port: 8443
@@ -115,6 +43,58 @@ proxies:
     path: /api/v2/stream
     headers:
       Host: pl01.importmsk.org
+- name: 🇵🇱 PL 05 - homeip
+  type: vless
+  server: 82.41.188.171
+  port: 443
+  uuid: 2572194e-39b2-4c45-a0a5-a29d3fb4c722
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: oazeMWo_lIaz0vLo2S6it1rBCangfIW6Rw3c3O-LAAo
+  servername: 3642abt.pl4.fernpath.top
+  client-fingerprint: firefox
+- name: 🇵🇱 PL 06 - homeip
+  type: vmess
+  server: 178.95.224.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇵🇱 PL 07 - homeip
+  type: vmess
+  server: 178.95.224.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.95.224.8
+- name: 🇵🇱 PL 08 - homeip
+  type: vmess
+  server: 84.20.4.84
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇵🇱 PL 09 - homeip
+  type: ss
+  server: 178.95.224.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -129,8 +109,6 @@ proxy-groups:
   - 🇵🇱 PL 07 - homeip
   - 🇵🇱 PL 08 - homeip
   - 🇵🇱 PL 09 - homeip
-  - 🇵🇱 PL 10 - homeip
-  - 🇵🇱 PL 11 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -145,7 +123,5 @@ proxy-groups:
   - 🇵🇱 PL 07 - homeip
   - 🇵🇱 PL 08 - homeip
   - 🇵🇱 PL 09 - homeip
-  - 🇵🇱 PL 10 - homeip
-  - 🇵🇱 PL 11 - homeip
 rules:
 - MATCH,PROXIES

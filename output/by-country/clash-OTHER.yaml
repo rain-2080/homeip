@@ -5,38 +5,21 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - homeip
-  type: vmess
-  server: 172.67.156.116
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: vmess.lbw666.dpdns.org
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 02 - homeip
   type: vless
-  server: 104.17.144.67
-  port: 443
-  uuid: 41e54103-6c7e-44b3-86f1-5b052e09c312
+  server: 172.64.229.129
+  port: 2052
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: baipiao-ddz.pages.dev
   network: ws
   ws-opts:
-    path: /?ed=2048fp=chrome
+    path: /rain1226
     headers:
-      Host: baipiao-ddz.pages.dev
-- name: 🌐 其他地区 (Other) 03 - homeip
+      Host: eu02.123450908.xyz
+- name: 🌐 其他地区 (Other) 02 - homeip
   type: vmess
-  server: 188.114.97.6
+  server: cf.0sm.com
   port: 80
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
@@ -46,53 +29,9 @@ proxies:
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /ws?ed
+    path: /ws?ed=2048
     headers:
       Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 04 - homeip
-  type: vless
-  server: 188.114.96.3
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 05 - homeip
-  type: vless
-  server: 188.114.97.6
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 06 - homeip
-  type: vmess
-  server: 188.114.97.6
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: v2ray1.dozapp.xyz
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
 proxy-groups:
 - name: PROXIES
   type: select
@@ -100,10 +39,6 @@ proxy-groups:
   - AUTO
   - 🌐 其他地区 (Other) 01 - homeip
   - 🌐 其他地区 (Other) 02 - homeip
-  - 🌐 其他地区 (Other) 03 - homeip
-  - 🌐 其他地区 (Other) 04 - homeip
-  - 🌐 其他地区 (Other) 05 - homeip
-  - 🌐 其他地区 (Other) 06 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -111,9 +46,5 @@ proxy-groups:
   proxies:
   - 🌐 其他地区 (Other) 01 - homeip
   - 🌐 其他地区 (Other) 02 - homeip
-  - 🌐 其他地区 (Other) 03 - homeip
-  - 🌐 其他地区 (Other) 04 - homeip
-  - 🌐 其他地区 (Other) 05 - homeip
-  - 🌐 其他地区 (Other) 06 - homeip
 rules:
 - MATCH,PROXIES
