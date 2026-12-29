@@ -16,24 +16,27 @@ proxies:
   skip-cert-verify: true
   servername: 82.47.142.8
 - name: 🇭🇷 HR 02 - homeip
-  type: vmess
-  server: 82.47.142.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.47.142.6
-- name: 🇭🇷 HR 03 - homeip
   type: ss
   server: 82.47.142.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇭🇷 HR 03 - homeip
+  type: ss
+  server: 82.47.142.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇭🇷 HR 04 - homeip
+  type: ss
+  server: 82.47.142.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇭🇷 HR 05 - homeip
   type: vmess
   server: 82.47.142.17
   port: 1270
@@ -44,13 +47,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 82.47.142.17
-- name: 🇭🇷 HR 05 - homeip
-  type: ss
-  server: 82.47.142.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇭🇷 HR 06 - homeip
   type: ss
   server: 79.127.144.65
@@ -58,6 +54,17 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇭🇷 HR 07 - homeip
+  type: vmess
+  server: 82.47.142.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.47.142.6
 proxy-groups:
 - name: PROXIES
   type: select
@@ -69,6 +76,7 @@ proxy-groups:
   - 🇭🇷 HR 04 - homeip
   - 🇭🇷 HR 05 - homeip
   - 🇭🇷 HR 06 - homeip
+  - 🇭🇷 HR 07 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -80,5 +88,6 @@ proxy-groups:
   - 🇭🇷 HR 04 - homeip
   - 🇭🇷 HR 05 - homeip
   - 🇭🇷 HR 06 - homeip
+  - 🇭🇷 HR 07 - homeip
 rules:
 - MATCH,PROXIES

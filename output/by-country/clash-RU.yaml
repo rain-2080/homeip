@@ -12,36 +12,6 @@ proxies:
   password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
   udp: true
 - name: 🇷🇺 俄罗斯 (Russia) 02 - homeip
-  type: ss
-  server: 130.49.189.158
-  port: 43558
-  cipher: chacha20-ietf-poly1305
-  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
-  udp: true
-- name: 🇷🇺 俄罗斯 (Russia) 03 - homeip
-  type: vless
-  server: 81.163.22.114
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: oecxdhvdfbmwptoldi.fcloudservices.lat
-- name: 🇷🇺 俄罗斯 (Russia) 04 - homeip
-  type: vless
-  server: 66.81.247.6
-  port: 2087
-  uuid: 51162c7a-c289-4a6a-abdb-6629f9b515cf
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: m082LfbBWbeU.p4o6qdV1HU.WorkErS.dEV
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: m082LfbBWbeU.p4o6qdV1HU.WorkErS.dEV
-- name: 🇷🇺 俄罗斯 (Russia) 05 - homeip
   type: vless
   server: 194.26.229.207
   port: 2200
@@ -54,7 +24,65 @@ proxies:
     path: /v1
     headers:
       Host: 194.26.229.207
+- name: 🇷🇺 俄罗斯 (Russia) 03 - homeip
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  cipher: chacha20-ietf-poly1305
+  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
+  udp: true
+- name: 🇷🇺 俄罗斯 (Russia) 04 - homeip
+  type: vless
+  server: xinnusvpn.duckdns.org
+  port: 8443
+  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xinnusvpn.duckdns.org
+  network: ws
+  ws-opts:
+    path: /wsnl
+    headers:
+      Host: xinnusvpn.duckdns.org
+- name: 🇷🇺 俄罗斯 (Russia) 05 - homeip
+  type: vless
+  server: 95.129.236.176
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: cdn.playremote.stream
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: cdn.playremote.stream
 - name: 🇷🇺 俄罗斯 (Russia) 06 - homeip
+  type: vless
+  server: 81.163.22.114
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: oecxdhvdfbmwptoldi.fcloudservices.lat
+- name: 🇷🇺 俄罗斯 (Russia) 07 - homeip
+  type: ss
+  server: 185.184.128.1
+  port: 22
+  cipher: chacha20-ietf-poly1305
+  password: YxcLKKJQXxQYojaF
+  udp: true
+- name: 🇷🇺 俄罗斯 (Russia) 08 - homeip
+  type: ss
+  server: 136.176.124.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇷🇺 俄罗斯 (Russia) 09 - homeip
   type: vmess
   server: 136.176.124.8
   port: 1270
@@ -64,14 +92,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇷🇺 俄罗斯 (Russia) 07 - homeip
-  type: ss
-  server: 136.176.124.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -84,6 +105,8 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 05 - homeip
   - 🇷🇺 俄罗斯 (Russia) 06 - homeip
   - 🇷🇺 俄罗斯 (Russia) 07 - homeip
+  - 🇷🇺 俄罗斯 (Russia) 08 - homeip
+  - 🇷🇺 俄罗斯 (Russia) 09 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -96,5 +119,7 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 05 - homeip
   - 🇷🇺 俄罗斯 (Russia) 06 - homeip
   - 🇷🇺 俄罗斯 (Russia) 07 - homeip
+  - 🇷🇺 俄罗斯 (Russia) 08 - homeip
+  - 🇷🇺 俄罗斯 (Russia) 09 - homeip
 rules:
 - MATCH,PROXIES
