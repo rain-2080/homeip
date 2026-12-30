@@ -28,17 +28,6 @@ proxies:
   servername: ''
 - name: 🇹🇯 TJ 03 - homeip
   type: vmess
-  server: 186.241.190.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇯 TJ 04 - homeip
-  type: vmess
   server: 186.241.190.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -48,6 +37,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
+- name: 🇹🇯 TJ 04 - homeip
+  type: vmess
+  server: 186.241.190.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇹🇯 TJ 05 - homeip
   type: vmess
   server: 186.241.190.8
@@ -59,13 +59,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇯 TJ 06 - homeip
-  type: ss
-  server: 186.241.190.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -76,7 +69,6 @@ proxy-groups:
   - 🇹🇯 TJ 03 - homeip
   - 🇹🇯 TJ 04 - homeip
   - 🇹🇯 TJ 05 - homeip
-  - 🇹🇯 TJ 06 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -87,6 +79,5 @@ proxy-groups:
   - 🇹🇯 TJ 03 - homeip
   - 🇹🇯 TJ 04 - homeip
   - 🇹🇯 TJ 05 - homeip
-  - 🇹🇯 TJ 06 - homeip
 rules:
 - MATCH,PROXIES
