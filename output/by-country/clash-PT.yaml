@@ -5,31 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇹 PT 01 - homeip
-  type: ss
-  server: 185.231.233.146
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇵🇹 PT 02 - homeip
-  type: ss
-  server: 185.231.233.146
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇵🇹 PT 03 - homeip
-  type: vmess
-  server: 185.231.233.146
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇵🇹 PT 04 - homeip
   type: vmess
   server: 185.222.203.17
   port: 1270
@@ -39,8 +14,15 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇵🇹 PT 05 - homeip
+  servername: 185.222.203.17
+- name: 🇵🇹 PT 02 - homeip
+  type: ss
+  server: 185.231.233.146
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇵🇹 PT 03 - homeip
   type: vmess
   server: 185.222.203.6
   port: 11371
@@ -51,7 +33,32 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇵🇹 PT 04 - homeip
+  type: vmess
+  server: 185.231.233.146
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇵🇹 PT 05 - homeip
+  type: ss
+  server: 185.231.233.146
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇵🇹 PT 06 - homeip
+  type: ss
+  server: 185.222.203.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇵🇹 PT 07 - homeip
   type: vmess
   server: 185.222.203.8
   port: 1270
@@ -61,7 +68,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -73,6 +80,7 @@ proxy-groups:
   - 🇵🇹 PT 04 - homeip
   - 🇵🇹 PT 05 - homeip
   - 🇵🇹 PT 06 - homeip
+  - 🇵🇹 PT 07 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -84,5 +92,6 @@ proxy-groups:
   - 🇵🇹 PT 04 - homeip
   - 🇵🇹 PT 05 - homeip
   - 🇵🇹 PT 06 - homeip
+  - 🇵🇹 PT 07 - homeip
 rules:
 - MATCH,PROXIES
