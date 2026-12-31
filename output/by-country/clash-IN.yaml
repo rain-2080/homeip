@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇮🇳 印度 (India) 01 - homeip
   type: vmess
-  server: 155.117.141.6
+  server: 155.117.141.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -17,28 +17,6 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇮🇳 印度 (India) 02 - homeip
   type: vmess
-  server: 155.117.141.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇮🇳 印度 (India) 03 - homeip
-  type: vmess
-  server: 155.117.141.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇮🇳 印度 (India) 04 - homeip
-  type: vmess
   server: 155.117.141.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -48,7 +26,40 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
+- name: 🇮🇳 印度 (India) 03 - homeip
+  type: vmess
+  server: 155.117.141.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇳 印度 (India) 04 - homeip
+  type: vmess
+  server: 155.117.141.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇮🇳 印度 (India) 05 - homeip
+  type: vmess
+  server: 155.117.141.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇳 印度 (India) 06 - homeip
   type: vmess
   server: 155.117.141.17
   port: 1270
@@ -58,19 +69,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇮🇳 印度 (India) 06 - homeip
-  type: vless
-  server: 194.61.31.126
-  port: 2053
-  uuid: 3c523f54-704e-42b8-84e6-3bc23c1158d4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI
-  servername: www.apple.com
-  client-fingerprint: chrome
+  servername: 155.117.141.17
 - name: 🇮🇳 印度 (India) 07 - homeip
   type: vmess
   server: 155.117.141.15
@@ -83,6 +82,18 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇮🇳 印度 (India) 08 - homeip
+  type: vless
+  server: 194.61.31.126
+  port: 2053
+  uuid: 3c523f54-704e-42b8-84e6-3bc23c1158d4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇮🇳 印度 (India) 09 - homeip
   type: vmess
   server: 155.117.141.15
   port: 11371
@@ -92,18 +103,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇮🇳 印度 (India) 09 - homeip
-  type: vmess
-  server: 155.117.141.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇮🇳 印度 (India) 10 - homeip
   type: vmess
   server: 155.117.141.17
@@ -114,7 +114,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
