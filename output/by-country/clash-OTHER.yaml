@@ -6,63 +6,33 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - homeip
   type: vless
-  server: 104.21.33.59
+  server: 162.159.249.219
   port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: b538377e-c372-414d-bd02-becfed21852f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
+  servername: shazam.wbciran.com
   network: ws
   ws-opts:
-    path: /tyxyws
+    path: /usJ7vui
     headers:
-      Host: jp3.yohototo.top
+      Host: shazam.wbciran.com
 - name: 🌐 其他地区 (Other) 02 - homeip
   type: vless
-  server: 104.21.70.228
+  server: 188.114.97.3
   port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: 72f10005-8849-4072-b081-db3258c1350f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
+  servername: xa6jgykbpcfy6na3tt4zeefsquy2x5kank9hmzdqieofbqkbv3kukzmdfsssaaa.b5mq1ob64b.workers.dev
   network: ws
   ws-opts:
-    path: tyxyws
+    path: /fp=chrome
     headers:
-      Host: jp3.yohototo.top
+      Host: xa6jgykbpcfy6na3tt4zeefsquy2x5kank9hmzdqieofbqkbv3kukzmdfsssaaa.b5mq1ob64b.workers.dev
 - name: 🌐 其他地区 (Other) 03 - homeip
-  type: vless
-  server: 172.64.150.28
-  port: 2096
-  uuid: 76fbf097-5e11-4d39-9cb5-838960308c98
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: specialforces.asia
-  network: ws
-  ws-opts:
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
-    headers:
-      Host: specialforces.asia
-- name: 🌐 其他地区 (Other) 04 - homeip
-  type: vmess
-  server: 188.114.99.137
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: v2ray1.dozapp.xyz
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: 🌐 其他地区 (Other) 05 - homeip
   type: vless
   server: eu02.123450908.xyz
   port: 2052
@@ -75,6 +45,19 @@ proxies:
     path: /rain1226
     headers:
       Host: eu02.123450908.xyz
+- name: 🌐 其他地区 (Other) 04 - homeip
+  type: vless
+  server: 104.26.13.31
+  port: 8080
+  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
@@ -84,7 +67,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 02 - homeip
   - 🌐 其他地区 (Other) 03 - homeip
   - 🌐 其他地区 (Other) 04 - homeip
-  - 🌐 其他地区 (Other) 05 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -94,6 +76,5 @@ proxy-groups:
   - 🌐 其他地区 (Other) 02 - homeip
   - 🌐 其他地区 (Other) 03 - homeip
   - 🌐 其他地区 (Other) 04 - homeip
-  - 🌐 其他地区 (Other) 05 - homeip
 rules:
 - MATCH,PROXIES
