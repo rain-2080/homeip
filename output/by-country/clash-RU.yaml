@@ -5,26 +5,26 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - homeip
-  type: vless
-  server: 95.129.236.176
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: cdn.playremote.stream
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: cdn.playremote.stream
-- name: 🇷🇺 俄罗斯 (Russia) 02 - homeip
   type: ss
   server: 130.49.189.158
   port: 43558
   cipher: chacha20-ietf-poly1305
   password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
   udp: true
+- name: 🇷🇺 俄罗斯 (Russia) 02 - homeip
+  type: vless
+  server: xinnusvpn.duckdns.org
+  port: 8443
+  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xinnusvpn.duckdns.org
+  network: ws
+  ws-opts:
+    path: /wsnl
+    headers:
+      Host: xinnusvpn.duckdns.org
 - name: 🇷🇺 俄罗斯 (Russia) 03 - homeip
   type: ss
   server: 130.49.189.158
@@ -33,8 +33,15 @@ proxies:
   password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
   udp: true
 - name: 🇷🇺 俄罗斯 (Russia) 04 - homeip
+  type: ss
+  server: 136.176.124.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇷🇺 俄罗斯 (Russia) 05 - homeip
   type: vless
-  server: russia-tcp.h1.vpnprime.ru
+  server: 94.228.173.228
   port: 443
   uuid: 70dbe40d-1974-49ab-a293-cf6063298321
   udp: true
@@ -43,23 +50,21 @@ proxies:
   reality-opts:
     public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
   servername: 90ac46t.msk1.safetunn.shop
-  client-fingerprint: edge
-- name: 🇷🇺 俄罗斯 (Russia) 05 - homeip
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 06 - homeip
   type: vless
-  server: 81.163.22.114
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
+  server: 94.103.90.148
+  port: 8111
+  uuid: 368f7f2a-6d52-44ad-88a4-da5a8f6c29f7
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: oecxdhvdfbmwptoldi.fcloudservices.lat
-- name: 🇷🇺 俄罗斯 (Russia) 06 - homeip
-  type: ss
-  server: 136.176.124.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  servername: cascade-va304.axolab.org
+  network: ws
+  ws-opts:
+    path: /pilot-ws
+    headers:
+      Host: 94.103.90.148
 - name: 🇷🇺 俄罗斯 (Russia) 07 - homeip
   type: vmess
   server: 136.176.124.8
