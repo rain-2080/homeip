@@ -13,7 +13,7 @@ proxies:
   udp: true
 - name: 🇪🇪 EE 02 - homeip
   type: vmess
-  server: 158.173.197.17
+  server: 158.173.197.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -21,8 +21,36 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 158.173.197.8
 - name: 🇪🇪 EE 03 - homeip
+  type: vless
+  server: 141.0.187.228
+  port: 2083
+  uuid: 71b9b927-f2bd-4443-bd61-85518410be69
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: speedtestmark.com
+  network: ws
+  ws-opts:
+    path: /vless-ws
+    headers:
+      Host: 141.0.187.228
+- name: 🇪🇪 EE 04 - homeip
+  type: vless
+  server: 141.0.187.216
+  port: 2083
+  uuid: 71b9b927-f2bd-4443-bd61-85518410be69
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: speedtestmark.com
+  network: ws
+  ws-opts:
+    path: /vless-ws
+    headers:
+      Host: 141.0.187.216
+- name: 🇪🇪 EE 05 - homeip
   type: vmess
   server: 158.173.197.6
   port: 11371
@@ -33,7 +61,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇪🇪 EE 04 - homeip
+- name: 🇪🇪 EE 06 - homeip
   type: vmess
   server: 158.173.197.15
   port: 11371
@@ -44,9 +72,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇪🇪 EE 05 - homeip
+- name: 🇪🇪 EE 07 - homeip
   type: vmess
-  server: 158.173.197.8
+  server: 158.173.197.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -54,10 +82,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 158.173.197.8
-- name: 🇪🇪 EE 06 - homeip
+  servername: ''
+- name: 🇪🇪 EE 08 - homeip
   type: ss
-  server: 158.173.197.9
+  server: 158.173.197.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -73,6 +101,8 @@ proxy-groups:
   - 🇪🇪 EE 04 - homeip
   - 🇪🇪 EE 05 - homeip
   - 🇪🇪 EE 06 - homeip
+  - 🇪🇪 EE 07 - homeip
+  - 🇪🇪 EE 08 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -84,5 +114,7 @@ proxy-groups:
   - 🇪🇪 EE 04 - homeip
   - 🇪🇪 EE 05 - homeip
   - 🇪🇪 EE 06 - homeip
+  - 🇪🇪 EE 07 - homeip
+  - 🇪🇪 EE 08 - homeip
 rules:
 - MATCH,PROXIES

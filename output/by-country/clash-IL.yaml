@@ -5,54 +5,44 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇱 IL 01 - homeip
-  type: vless
-  server: platform117.golnamakcert.top
-  port: 80
-  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
+  type: vmess
+  server: 79.176.255.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /platform117
-    headers:
-      Host: platform117.halalkhor.info
+  servername: 79.176.255.15
 - name: 🇮🇱 IL 02 - homeip
-  type: vless
-  server: platform113.golnamakcert.top
-  port: 80
-  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /platform113
-    headers:
-      Host: platform113.halalkhor.info
-- name: 🇮🇱 IL 03 - homeip
   type: ss
   server: 79.176.255.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇮🇱 IL 04 - homeip
-  type: vless
-  server: platform107.golnamakcert.top
-  port: 80
-  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /platform107
-    headers:
-      Host: platform107.halalkhor.info
-- name: 🇮🇱 IL 05 - homeip
+- name: 🇮🇱 IL 03 - homeip
   type: ss
   server: 79.176.255.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇱 IL 04 - homeip
+  type: vmess
+  server: 169.150.248.97
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇱 IL 05 - homeip
+  type: ss
+  server: 79.176.255.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -68,87 +58,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇮🇱 IL 07 - homeip
-  type: vless
-  server: platform103.golnamakcert.top
-  port: 80
-  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /platform103
-    headers:
-      Host: platform103.golnamakcert.top
-- name: 🇮🇱 IL 08 - homeip
-  type: vmess
-  server: 169.150.248.97
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇱 IL 09 - homeip
-  type: vless
-  server: platform102.golnamakcert.top
-  port: 80
-  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /platform102
-    headers:
-      Host: platform102.golnamakcert.top
-- name: 🇮🇱 IL 10 - homeip
-  type: vless
-  server: platform109.golnamakcert.top
-  port: 80
-  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /platform109
-    headers:
-      Host: platform109.halalkhor.info
-- name: 🇮🇱 IL 11 - homeip
-  type: vmess
-  server: 79.176.255.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 79.176.255.15
-- name: 🇮🇱 IL 12 - homeip
-  type: ss
-  server: 79.176.255.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇱 IL 13 - homeip
-  type: vless
-  server: platform115.golnamakcert.top
-  port: 80
-  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /platform115
-    headers:
-      Host: platform115.halalkhor.info
 proxy-groups:
 - name: PROXIES
   type: select
@@ -160,13 +69,6 @@ proxy-groups:
   - 🇮🇱 IL 04 - homeip
   - 🇮🇱 IL 05 - homeip
   - 🇮🇱 IL 06 - homeip
-  - 🇮🇱 IL 07 - homeip
-  - 🇮🇱 IL 08 - homeip
-  - 🇮🇱 IL 09 - homeip
-  - 🇮🇱 IL 10 - homeip
-  - 🇮🇱 IL 11 - homeip
-  - 🇮🇱 IL 12 - homeip
-  - 🇮🇱 IL 13 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -178,12 +80,5 @@ proxy-groups:
   - 🇮🇱 IL 04 - homeip
   - 🇮🇱 IL 05 - homeip
   - 🇮🇱 IL 06 - homeip
-  - 🇮🇱 IL 07 - homeip
-  - 🇮🇱 IL 08 - homeip
-  - 🇮🇱 IL 09 - homeip
-  - 🇮🇱 IL 10 - homeip
-  - 🇮🇱 IL 11 - homeip
-  - 🇮🇱 IL 12 - homeip
-  - 🇮🇱 IL 13 - homeip
 rules:
 - MATCH,PROXIES

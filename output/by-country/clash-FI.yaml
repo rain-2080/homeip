@@ -6,24 +6,6 @@ log-level: info
 proxies:
 - name: 🇫🇮 FI 01 - homeip
   type: vmess
-  server: 107.149.35.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 107.149.35.17
-- name: 🇫🇮 FI 02 - homeip
-  type: ss
-  server: 107.149.35.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇮 FI 03 - homeip
-  type: vmess
   server: 107.149.35.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -33,7 +15,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇫🇮 FI 04 - homeip
+- name: 🇫🇮 FI 02 - homeip
+  type: ss
+  server: 107.149.35.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇮 FI 03 - homeip
   type: vmess
   server: 107.149.35.6
   port: 11371
@@ -44,6 +33,29 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇫🇮 FI 04 - homeip
+  type: vless
+  server: 95.216.27.15
+  port: 2054
+  uuid: 041a57f7-e511-400a-96a3-ab2072774e72
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
+  servername: www.google.com
+  client-fingerprint: chrome
+- name: 🇫🇮 FI 05 - homeip
+  type: vmess
+  server: 107.149.35.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 107.149.35.17
 proxy-groups:
 - name: PROXIES
   type: select
@@ -53,6 +65,7 @@ proxy-groups:
   - 🇫🇮 FI 02 - homeip
   - 🇫🇮 FI 03 - homeip
   - 🇫🇮 FI 04 - homeip
+  - 🇫🇮 FI 05 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -62,5 +75,6 @@ proxy-groups:
   - 🇫🇮 FI 02 - homeip
   - 🇫🇮 FI 03 - homeip
   - 🇫🇮 FI 04 - homeip
+  - 🇫🇮 FI 05 - homeip
 rules:
 - MATCH,PROXIES
