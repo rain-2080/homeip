@@ -5,8 +5,41 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇪 IE 01 - homeip
+  type: vmess
+  server: 151.245.149.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.245.149.17
+- name: 🇮🇪 IE 02 - homeip
+  type: vmess
+  server: 151.245.149.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.245.149.8
+- name: 🇮🇪 IE 03 - homeip
+  type: vmess
+  server: 151.245.149.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇪 IE 04 - homeip
   type: vless
-  server: 34.255.236.200
+  server: aws23-5f99.ir-learn.com
   port: 443
   uuid: 8ebb90ec-bc3e-4a67-b230-040cb9fd2229
   udp: true
@@ -18,46 +51,20 @@ proxies:
     path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
     headers:
       Host: aws23-5f99.ir-learn.com
-- name: 🇮🇪 IE 02 - homeip
-  type: vmess
-  server: 151.245.149.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇪 IE 03 - homeip
+- name: 🇮🇪 IE 05 - homeip
   type: ss
   server: 151.245.149.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇮🇪 IE 04 - homeip
-  type: vmess
-  server: 151.245.149.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇮🇪 IE 06 - homeip
+  type: ss
+  server: 151.245.149.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.245.149.17
-- name: 🇮🇪 IE 05 - homeip
-  type: vmess
-  server: 151.245.149.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -68,6 +75,7 @@ proxy-groups:
   - 🇮🇪 IE 03 - homeip
   - 🇮🇪 IE 04 - homeip
   - 🇮🇪 IE 05 - homeip
+  - 🇮🇪 IE 06 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -78,5 +86,6 @@ proxy-groups:
   - 🇮🇪 IE 03 - homeip
   - 🇮🇪 IE 04 - homeip
   - 🇮🇪 IE 05 - homeip
+  - 🇮🇪 IE 06 - homeip
 rules:
 - MATCH,PROXIES

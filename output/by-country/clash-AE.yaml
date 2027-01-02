@@ -19,18 +19,6 @@ proxies:
       Host: uae.unixzone.us
 - name: 🇦🇪 阿联酋 (UAE) 02 - homeip
   type: vless
-  server: 31.58.191.140
-  port: 8443
-  uuid: ddba5bcc-f901-4188-bdb1-a1e725463763
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: X77b9yraSB4efd1T1sw-9uy_CnyDUUsoE7JmmNeYUjc
-  servername: aws.amazon.com
-  client-fingerprint: firefox
-- name: 🇦🇪 阿联酋 (UAE) 03 - homeip
-  type: vless
   server: 140.225.208.50
   port: 2083
   uuid: e3c3b722-1264-4cdc-a97c-b0a1bb73cd67
@@ -50,7 +38,6 @@ proxy-groups:
   - AUTO
   - 🇦🇪 阿联酋 (UAE) 01 - homeip
   - 🇦🇪 阿联酋 (UAE) 02 - homeip
-  - 🇦🇪 阿联酋 (UAE) 03 - homeip
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -58,6 +45,5 @@ proxy-groups:
   proxies:
   - 🇦🇪 阿联酋 (UAE) 01 - homeip
   - 🇦🇪 阿联酋 (UAE) 02 - homeip
-  - 🇦🇪 阿联酋 (UAE) 03 - homeip
 rules:
 - MATCH,PROXIES
